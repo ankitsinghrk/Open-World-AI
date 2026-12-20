@@ -134,7 +134,15 @@ python .\experiments\open_world_causal_dqn_pilot_v2.py --seed 42 --max-steps 0
 
 The pilot also requires the ten dataset batch files. The generated checkpoint is not committed to the repository. Keep the pilot's smoke-run and full-stream configurations distinct when recording results.
 
-## 7. Tests
+## 7. V3C Three-Policy Pilot — Current Reproducibility Status
+
+The later local **CDQN-PILOT-01-V3C** three-policy comparison (DQN, Fixed Reference, Random Feasible; three compute budgets; seeds 42–51) is not currently reproducible from this public repository snapshot.
+
+At the time of this documentation update, the V3C runner, V3C-specific configuration, raw run outputs, per-step CSV files, and local audit/analysis artifacts are not present in the repository. The V2 pilot commands above must not be treated as commands for reproducing V3C. The 90-run results are summarized in [Research-Gap Assessment and V3C Experimental Status](RESEARCH_GAP_AND_EXPERIMENTAL_STATUS.md) as local descriptive findings only.
+
+Before presenting V3C as independently reproducible, publish the exact runner and configuration, source hashes, seed list, data split and stream construction, plus compact run manifests and the analysis script. Do not infer V3C behavior from a different controller path or from the V2 runner.
+
+## 8. Tests
 
 Run the full test suite:
 
@@ -156,7 +164,7 @@ python -m pytest -q --deselect=tests/test_environment_prediction_checkpoint.py::
 
 This is a recorded local test result, not a guarantee for every platform or dependency combination. To exercise the two checkpoint-dependent tests, generate the required checkpoint first and rerun the full suite.
 
-## 8. Generated files and version control
+## 9. Generated files and version control
 
 Generated experiment outputs and checkpoints belong under `experiments/results/` and should be reviewed before any intentional publication. This directory is excluded from Git by the repository's `.gitignore`; do not commit raw data, large checkpoints, or unreviewed result dumps by default.
 

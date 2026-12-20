@@ -144,40 +144,71 @@ The results showed increasing held-out performance across the tested fixed compu
 
 The experiment is considered a calibration study, not proof of the central research hypothesis.
 
+### V3C — Three-Policy Resource-Allocation Pilot (Local Results)
+
+A later local pilot compared three policies over three compute-budget conditions and ten seeds (42–51): DQN, Fixed Reference, and Random Feasible. This is a **90-run descriptive comparison**. The V3C runner, raw run outputs, and audit tables are not yet included in this public repository snapshot; the figures below are therefore not independently reproducible from this upload.
+
+Each cell contains mean ± sample standard deviation across 10 runs.
+
+| Credits | Policy | Accuracy | Macro-F1 |
+|---:|---|---:|---:|
+| 4 | DQN | 0.2030 ± 0.0662 | 0.1079 ± 0.0487 |
+| 4 | Fixed Reference | **0.2204 ± 0.0704** | **0.1186 ± 0.0588** |
+| 4 | Random Feasible | 0.1907 ± 0.0521 | 0.0928 ± 0.0393 |
+| 40 | DQN | 0.2518 ± 0.0511 | 0.1595 ± 0.0517 |
+| 40 | Fixed Reference | **0.3109 ± 0.0478** | **0.1927 ± 0.0501** |
+| 40 | Random Feasible | 0.2467 ± 0.0384 | 0.1610 ± 0.0302 |
+| 100 | DQN | 0.3033 ± 0.0603 | 0.2143 ± 0.0652 |
+| 100 | Fixed Reference | **0.3820 ± 0.0590** | **0.2733 ± 0.0681** |
+| 100 | Random Feasible | 0.2982 ± 0.0630 | 0.2075 ± 0.0593 |
+
+**Current descriptive conclusion:** Fixed Reference has the highest mean Accuracy and Macro-F1 in all three tested budget conditions. At 40 credits, Random Feasible has a slightly higher mean Macro-F1 than DQN (0.1610 versus 0.1595). The tested DQN therefore did not outperform Fixed Reference in this pilot. No statistical-significance claim is made in this README.
+
+The local raw-run audit reports 90 summaries, 90 per-step CSV files, 901,350 audited per-step rows, zero audit errors, and zero label/update consistency mismatches.
+
+**Resource-scheduling diagnostic:** DQN exhausted its compute budget at mean steps 3.3, 23.1, and 54.3 under budgets 4, 40, and 100, respectively. Its last label acquisitions occurred much later (mean steps 181.9, 179.7, and 172.9). On average, 97.0, 83.0, and 61.2 of its 100 label acquisitions per run occurred after compute exhaustion. This is a diagnostic concern, not yet a proven causal explanation for performance.
+
+The pilot is predictor-free: prediction-, uncertainty-, and novelty-related state fields are fixed at zero, and genuine unknown-class discovery was not evaluated. Internal compute credits are provisional proxies, not hardware-independent FLOPs, energy, or wall-clock measurements. See the detailed [Research-Gap Assessment and V3C Experimental Status](docs/RESEARCH_GAP_AND_EXPERIMENTAL_STATUS.md).
+
 ### Current Status
 
-The work has progressed through initial mathematical formulation, feasibility-masked DQN pilot implementation, and fixed compute-budget calibration.
-
-A comprehensive comparison of adaptive joint allocation against relevant baselines remains future work.
+The project has a formal problem specification, E1–E5 studies, and a local 90-run three-policy pilot. The latest pilot does **not** establish the effectiveness of adaptive joint-resource allocation: Fixed Reference has the strongest descriptive mean results in all tested budget conditions. The candidate research gap remains provisional pending broader literature review, additional mechanism audits, statistical analysis, and independent reproducibility.
 
 ## 8. Current Limitations
 
 The following limitations remain important:
 
+- The V3C three-policy runner, raw run files, and full audit outputs are local and are not included in this public repository snapshot.
+- The 90-run V3C results are descriptive; this README does not claim statistical significance.
+- The tested DQN did not outperform Fixed Reference on mean Accuracy or Macro-F1 at any tested compute budget.
 - Genuine unknown-class discovery has not yet been evaluated.
 - Reliable open-set recognition is not yet established.
 - The effectiveness of an adaptive joint-resource allocation policy remains unverified.
 - Catastrophic forgetting requires more comprehensive evaluation.
 - Uncertainty calibration requires dedicated evaluation.
+- Prediction-, uncertainty-, and novelty-related state fields in the V3C predictor-free pilot are fixed at zero.
 - Compute credits are provisional experimental proxies, not hardware-independent FLOPs, energy, or wall-clock measurements.
 - Memory usage is currently measured in retained records rather than a complete byte-level or RAM-cost model.
-- The current dataset contains six known classes in the reported evaluation.
+- The V3C local run audit records 10,015 stream steps per run, while the source dataset audit records 13,910 observations; the exact stream truncation/split protocol must be documented.
+- Whether DISCARD-acquired labels contribute to immediate current-batch training, and the exact replacement-selector path used by the V3C runner, still require caller-level source verification.
+- The current evaluation covers six known classes. It does not establish open-world unknown-class discovery.
 
 These limitations define important parts of the ongoing research agenda.
 
 ## 9. Planned Research Directions
 
-The next phase is intended to investigate:
+The next phase prioritizes verification before additional performance claims:
 
-1. Comparisons between fixed, random feasible, independent, and joint adaptive resource-allocation policies.
-2. Multi-seed experimental evaluation and statistical analysis.
-3. More comprehensive forgetting and knowledge-retention measurements.
-4. Ablation studies to understand the role of individual resources.
-5. Genuine unknown-class discovery and open-world evaluation.
-6. Better uncertainty and reliability assessment.
-7. More explicit and realistic resource-cost measurements.
+1. Publish the exact V3C runner, configuration, source hashes, seed list, and compact run manifests needed for independent reproduction.
+2. Reconcile the 10,015-step pilot stream with the 13,910-observation UCI source dataset and document the data split.
+3. Verify how DISCARD-acquired labels enter or do not enter current-batch training, and confirm the replacement-selector path used in V3C.
+4. Inspect paired per-seed comparisons, effect sizes, confidence intervals, and multiple-comparison handling before making inferential claims.
+5. Diagnose early compute exhaustion and compare against compute-aware fixed and decoupled baselines.
+6. Add temporal forgetting, retention, adaptation, and resource-efficiency metrics.
+7. Conduct ablations of annotation, memory, and compute decisions.
+8. Evaluate genuine unknown-class discovery and uncertainty calibration separately.
 
-These are planned investigations, not completed results.
+These are planned investigations, not completed results. The candidate research gap is provisional and is documented with related literature in [Research-Gap Assessment and V3C Experimental Status](docs/RESEARCH_GAP_AND_EXPERIMENTAL_STATUS.md).
 
 ## 10. Repository Structure
 

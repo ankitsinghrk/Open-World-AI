@@ -12,6 +12,6 @@ The mathematical specification documents the current formal design. It does not,
 
 ## Documentation Status
 
-The problem formulation, mathematical specification, and reproducibility guide are published. Further implementation notes and expanded experimental protocols may be added after review and verification.
+The problem formulation, mathematical specification, provisional research-gap assessment, and reproducibility guide are published. The V3C results in the research-gap document are local descriptive results; the runner and raw outputs are not yet included in this repository. Further implementation notes and expanded protocols may be added after review and verification.
 
 For the current project overview and verified progress, see the [main README](../README.md).

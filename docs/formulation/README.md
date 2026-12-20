@@ -30,6 +30,6 @@ This is a formal design specification; it does not by itself establish the effec
 
 ## Current Status
 
-The initial formulation and a feasibility-masked DQN pilot have been developed. The effectiveness of adaptive joint-resource allocation has not yet been established.
+The initial formulation and a feasibility-masked DQN pilot have been developed. A later local V3C three-policy pilot did not show the tested DQN outperforming the Fixed Reference on mean Accuracy or Macro-F1 at the tested budgets. This does not establish the ineffectiveness of adaptive allocation in general; it means the current pilot has not validated the hypothesis. See the [Research-Gap Assessment and V3C Experimental Status](../RESEARCH_GAP_AND_EXPERIMENTAL_STATUS.md) for the provisional literature map, results, limitations, and open audits.
 
 See the [main project overview](../../README.md) for experimental progress and current limitations.

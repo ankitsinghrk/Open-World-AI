@@ -1,0 +1,42 @@
+{
+  "protocol_id": "E5A-V2-CONFIRMATORY-01",
+  "protocol_version": "1.0",
+  "protocol_sha256": "7dae8af1db851f1267d4c1138f42e2e2fefaf228fd48bd43c57efe95bdcec87b",
+  "assignment_randomization_seed": 20261223,
+  "pair_order_randomization_seed": 20261224,
+  "budgets": [
+    1000,
+    10000,
+    25000
+  ],
+  "seeds": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "total_pairs": 30,
+  "total_runs": 60,
+  "pair_order_counts_by_budget": {
+    "1000": {
+      "baseline_first": 5,
+      "progress_first": 5
+    },
+    "10000": {
+      "baseline_first": 5,
+      "progress_first": 5
+    },
+    "25000": {
+      "baseline_first": 5,
+      "progress_first": 5
+    }
+  },
+  "schedule_sha256": "35d9d2acb32107c33bf31297ef32b69ce3a454ada2fe6adafa28c01c4cd56295",
+  "schedule_file": "research\\protocols\\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.csv"
+}

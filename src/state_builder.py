@@ -6,6 +6,18 @@ from config import INITIAL_COMPUTE_BUDGET
 
 class StateBuilder:
 
+    def __init__(self, initial_compute_budget=INITIAL_COMPUTE_BUDGET):
+        if (
+            not isinstance(initial_compute_budget, int)
+            or isinstance(initial_compute_budget, bool)
+            or initial_compute_budget <= 0
+        ):
+            raise ValueError(
+                "initial_compute_budget must be a positive integer"
+            )
+
+        self.initial_compute_budget = initial_compute_budget
+
     def calculate_memory_remaining(self, memory_status):
         if not isinstance(memory_status, dict):
             raise ValueError("Memory status must be a dictionary")
@@ -49,13 +61,19 @@ class StateBuilder:
         if remaining_compute is None:
             raise ValueError("Resources need compute")
 
-        if INITIAL_COMPUTE_BUDGET <= 0:
-            raise ValueError("Initial compute budget must be greater than 0")
+        if (
+            isinstance(remaining_compute, bool)
+            or not isinstance(remaining_compute, (int, float))
+            or not math.isfinite(remaining_compute)
+        ):
+            raise ValueError("Compute budget must be a finite number")
 
-        if not 0 <= remaining_compute <= INITIAL_COMPUTE_BUDGET:
+        if not 0 <= remaining_compute <= self.initial_compute_budget:
             raise ValueError("Invalid compute budget")
 
-        remaining_ratio = remaining_compute / INITIAL_COMPUTE_BUDGET
+        remaining_ratio = (
+            remaining_compute / self.initial_compute_budget
+        )
         return remaining_ratio
 
     def build_state(self, features, prediction, uncertainty, novelty,

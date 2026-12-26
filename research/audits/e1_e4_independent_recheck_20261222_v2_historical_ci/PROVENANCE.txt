@@ -1,0 +1,24 @@
+﻿OPEN-WORLD AI — E1-E4 STATISTICAL AUDIT PROVENANCE
+
+Date: 2026-12-22
+Audit status: PASS_WITH_KNOWN_PROVENANCE_LIMITATIONS
+
+Total checks: 1422
+Passed: 1422
+Failed: 0
+
+Historical Student-t critical value: 2.262
+
+CSV:
+e1_e4_independent_statistical_audit.csv
+SHA256: 676B8D2994C85EC7AC1F0BFAB97EE5E204629BDB2DB325A77102184F5E8470BC
+
+JSON:
+e1_e4_independent_statistical_audit_summary.json
+SHA256: 7BF1B015B99E001674A37DB909499BD8F5A07AEA84E9BA4A9B3E97C376648DF7
+
+Known limitation:
+E3 historical runner SHA-256 provenance mismatch remains unresolved.
+Statistical verification does not establish historical source-code identity.
+
+Original experiment result files were not modified by this audit.

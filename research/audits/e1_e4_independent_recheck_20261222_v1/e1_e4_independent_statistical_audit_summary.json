@@ -1,0 +1,83 @@
+{
+  "audit_name": "Independent E1-E4 raw-result statistical recheck",
+  "method": {
+    "independent_implementation": true,
+    "original_experiment_functions_reused": false,
+    "numeric_tolerance": 1e-10,
+    "student_t_critical_df9": 2.262157162798205,
+    "confidence_interval": "two-sided 95% Student-t, n=10, df=9",
+    "sample_sd": "n-1 denominator",
+    "e1_crossed_factorial": "descriptive balanced two-factor decomposition; no within-cell error and no inferential F-tests",
+    "macro_f1": "fixed-six-class macro average; undefined class F1 contributes zero"
+  },
+  "checks_total": 1422,
+  "checks_passed": 1294,
+  "checks_failed": 128,
+  "experiment_status": {
+    "E1_CROSSED": {
+      "checks": 228,
+      "failed": 0
+    },
+    "E1_RANDOMNESS": {
+      "checks": 152,
+      "failed": 0
+    },
+    "E2": {
+      "checks": 287,
+      "failed": 22
+    },
+    "E3": {
+      "checks": 257,
+      "failed": 22
+    },
+    "E4": {
+      "checks": 498,
+      "failed": 84
+    }
+  },
+  "e1_randomness_descriptive_statistics": {
+    "E1_randomness_decomposition": {
+      "selection_effect": {
+        "accuracy": {
+          "n": 10,
+          "mean": 0.44386929075380616,
+          "sample_sd": 0.051777463667696144,
+          "minimum": 0.37838841440772375,
+          "maximum": 0.5426661715558856
+        },
+        "macro_f1": {
+          "n": 10,
+          "mean": 0.3497558389401323,
+          "sample_sd": 0.0493984470808002,
+          "minimum": 0.28885945168150723,
+          "maximum": 0.44900776485379224
+        }
+      },
+      "training_effect": {
+        "accuracy": {
+          "n": 10,
+          "mean": 0.4435425176383216,
+          "sample_sd": 0.028444858750645043,
+          "minimum": 0.4022279985146677,
+          "maximum": 0.4721128852580765
+        },
+        "macro_f1": {
+          "n": 10,
+          "mean": 0.31664485937927994,
+          "sample_sd": 0.022166905980990758,
+          "minimum": 0.27477619758507155,
+          "maximum": 0.34644330184172367
+        }
+      }
+    }
+  },
+  "known_provenance_limitations": [
+    "E3 historical runner SHA-256 is recorded in the summary, but neither currently available E3 script copy matches it.",
+    "E4's recorded E3 engine SHA-256 has the same unresolved historical-source mismatch.",
+    "The exact capacity-20 E3/E4 metrics and memory-trace files are independently compared by SHA-256 in this audit.",
+    "Statistical agreement does not by itself establish correctness of every historical software dependency or runtime environment."
+  ],
+  "error_messages": [],
+  "csv_report": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\research\\audits\\e1_e4_independent_recheck_20261222_v1\\e1_e4_independent_statistical_audit.csv",
+  "audit_status": "FAIL_REQUIRES_INVESTIGATION"
+}

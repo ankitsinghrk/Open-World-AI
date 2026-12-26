@@ -1,0 +1,232 @@
+﻿{
+    "audit_name":  "V3C Fixed Reference representative exact trace reproduction",
+    "policy":  "fixed_reference",
+    "seed":  42,
+    "compute_credits":  100,
+    "status":  "PASS",
+    "historical_rows":  10015,
+    "reproduction_rows":  10015,
+    "compared_fields":  [
+                            "policy",
+                            "compute_credits",
+                            "step",
+                            "epsilon",
+                            "batch",
+                            "sample_id",
+                            "action_id",
+                            "label_action",
+                            "memory_operation",
+                            "compute_tier",
+                            "acquired_label",
+                            "utility_before_macro_f1",
+                            "utility_after_macro_f1",
+                            "utility_delta",
+                            "reward",
+                            "task_optimizer_updates",
+                            "task_mean_loss",
+                            "dqn_loss",
+                            "memory_used",
+                            "labels_remaining",
+                            "compute_remaining",
+                            "replay_buffer_size",
+                            "max_abs_scaled_state_feature"
+                        ],
+    "compared_cells":  230345,
+    "differing_cells":  0,
+    "differing_rows":  0,
+    "extra_or_missing_rows":  0,
+    "timing_fields_excluded":  [
+                                   "state_construction_seconds",
+                                   "validation_seconds_step",
+                                   "action_execution_seconds",
+                                   "task_training_seconds",
+                                   "dqn_training_seconds",
+                                   "policy_selection_seconds",
+                                   "stream_loop_seconds"
+                               ],
+    "pooled_metrics_exact":  true,
+    "per_batch_metric_checks":  [
+                                    {
+                                        "Batch":  "1",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.41111111111111109,
+                                        "Reproduction":  0.41111111111111109,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "1",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.26106126830764514,
+                                        "Reproduction":  0.26106126830764514,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "2",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.714859437751004,
+                                        "Reproduction":  0.714859437751004,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "2",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.36993901212916497,
+                                        "Reproduction":  0.36993901212916497,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "3",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.51735015772870663,
+                                        "Reproduction":  0.51735015772870663,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "3",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.2719789014432214,
+                                        "Reproduction":  0.2719789014432214,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "4",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.40625,
+                                        "Reproduction":  0.40625,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "4",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.21107839528892161,
+                                        "Reproduction":  0.21107839528892161,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "5",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.525,
+                                        "Reproduction":  0.525,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "5",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.22703703703703704,
+                                        "Reproduction":  0.22703703703703704,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "6",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.4826086956521739,
+                                        "Reproduction":  0.4826086956521739,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "6",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.26965222477167411,
+                                        "Reproduction":  0.26965222477167411,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "7",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.35269709543568467,
+                                        "Reproduction":  0.35269709543568467,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "7",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.24631267184500816,
+                                        "Reproduction":  0.24631267184500816,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "8",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.21666666666666667,
+                                        "Reproduction":  0.21666666666666667,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "8",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.093291404612159318,
+                                        "Reproduction":  0.093291404612159318,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "9",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.26595744680851063,
+                                        "Reproduction":  0.26595744680851063,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "9",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.16417594064652888,
+                                        "Reproduction":  0.16417594064652888,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "10",
+                                        "Metric":  "accuracy",
+                                        "Historical":  0.3,
+                                        "Reproduction":  0.3,
+                                        "ExactMatch":  true
+                                    },
+                                    {
+                                        "Batch":  "10",
+                                        "Metric":  "macro_f1_fixed_six",
+                                        "Historical":  0.22087511165857215,
+                                        "Reproduction":  0.22087511165857215,
+                                        "ExactMatch":  true
+                                    }
+                                ],
+    "per_batch_metric_mismatches":  0,
+    "initial_model_hash_match":  true,
+    "source_hash_match":  true,
+    "historical_dependency_count":  18,
+    "reproduction_dependency_count":  18,
+    "dependency_mismatches":  [
+
+                              ],
+    "label_schedule_exact":  true,
+    "compute_schedule_exact":  true,
+    "configuration_mismatches":  [
+
+                                 ],
+    "runtime_versions_match":  true,
+    "historical_csv_sha256":  "992285D8935DE008EB62DCCFE69D30500B1A0E049578CFA25179B0794327BE12",
+    "reproduction_csv_sha256":  "D5903026785A0AC3BB6450BA9CCBF40B848D06C7B2C9E87A0192FF6B3018CD6E",
+    "full_csv_sha256_match":  false,
+    "output_root_preexisted_at_preflight":  true,
+    "clean_output_root_verified_before_run":  false,
+    "checkpoint_limitation":  "Historical final task-model checkpoint was not preserved; model-weight file equality was not tested.",
+    "checks":  {
+                   "HistoricalRows10015":  true,
+                   "ReproductionRows10015":  true,
+                   "RowCountsEqual":  true,
+                   "ComparedFields23":  true,
+                   "DifferingCellsZero":  true,
+                   "DifferingRowsZero":  true,
+                   "NoExtraRows":  true,
+                   "PooledMetricsExact":  true,
+                   "PerBatchMetricsExact":  true,
+                   "InitialModelHashMatch":  true,
+                   "SourceHashMatch":  true,
+                   "DependencyManifestMatch":  true,
+                   "LabelScheduleExact":  true,
+                   "ComputeScheduleExact":  true,
+                   "DQNTrainingZero":  true,
+                   "RunConfigurationExact":  true,
+                   "RuntimeVersionsMatch":  true
+               },
+    "failed_checks":  [
+
+                      ]
+}

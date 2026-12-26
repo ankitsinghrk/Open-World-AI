@@ -50,3 +50,6 @@ research/protocols/E5A_V2_CONFIRMATORY_EXECUTION_LOCK_v1.json -text
 # Preserve exact bytes for E5A V2 audit artifacts
 research/audits/e5a_v2_*/** -text
 research/audits/e5a_protocol_freeze_20261222_v1/** -text
+
+# Preserve exact bytes for E5B independent raw-CSV audit artifacts
+research/audits/e5b_raw_csv_independent_recheck_20261226_v1/** -text

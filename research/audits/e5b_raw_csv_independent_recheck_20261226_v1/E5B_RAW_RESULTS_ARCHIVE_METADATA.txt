@@ -1,0 +1,10 @@
+E5B RAW RESULTS ARCHIVE
+Scope: experiments/results/budget_calibration_e5b/
+Source files: 120
+Source bytes: 26992584
+Archive bytes: 4216896
+Archive SHA256: 88a24fef7d9237c8d70b17fbe5e2e0a0328977f3d93a03e14692ecb4a9059f15
+Portable source manifest SHA256: 34e622d60f97e41719917e8a25610b5deea1de7982c0416dc38d85255ea46f85
+Archive member path verification: PASS
+Archive member size verification: PASS
+Archive member SHA256 verification: PASS

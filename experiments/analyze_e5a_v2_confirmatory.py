@@ -36,7 +36,6 @@ EXPECTED_PAIR_ORDER_SEED = 20261224
 EXPECTED_PROGRESS_DEFINITION = "zero-based step_index/(T-1) for T>1; 0 for T=1"
 EXPECTED_PROGRESS_HORIZON = "full learning-stream length, including smoke-prefix runs"
 EXPECTED_BASE_STATE_DIMENSION = 139
-EXPECTED_COMPUTE_NORMALIZATION_DENOMINATOR = 10000
 EXPECTED_RUNS = 60
 EXPECTED_PAIRS = 30
 EXPECTED_SEEDS = tuple(range(53, 63))
@@ -509,7 +508,7 @@ def validate_state_representation(summary: dict[str, Any], row: dict[str, Any], 
         "progress_feature_appended": mode == "progress",
         "progress_definition": EXPECTED_PROGRESS_DEFINITION,
         "progress_horizon": EXPECTED_PROGRESS_HORIZON,
-        "compute_normalization_denominator": EXPECTED_COMPUTE_NORMALIZATION_DENOMINATOR,
+        "compute_normalization_denominator": row["budget"],
     }
     for field, expected_value in expected.items():
         if state.get(field) != expected_value:

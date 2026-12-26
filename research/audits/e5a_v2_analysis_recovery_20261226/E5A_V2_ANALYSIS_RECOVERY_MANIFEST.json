@@ -1,0 +1,142 @@
+{
+  "record_id": "E5A-V2-ANALYSIS-RECOVERY-20261226",
+  "record_type": "post_orchestrator_confirmatory_analysis_recovery",
+  "created_utc": "2026-12-26T14:46:16.380974+00:00",
+  "scope": {
+    "experiment_runs_reexecuted": false,
+    "historical_session_summary_modified": false,
+    "frozen_protocol_modified": false,
+    "frozen_schedule_modified": false,
+    "execution_lock_modified": false,
+    "orchestrator_source_modified": false,
+    "recovery_is_separate_from_original_orchestrator_completion": true
+  },
+  "root_cause": {
+    "original_analyzer": "experiments/analyze_e5a_v2_confirmatory.py",
+    "original_analyzer_sha256": "5bb8ed81d4d84d5cb969cb325d9ff0cffe94d46e83d3502e9c8548f745c00d12",
+    "incorrect_rule": "A fixed compute normalization denominator of 10000 was expected for every budget.",
+    "correct_rule": "The compute normalization denominator is the condition-specific initial compute budget.",
+    "supporting_protocol_section": "E5A V2 Confirmatory Protocol, Section 3, State normalization.",
+    "runner_behavior": "state_representation.compute_normalization_denominator is set from args.compute_budget.",
+    "independent_v4_auditor_behavior": "The expected denominator is the scheduled row budget.",
+    "initial_analyzer_failure": "Run-artifact validation rejected 40 of 60 scheduled runs."
+  },
+  "source_correction": {
+    "canonical_path": "experiments/analyze_e5a_v2_confirmatory.py",
+    "corrected_sha256": "a564778939432432bc09e9da2ddba586481e15be190c6234d60aed27d482eb88",
+    "previously_verified_v2_path": "experiments/analyze_e5a_v2_confirmatory_v2.py",
+    "previously_verified_v2_sha256": "a564778939432432bc09e9da2ddba586481e15be190c6234d60aed27d482eb88",
+    "original_committed_v1_sha256": "5bb8ed81d4d84d5cb969cb325d9ff0cffe94d46e83d3502e9c8548f745c00d12",
+    "change_description": [
+      "Removed the fixed EXPECTED_COMPUTE_NORMALIZATION_DENOMINATOR = 10000 constant.",
+      "Changed validation to compare compute_normalization_denominator against row['budget']."
+    ],
+    "full_source_diff_scope": "Only the two logical source changes listed above."
+  },
+  "frozen_inputs": {
+    "protocol_path": "research/protocols/E5A_V2_CONFIRMATORY_PROTOCOL.md",
+    "protocol_sha256": "7dae8af1db851f1267d4c1138f42e2e2fefaf228fd48bd43c57efe95bdcec87b",
+    "schedule_path": "research/protocols/E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.csv",
+    "schedule_sha256": "35d9d2acb32107c33bf31297ef32b69ce3a454ada2fe6adafa28c01c4cd56295",
+    "schedule_manifest_path": "research/protocols/E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.json",
+    "schedule_manifest_sha256": "961321144de3ef156f44d28b48dbf797c567859d04e5d596578aa9916376ab24",
+    "execution_lock_path": "research/protocols/E5A_V2_CONFIRMATORY_EXECUTION_LOCK_v1.json",
+    "execution_lock_sha256": "c1fe1f6c16fb95806c5d0b6847122013f65c10cb5d7ece6a1c4b2f72c287a783",
+    "execution_lock_source_dependency_count": 28,
+    "analyzer_in_execution_lock_dependency_map": false,
+    "orchestrator_in_execution_lock_dependency_map": false
+  },
+  "historical_orchestrator_record": {
+    "session_directory": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716",
+    "summary_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/master_session_summary.json",
+    "summary_sha256": "949015cf3533830e891ec928e87075f35ae66f2a50fa9af85c0ee8bf522030f6",
+    "historical_status": "stopped_on_failure_or_interruption",
+    "historical_failure_log_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/logs/final_statistical_analysis.log",
+    "historical_failure_log_sha256": "eb63d6ab9997fe18f6efb54a98c9943899fbcde1752b532f8e65f524f4290d8e",
+    "original_failure": "Final statistical analysis exited with code 2 because the original analyzer rejected budget-dependent normalization denominators.",
+    "historical_status_preserved": true
+  },
+  "previous_audit_stage": {
+    "orchestrator_version": "4.0.0",
+    "individual_run_audits_passed": 60,
+    "individual_run_audits_expected": 60,
+    "paired_audits_passed": 30,
+    "paired_audits_expected": 30,
+    "frozen_checks_passed": 36180,
+    "frozen_checks_expected": 36180,
+    "target_checks_passed": 13860,
+    "target_checks_expected": 13860,
+    "source": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716"
+  },
+  "corrected_analysis": {
+    "analyzer_path": "experiments/analyze_e5a_v2_confirmatory.py",
+    "analyzer_sha256": "a564778939432432bc09e9da2ddba586481e15be190c6234d60aed27d482eb88",
+    "exit_code": 0,
+    "output_directory": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/final_analysis",
+    "scheduled_runs_validated": 60,
+    "paired_comparisons": 30,
+    "budgets": [
+      1000,
+      10000,
+      25000
+    ],
+    "seeds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "full_stream_steps_required": 10015,
+    "validation": {
+      "all_run_summaries_validated": true,
+      "all_runs_confirmatory": true,
+      "all_runs_full_stream": true,
+      "full_stream_steps_required": 10015,
+      "paired_heldout_sample_counts_match": true
+    }
+  },
+  "primary_results": {
+    "metric": "heldout_test.pooled.macro_f1_fixed_six",
+    "effect_direction": "progress minus baseline; positive values favor progress",
+    "seed_level_n": 10,
+    "mean_progress_minus_baseline": -0.005933705074408982,
+    "sample_sd": 0.02270383952277091,
+    "confidence_level": 0.95,
+    "confidence_interval": [
+      -0.022175053469072822,
+      0.01030764332025486
+    ],
+    "paired_t_statistic": -0.8264691520573787,
+    "paired_t_p_value_two_sided": 0.4299030694220868,
+    "cohens_dz": -0.2613524936369352,
+    "wilcoxon_p_value_two_sided": 0.375,
+    "sign_flip_p_value_two_sided": 0.416015625
+  },
+  "report_sha256": {
+    "e5a_v2_confirmatory_analysis.json": "6ac3d54b3d41ee0f8c27c1b4464bd4b1e4284d4ab3b6beba412865755624bded",
+    "e5a_v2_confirmatory_analysis.md": "2d3a972044de115cd74a0685cf4a6fc9fded200bbf45053cdddf472b12333259",
+    "e5a_v2_seed_level_primary.csv": "1c816f241da94ee417c496e280708f3536e0704a2e17dae23bf2b7f7e086660a",
+    "e5a_v2_budget_level_paired_differences.csv": "47e9bedc4cd390b44672902e77b88d630d4637a23b9163d1131f0ebd4cb0bfd6"
+  },
+  "three_way_report_hash_comparison": {
+    "canonical_output_matches_previous_final_analysis_v2": true,
+    "canonical_output_matches_independent_v2_rerun": true,
+    "all_four_reports_exact_match": true
+  },
+  "interpretation": {
+    "statistically_significant_improvement_demonstrated": false,
+    "equivalence_demonstrated": false,
+    "no_effect_claim_supported": false,
+    "conclusion": "The confirmatory analysis found no statistically significant held-out Macro-F1 improvement from appending the progress feature. The confidence interval includes zero; this does not establish equivalence or absence of an effect."
+  },
+  "recovery_report": {
+    "path": "research/audits/e5a_v2_analysis_recovery_20261226/E5A_V2_POST_ORCHESTRATOR_ANALYSIS_RECOVERY.md",
+    "sha256": "bb9bb6173491c8167a70b3db494a41470bf297133a1c5498dfb2a95ce6a30171"
+  }
+}

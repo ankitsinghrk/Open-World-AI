@@ -1,0 +1,2271 @@
+{
+  "frozen_audit": {
+    "label": "Frozen E5A provenance",
+    "checks_passed": 402,
+    "checks_failed": 0,
+    "checks_total": 402,
+    "status": "PASS",
+    "messages": [
+      {
+        "status": "PASS",
+        "check": "Frozen schedule file exists",
+        "detail": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\research\\protocols\\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.csv"
+      },
+      {
+        "status": "PASS",
+        "check": "Frozen schedule SHA-256",
+        "detail": "35d9d2acb32107c33bf31297ef32b69ce3a454ada2fe6adafa28c01c4cd56295"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule required columns",
+        "detail": "missing=[]"
+      },
+      {
+        "status": "PASS",
+        "check": "Frozen schedule has exactly 60 rows",
+        "detail": "rows=60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 1 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 1 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 1 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 1 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 2 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 2 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 2 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 2 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 3 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 3 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 3 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 3 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 4 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 4 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 4 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 4 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 5 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 5 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 5 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 5 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 6 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 6 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 6 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 6 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 7 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 7 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 7 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 7 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 8 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 8 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 8 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 8 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 9 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 9 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 9 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 9 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 10 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 10 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 10 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 10 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 11 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 11 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 11 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 11 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 12 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 12 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 12 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 12 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 13 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 13 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 13 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 13 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 14 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 14 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 14 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 14 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 15 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 15 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 15 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 15 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 16 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 16 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 16 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 16 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 17 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 17 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 17 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 17 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 18 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 18 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 18 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 18 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 19 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 19 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 19 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 19 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 20 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 20 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 20 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 20 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 21 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 21 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 21 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 21 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 22 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 22 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 22 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 22 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 23 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 23 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 23 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 23 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 24 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 24 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 24 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 24 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 25 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 25 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 25 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 25 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 26 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 26 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 26 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 26 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 27 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 27 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 27 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 27 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 28 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 28 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 28 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 28 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 29 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 29 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 29 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 29 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 30 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 30 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 30 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 30 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 31 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 31 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 31 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 31 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 32 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 32 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 32 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 32 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 33 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 33 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 33 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 33 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 34 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 34 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 34 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 34 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 35 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 35 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 35 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 35 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 36 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 36 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 36 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 36 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 37 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 37 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 37 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 37 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 38 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 38 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 38 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 38 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 39 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 39 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 39 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 39 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 40 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 40 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 40 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 40 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 41 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 41 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 41 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 41 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 42 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 42 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 42 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 42 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 43 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 43 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 43 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 43 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 44 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 44 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 44 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 44 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 45 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 45 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 45 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 45 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 46 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 46 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 46 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 46 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 47 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 47 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 47 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 47 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 48 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 48 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 48 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 48 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 49 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 49 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 49 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 49 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 50 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 50 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 50 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 50 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 51 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 51 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 51 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 51 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 52 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 52 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 52 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 52 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 53 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 53 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 53 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 53 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 54 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 54 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 54 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 54 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 55 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 55 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 55 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 55 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 56 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 56 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 56 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 56 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 57 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 57 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 57 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 57 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 58 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 58 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 58 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 58 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 59 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 59 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 59 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 59 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 60 run number",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 60 valid state mode",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 60 valid budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule row 60 pair ID",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Run numbers exactly 1..60",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "30 distinct pair IDs",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Pair indices exactly 1..30",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Scheduled seeds exactly 53..62",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "All 30 budget-seed combinations unique",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "All budget-seed combinations covered",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 1 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 1",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 2",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 2 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 3",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 4",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 3 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 5",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 6",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 4 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 7",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 8",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 5 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 9",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 10",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 6 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 11",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 12",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 7 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 13",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 14",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 8 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 15",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 16",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 9 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 17",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 18",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 10 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 19",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 20",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 11 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 21",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 22",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 12 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 23",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 24",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 13 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 25",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 26",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 14 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 27",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 28",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 15 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 29",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 30",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 16 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 31",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 32",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_57, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_57"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 17 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 33",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 34",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 18 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 35",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 36",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 19 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 37",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 38",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 20 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 39",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 40",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 21 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 41",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 42",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_54, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_54"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 22 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 43",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 44",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_60, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_60"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 23 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 45",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 46",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_62, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_62"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 24 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 47",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 48",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_58, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_58"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 25 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 49",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 50",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_61, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_61"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 26 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 51",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 52",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_55, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_55"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 27 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 53",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 54",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 28 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 55",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\progress\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 56",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_53, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_25000\\baseline\\seed_53"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 29 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 57",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\baseline\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 58",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_56, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_10000\\progress\\seed_56"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule pair 30 has two consecutive balanced arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 59",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\baseline\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule output directory matches frozen layout: run 60",
+        "detail": "actual=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_59, expected=C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\experiments\\results\\progress_state_e5a_v2_confirmatory_v1\\budget_1000\\progress\\seed_59"
+      },
+      {
+        "status": "PASS",
+        "check": "Budget 1000 has 5 pairs in each order",
+        "detail": "{'baseline': 5, 'progress': 5}"
+      },
+      {
+        "status": "PASS",
+        "check": "Budget 10000 has 5 pairs in each order",
+        "detail": "{'baseline': 5, 'progress': 5}"
+      },
+      {
+        "status": "PASS",
+        "check": "Budget 25000 has 5 pairs in each order",
+        "detail": "{'baseline': 5, 'progress': 5}"
+      },
+      {
+        "status": "PASS",
+        "check": "Frozen protocol exists",
+        "detail": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\research\\protocols\\E5A_V2_CONFIRMATORY_PROTOCOL.md"
+      },
+      {
+        "status": "PASS",
+        "check": "Frozen execution lock exists",
+        "detail": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\research\\protocols\\E5A_V2_CONFIRMATORY_EXECUTION_LOCK_v1.json"
+      },
+      {
+        "status": "PASS",
+        "check": "Protocol SHA-256 matches frozen value",
+        "detail": "7dae8af1db851f1267d4c1138f42e2e2fefaf228fd48bd43c57efe95bdcec87b"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule SHA-256 matches frozen value",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Execution-lock SHA-256 matches frozen value",
+        "detail": "c1fe1f6c16fb95806c5d0b6847122013f65c10cb5d7ece6a1c4b2f72c287a783"
+      },
+      {
+        "status": "PASS",
+        "check": "Frozen schedule JSON manifest exists",
+        "detail": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\research\\protocols\\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.json"
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest protocol hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest CSV hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest run count",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest pair count",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest budget set",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Schedule manifest seed set",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Execution lock protocol hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Execution lock schedule hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Exactly 28 source hashes declared",
+        "detail": "count=28"
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: config.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/e5a_v2_confirmatory_lock.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/open_world_causal_dqn_pilot_v2.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/open_world_e2_temporal_baseline.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/open_world_progress_state_e5a.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/open_world_progress_state_e5a_confirmatory_v1.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: experiments/open_world_static_100_baseline_v2.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/action_manager.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/decision_functions.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/dqn_agent.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/dqn_trainer.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/dqn_training_loop.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/e5a_v2_action_mask.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/e5a_v2_runtime.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/e5a_v2_trace.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/environment/__init__.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/environment/environment.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/feature_extractor.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/hybrid_batch_trainer.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/memory_manager.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/prediction_provider.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/progressive_resource_manager.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/replay_buffer.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/resource_manager.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/reward_calculator.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/state_builder.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/state_encoder.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Source fingerprint: src/uncertainty.py",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Runner frozen hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Lock module frozen hash",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Ten dataset batch hashes in lock",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset batch file set matches lock",
+        "detail": "actual=['batch1.dat', 'batch10.dat', 'batch2.dat', 'batch3.dat', 'batch4.dat', 'batch5.dat', 'batch6.dat', 'batch7.dat', 'batch8.dat', 'batch9.dat']"
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch1.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch10.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch2.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch3.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch4.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch5.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch6.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch7.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch8.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Dataset hash batch9.dat",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Prediction checkpoint exists",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Prediction checkpoint SHA-256",
+        "detail": ""
+      }
+    ]
+  },
+  "target_audit": {
+    "label": "Pair 12 paired artifact audit",
+    "checks_passed": 46,
+    "checks_failed": 0,
+    "checks_total": 46,
+    "status": "PASS",
+    "messages": [
+      {
+        "status": "PASS",
+        "check": "Pair has exactly two scheduled rows",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Pair contains baseline and progress arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Pair ID and seed/budget agree",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Pair schedule order metadata agrees",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Baseline individual audit passed",
+        "detail": "passed=208, failed=0"
+      },
+      {
+        "status": "PASS",
+        "check": "Progress individual audit passed",
+        "detail": "passed=208, failed=0"
+      },
+      {
+        "status": "PASS",
+        "check": "Experiment identifiers agree across paired arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Baseline dimension is 139",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Progress dimension is 140",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Only progress arm appends progress feature",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired compute budgets equal scheduled budget",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired label budgets are identical",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired memory capacities are identical",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: initial_task_model_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: split_manifest_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: full_stream_sample_ids_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: processed_prefix_sample_ids_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: dataset_batch_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: prediction_checkpoint_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: frozen_pilot_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: parent_runner_helper_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: runtime_adapter_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: action_mask_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: progressive_resource_manager_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: core_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: historical_v2_runner_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: confirmatory_runner_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: confirmatory_lock_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired initial condition identical: trace_module_source_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired controller initialization identical: controller_init_seed",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired controller initialization identical: base_controller_initial_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired controller initialization identical: projected_controller_initial_sha256",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Both arms have shared initial controller weights",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Progress arm's appended input weights initialized zero",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired RNG seed identical: controller_seed",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired RNG seed identical: action_rng_seed",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired RNG seed identical: replay_rng_seed",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Both arms use independent action/replay RNG streams",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired trace lengths equal",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Sample IDs identical at every stream step",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Batch sequence identical at every stream step",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Step sequence paired row-by-row",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Temporal stream progress identical across arms",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Exogenous label/compute release schedule identical",
+        "detail": ""
+      },
+      {
+        "status": "PASS",
+        "check": "Paired divergence counts computable",
+        "detail": "action=38, label=22, memory=23, compute=18"
+      },
+      {
+        "status": "INFO",
+        "check": "Observed policy divergences",
+        "detail": "action=38, label=22, memory=23, compute=18"
+      },
+      {
+        "status": "PASS",
+        "check": "Paired held-out sample counts equal",
+        "detail": "baseline=2785, progress=2785"
+      },
+      {
+        "status": "INFO",
+        "check": "Paired held-out Macro-F1 difference",
+        "detail": "baseline=0.222905119016, progress=0.239350925136, delta=+0.016445806119"
+      }
+    ]
+  },
+  "status": "PASS"
+}

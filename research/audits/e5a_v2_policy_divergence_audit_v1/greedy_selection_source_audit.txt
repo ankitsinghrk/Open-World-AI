@@ -1,0 +1,2684 @@
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:74 =====
+        )
+
+
+    def select_action(self, state, feasible_mask, epsilon=0.1):
+
+        # Convert state into a PyTorch tensor
+        state = torch.as_tensor(state, dtype=torch.float32)
+
+        # Convert feasible mask into a PyTorch tensor
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:97 =====
+        if state.shape[0] != self.online_network.network[0].in_features:
+            raise ValueError("State dimension does not match network input")
+
+        if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+            raise ValueError("Invalid epsilon value")
+
+        if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:98 =====
+            raise ValueError("State dimension does not match network input")
+
+        if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+            raise ValueError("Invalid epsilon value")
+
+        if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        feasible_actions = torch.where(feasible_mask)[0].tolist()
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:100 =====
+        if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+            raise ValueError("Invalid epsilon value")
+
+        if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        feasible_actions = torch.where(feasible_mask)[0].tolist()
+
+        # Exploration
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:101 =====
+            raise ValueError("Invalid epsilon value")
+
+        if not math.isfinite(epsilon) or not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        feasible_actions = torch.where(feasible_mask)[0].tolist()
+
+        # Exploration
+        if random.random() < epsilon:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:106 =====
+        feasible_actions = torch.where(feasible_mask)[0].tolist()
+
+        # Exploration
+        if random.random() < epsilon:
+            return random.choice(feasible_actions)
+
+        # Exploitation
+        with torch.no_grad():
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_agent.py:119 =====
+                feasible_mask
+            )
+
+            action = torch.argmax(masked_q_values).item()
+
+        return action
+
+
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:38 =====
+        self.replay_buffer = replay_buffer
+        self.trainer = trainer
+
+    def select_action(self, state, feasible_mask, epsilon=0.1):
+
+        action_index = self.agent.select_action(
+            state,
+            feasible_mask,
+            epsilon
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:43 =====
+        action_index = self.agent.select_action(
+            state,
+            feasible_mask,
+            epsilon
+        )
+
+        action = self.environment.decode_agent_action(
+            action_index,
+            feasible_mask
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:131 =====
+        utility_before,
+        utility_after,
+        done=False,
+        epsilon=0.1,
+        **action_kwargs,
+    ):
+        """One causal decision: feasible At, then Rt = ?Ut - Ct, then a DQN update."""
+        selected = self.select_action(state, feasible_mask, epsilon)
+        execution = self.execute_action(selected, **action_kwargs)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:135 =====
+        **action_kwargs,
+    ):
+        """One causal decision: feasible At, then Rt = ?Ut - Ct, then a DQN update."""
+        selected = self.select_action(state, feasible_mask, epsilon)
+        execution = self.execute_action(selected, **action_kwargs)
+        reward_result = self.environment.calculate_v1_reward(
+            utility_before=utility_before,
+            utility_after=utility_after,
+            action=selected["action"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:169 =====
+        observe_fn,
+        validation_utility_fn,
+        apply_action_fn,
+        epsilon=0.1,
+    ):
+        """
+        Causal interaction:
+        observe -> select -> execute -> apply learning effect
+        -> re-observe -> evaluate -> store -> train DQN.
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\dqn_training_loop.py:223 =====
+        selected = self.select_action(
+            state,
+            feasible_mask,
+            epsilon,
+        )
+
+        action_kwargs = context.get("action_kwargs", {})
+        if not isinstance(action_kwargs, dict):
+            raise ValueError("action_kwargs must be a dictionary")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:80 =====
+    return _hash_with_domain(b"python-random-state-v1", payload)
+
+
+def peek_action_selection_type(rng: Any, epsilon: float) -> str:
+    """Predict the selector branch using a cloned RNG; do not mutate rng."""
+    if isinstance(epsilon, bool) or not isinstance(epsilon, (int, float)):
+        raise ValueError("epsilon must be numeric")
+    if not math.isfinite(epsilon) or not 0.0 <= epsilon <= 1.0:
+        raise ValueError("epsilon must be finite and lie in [0, 1]")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:82 =====
+
+def peek_action_selection_type(rng: Any, epsilon: float) -> str:
+    """Predict the selector branch using a cloned RNG; do not mutate rng."""
+    if isinstance(epsilon, bool) or not isinstance(epsilon, (int, float)):
+        raise ValueError("epsilon must be numeric")
+    if not math.isfinite(epsilon) or not 0.0 <= epsilon <= 1.0:
+        raise ValueError("epsilon must be finite and lie in [0, 1]")
+    random_method = getattr(rng, "random", None)
+    if not callable(random_method):
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:83 =====
+def peek_action_selection_type(rng: Any, epsilon: float) -> str:
+    """Predict the selector branch using a cloned RNG; do not mutate rng."""
+    if isinstance(epsilon, bool) or not isinstance(epsilon, (int, float)):
+        raise ValueError("epsilon must be numeric")
+    if not math.isfinite(epsilon) or not 0.0 <= epsilon <= 1.0:
+        raise ValueError("epsilon must be finite and lie in [0, 1]")
+    random_method = getattr(rng, "random", None)
+    if not callable(random_method):
+        raise TypeError("rng must expose random()")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:84 =====
+    """Predict the selector branch using a cloned RNG; do not mutate rng."""
+    if isinstance(epsilon, bool) or not isinstance(epsilon, (int, float)):
+        raise ValueError("epsilon must be numeric")
+    if not math.isfinite(epsilon) or not 0.0 <= epsilon <= 1.0:
+        raise ValueError("epsilon must be finite and lie in [0, 1]")
+    random_method = getattr(rng, "random", None)
+    if not callable(random_method):
+        raise TypeError("rng must expose random()")
+    shadow_rng = copy.deepcopy(rng)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:85 =====
+    if isinstance(epsilon, bool) or not isinstance(epsilon, (int, float)):
+        raise ValueError("epsilon must be numeric")
+    if not math.isfinite(epsilon) or not 0.0 <= epsilon <= 1.0:
+        raise ValueError("epsilon must be finite and lie in [0, 1]")
+    random_method = getattr(rng, "random", None)
+    if not callable(random_method):
+        raise TypeError("rng must expose random()")
+    shadow_rng = copy.deepcopy(rng)
+    return "explore" if shadow_rng.random() < float(epsilon) else "greedy"
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\e5a_v2_trace.py:90 =====
+    if not callable(random_method):
+        raise TypeError("rng must expose random()")
+    shadow_rng = copy.deepcopy(rng)
+    return "explore" if shadow_rng.random() < float(epsilon) else "greedy"
+
+
+def peek_replay_sample_indices(replay_buffer: Any, batch_size: int) -> list[int] | None:
+    """Preview the next replay sample on a cloned private RNG.
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_dqn_agent.py:93 =====
+        self.replay_buffer = deque(maxlen=replay_capacity)
+        self.training_steps = 0
+
+    def select_action(self, state, feasible_mask, epsilon=0.1):
+
+        if not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        state_tensor = torch.as_tensor(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_dqn_agent.py:95 =====
+
+    def select_action(self, state, feasible_mask, epsilon=0.1):
+
+        if not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        state_tensor = torch.as_tensor(
+            state,
+            dtype=torch.float32,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_dqn_agent.py:96 =====
+    def select_action(self, state, feasible_mask, epsilon=0.1):
+
+        if not 0 <= epsilon <= 1:
+            raise ValueError("Epsilon must be between 0 and 1")
+
+        state_tensor = torch.as_tensor(
+            state,
+            dtype=torch.float32,
+        )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_dqn_agent.py:122 =====
+        if not feasible_indices:
+            raise ValueError("No feasible actions available")
+
+        if random.random() < epsilon:
+            return random.choice(feasible_indices)
+
+        with torch.no_grad():
+            q_values = self.online_network(state_tensor)
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_dqn_agent.py:133 =====
+                float("-inf"),
+            )
+
+            return int(torch.argmax(q_values).item())
+
+    def remember(
+        self,
+        state,
+        action,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:417 =====
+    # ---------------------------------------------------------
+
+    def _process_sample(self, sample, batch_index, local_index,
+                        epsilon):
+
+        if not isinstance(sample, dict) or "features" not in sample:
+            raise ValueError("Each sample needs a features field")
+
+        hidden_fields = {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:465 =====
+        action_index = self.sample_agent.select_action(
+            state,
+            mask,
+            epsilon,
+        )
+
+        # DQN index 0-5 -> manager ID 1-6.
+        action = self.action_manager.get_sample_action(
+            action_index + 1
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:594 =====
+    # ---------------------------------------------------------
+
+    def _train_batch(self, current_features, current_labels,
+                     replay_snapshot, batch_index, epsilon):
+
+        current_count = len(current_labels)
+
+        current_x = np.asarray(
+            current_features,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:646 =====
+        action_index = self.compute_agent.select_action(
+            state,
+            mask,
+            epsilon,
+        )
+
+        # DQN index 0-3 -> manager ID 1-4.
+        action = self.action_manager.get_compute_action(
+            action_index + 1
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:733 =====
+    def process_batch(
+        self,
+        samples,
+        epsilon_sample=0.1,
+        epsilon_compute=0.1,
+        final=False,
+    ):
+
+        if self.closed:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:734 =====
+        self,
+        samples,
+        epsilon_sample=0.1,
+        epsilon_compute=0.1,
+        final=False,
+    ):
+
+        if self.closed:
+            raise RuntimeError("Controller is already closed")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:741 =====
+        if self.closed:
+            raise RuntimeError("Controller is already closed")
+
+        if not 0 <= epsilon_sample <= 1:
+            raise ValueError("Invalid sample epsilon")
+
+        if not 0 <= epsilon_compute <= 1:
+            raise ValueError("Invalid compute epsilon")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:742 =====
+            raise RuntimeError("Controller is already closed")
+
+        if not 0 <= epsilon_sample <= 1:
+            raise ValueError("Invalid sample epsilon")
+
+        if not 0 <= epsilon_compute <= 1:
+            raise ValueError("Invalid compute epsilon")
+
+        samples = list(samples)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:744 =====
+        if not 0 <= epsilon_sample <= 1:
+            raise ValueError("Invalid sample epsilon")
+
+        if not 0 <= epsilon_compute <= 1:
+            raise ValueError("Invalid compute epsilon")
+
+        samples = list(samples)
+
+        if not 1 <= len(samples) <= self.batch_size:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:745 =====
+            raise ValueError("Invalid sample epsilon")
+
+        if not 0 <= epsilon_compute <= 1:
+            raise ValueError("Invalid compute epsilon")
+
+        samples = list(samples)
+
+        if not 1 <= len(samples) <= self.batch_size:
+            raise ValueError("Invalid batch length")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:774 =====
+                sample,
+                batch_index,
+                local_index,
+                epsilon_sample,
+            )
+
+            sample_results.append(result)
+
+            if result["previous_dqn_loss"] is not None:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\hybrid_training_controller.py:795 =====
+            current_labels,
+            replay_snapshot,
+            batch_index,
+            epsilon_compute,
+        )
+
+        self.batch_count += 1
+
+        if compute_result["previous_dqn_loss"] is not None:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\src\prediction_provider.py:94 =====
+            logits = self.model(tensor)
+            probabilities = torch.softmax(logits.double(), dim=1)[0].tolist()
+
+        prediction = int(np.argmax(probabilities)) + 1
+        uncertainty = self.uncertainty_estimator.calculate(probabilities)
+
+        return {
+            "probabilities": probabilities,
+            "prediction": prediction,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:99 =====
+
+replace_once(
+    '        else:\n'
+    '            epsilon_now = None\n'
+    '            selected = build_fixed_reference_action(\n'
+    '                action_manager=action_manager,\n'
+    '                memory=memory,\n'
+    '                step_index=step_number,\n'
+    '                label_positions=fixed_label_positions,\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:109 =====
+    '                action_lookup=action_lookup,\n'
+    '            )',
+    '        elif args.policy == "random_feasible":\n'
+    '            epsilon_now = None\n'
+    '            feasible_action_indices = [\n'
+    '                index\n'
+    '                for index, feasible in enumerate(current_mask)\n'
+    '                if feasible\n'
+    '            ]\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:123 =====
+    '                "action": action_manager.get_action(selected_index + 1),\n'
+    '            }\n'
+    '        else:\n'
+    '            epsilon_now = None\n'
+    '            selected = build_fixed_reference_action(\n'
+    '                action_manager=action_manager,\n'
+    '                memory=memory,\n'
+    '                step_index=step_number,\n'
+    '                label_positions=fixed_label_positions,\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:196 =====
+)
+
+replace_once(
+    '        "epsilon_schedule": {\n'
+    '            "start": args.epsilon_start,\n'
+    '            "end": args.epsilon_end,\n'
+    '            "shape": "linear over full untruncated stream",\n'
+    '            "schedule_total_steps": full_stream_length,\n'
+    '        },',
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:197 =====
+
+replace_once(
+    '        "epsilon_schedule": {\n'
+    '            "start": args.epsilon_start,\n'
+    '            "end": args.epsilon_end,\n'
+    '            "shape": "linear over full untruncated stream",\n'
+    '            "schedule_total_steps": full_stream_length,\n'
+    '        },',
+    '        "epsilon_schedule": None,\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:198 =====
+replace_once(
+    '        "epsilon_schedule": {\n'
+    '            "start": args.epsilon_start,\n'
+    '            "end": args.epsilon_end,\n'
+    '            "shape": "linear over full untruncated stream",\n'
+    '            "schedule_total_steps": full_stream_length,\n'
+    '        },',
+    '        "epsilon_schedule": None,\n'
+    '        "action_selection_rng": {\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\create_v3d_random.py:202 =====
+    '            "shape": "linear over full untruncated stream",\n'
+    '            "schedule_total_steps": full_stream_length,\n'
+    '        },',
+    '        "epsilon_schedule": None,\n'
+    '        "action_selection_rng": {\n'
+    '            "algorithm": "Python random.Random (Mersenne Twister)",\n'
+    '            "seed": args.seed + 104729,\n'
+    '            "sampling": "uniform over feasible joint-action indices",\n'
+    '            "independent_of_global_random_state": True,\n'
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_confirmatory_lock.py:33 =====
+    "policy": "dqn",
+    "run_role": "confirmatory",
+    "max_steps": 0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "dqn_batch_size": 32,
+    "dqn_replay_capacity": 5000,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_confirmatory_lock.py:34 =====
+    "run_role": "confirmatory",
+    "max_steps": 0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "dqn_batch_size": 32,
+    "dqn_replay_capacity": 5000,
+    "target_update_frequency": 100,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor.py:42 =====
+REQUIRED_TRACE_COLUMNS = {
+    "trace_schema_version", "current_state_sha256_f64le",
+    "current_policy_input_sha256_f32le", "current_mask_sha256",
+    "action_selection_type", "action_rng_before_sha256", "action_rng_after_sha256",
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor.py:46 =====
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+    "current_mask_bits", "label_action", "memory_operation", "compute_tier",
+    "acquired_label", "utility_before_macro_f1", "utility_after_macro_f1", "utility_delta",
+    "reward", "task_optimizer_updates", "task_mean_loss", "dqn_loss", "memory_used",
+    "labels_available_after_action", "labels_spent_total", "labels_unreleased_after_action",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor.py:345 =====
+    expected_cfg = {
+        "policy": "dqn", "state_mode": row["state_mode"], "compute_budget": row["budget"],
+        "seed": row["seed"], "run_role": "confirmatory", "run_number": row["run_number"],
+        "max_steps": 0, "epsilon_start": 1.0, "epsilon_end": 0.05, "gamma": 0.99,
+        "learning_rate": 0.001, "dqn_batch_size": 32, "dqn_replay_capacity": 5000,
+        "target_update_frequency": 100, "label_cost_weight": 0.01,
+        "compute_cost_weight": 0.0001, "memory_cost_weight": 0.001,
+        "data_dir": "data/raw/gas_sensor_array_drift/Dataset",
+        "prediction_checkpoint": "experiments/results/static_baseline_100_seed42/model_and_scaler.pt",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v2.py:43 =====
+REQUIRED_TRACE_COLUMNS = {
+    "trace_schema_version", "current_state_sha256_f64le",
+    "current_policy_input_sha256_f32le", "current_mask_sha256",
+    "action_selection_type", "action_rng_before_sha256", "action_rng_after_sha256",
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v2.py:47 =====
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+    "current_mask_bits", "label_action", "memory_operation", "compute_tier",
+    "acquired_label", "utility_before_macro_f1", "utility_after_macro_f1", "utility_delta",
+    "reward", "task_optimizer_updates", "task_mean_loss", "dqn_loss", "memory_used",
+    "labels_available_after_action", "labels_spent_total", "labels_unreleased_after_action",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v2.py:346 =====
+    expected_cfg = {
+        "policy": "dqn", "state_mode": row["state_mode"], "compute_budget": row["budget"],
+        "seed": row["seed"], "run_role": "confirmatory", "run_number": row["run_number"],
+        "max_steps": 0, "epsilon_start": 1.0, "epsilon_end": 0.05, "gamma": 0.99,
+        "learning_rate": 0.001, "dqn_batch_size": 32, "dqn_replay_capacity": 5000,
+        "target_update_frequency": 100, "label_cost_weight": 0.01,
+        "compute_cost_weight": 0.0001, "memory_cost_weight": 0.001,
+        "data_dir": "data/raw/gas_sensor_array_drift/Dataset",
+        "prediction_checkpoint": "experiments/results/static_baseline_100_seed42/model_and_scaler.pt",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v3.py:43 =====
+REQUIRED_TRACE_COLUMNS = {
+    "trace_schema_version", "current_state_sha256_f64le",
+    "current_policy_input_sha256_f32le", "current_mask_sha256",
+    "action_selection_type", "action_rng_before_sha256", "action_rng_after_sha256",
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v3.py:47 =====
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+    "current_mask_bits", "label_action", "memory_operation", "compute_tier",
+    "acquired_label", "utility_before_macro_f1", "utility_after_macro_f1", "utility_delta",
+    "reward", "task_optimizer_updates", "task_mean_loss", "dqn_loss", "memory_used",
+    "labels_available_after_action", "labels_spent_total", "labels_unreleased_after_action",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v3.py:346 =====
+    expected_cfg = {
+        "policy": "dqn", "state_mode": row["state_mode"], "compute_budget": row["budget"],
+        "seed": row["seed"], "run_role": "confirmatory", "run_number": row["run_number"],
+        "max_steps": 0, "epsilon_start": 1.0, "epsilon_end": 0.05, "gamma": 0.99,
+        "learning_rate": 0.001, "dqn_batch_size": 32, "dqn_replay_capacity": 5000,
+        "target_update_frequency": 100, "label_cost_weight": 0.01,
+        "compute_cost_weight": 0.0001, "memory_cost_weight": 0.001,
+        "data_dir": "data/raw/gas_sensor_array_drift/Dataset",
+        "prediction_checkpoint": "experiments/results/static_baseline_100_seed42/model_and_scaler.pt",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v4.py:43 =====
+REQUIRED_TRACE_COLUMNS = {
+    "trace_schema_version", "current_state_sha256_f64le",
+    "current_policy_input_sha256_f32le", "current_mask_sha256",
+    "action_selection_type", "action_rng_before_sha256", "action_rng_after_sha256",
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v4.py:47 =====
+    "next_state_sha256_f64le", "next_policy_input_sha256_f32le", "next_mask_sha256",
+    "replay_rng_before_sha256", "replay_rng_after_sha256", "replay_sample_performed",
+    "replay_sample_indices_json", "replay_sample_indices_sha256", "step", "policy",
+    "state_mode", "state_dimension", "stream_progress", "epsilon", "batch", "sample_id",
+    "action_id", "network_action_index", "current_mask_feasible_action_count",
+    "current_mask_bits", "label_action", "memory_operation", "compute_tier",
+    "acquired_label", "utility_before_macro_f1", "utility_after_macro_f1", "utility_delta",
+    "reward", "task_optimizer_updates", "task_mean_loss", "dqn_loss", "memory_used",
+    "labels_available_after_action", "labels_spent_total", "labels_unreleased_after_action",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_independent_artifact_auditor_v4.py:346 =====
+    expected_cfg = {
+        "policy": "dqn", "state_mode": row["state_mode"], "compute_budget": row["budget"],
+        "seed": row["seed"], "run_role": "confirmatory", "run_number": row["run_number"],
+        "max_steps": 0, "epsilon_start": 1.0, "epsilon_end": 0.05, "gamma": 0.99,
+        "learning_rate": 0.001, "dqn_batch_size": 32, "dqn_replay_capacity": 5000,
+        "target_update_frequency": 100, "label_cost_weight": 0.01,
+        "compute_cost_weight": 0.0001, "memory_cost_weight": 0.001,
+        "data_dir": "data/raw/gas_sensor_array_drift/Dataset",
+        "prediction_checkpoint": "experiments/results/static_baseline_100_seed42/model_and_scaler.pt",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator.py:65 =====
+        run_role="confirmatory",
+        run_number=int(row["run_number"]),
+        max_steps=0,
+        epsilon_start=1.0,
+        epsilon_end=0.05,
+        gamma=0.99,
+        learning_rate=0.001,
+        dqn_batch_size=32,
+        dqn_replay_capacity=5000,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator.py:66 =====
+        run_number=int(row["run_number"]),
+        max_steps=0,
+        epsilon_start=1.0,
+        epsilon_end=0.05,
+        gamma=0.99,
+        learning_rate=0.001,
+        dqn_batch_size=32,
+        dqn_replay_capacity=5000,
+        target_update_frequency=100,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator.py:290 =====
+        "--run-role", "confirmatory",
+        "--run-number", str(int(row["run_number"])),
+        "--max-steps", "0",
+        "--epsilon-start", "1.0",
+        "--epsilon-end", "0.05",
+        "--gamma", "0.99",
+        "--learning-rate", "0.001",
+        "--dqn-batch-size", "32",
+        "--dqn-replay-capacity", "5000",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator.py:291 =====
+        "--run-number", str(int(row["run_number"])),
+        "--max-steps", "0",
+        "--epsilon-start", "1.0",
+        "--epsilon-end", "0.05",
+        "--gamma", "0.99",
+        "--learning-rate", "0.001",
+        "--dqn-batch-size", "32",
+        "--dqn-replay-capacity", "5000",
+        "--target-update-frequency", "100",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator_v4.py:65 =====
+        run_role="confirmatory",
+        run_number=int(row["run_number"]),
+        max_steps=0,
+        epsilon_start=1.0,
+        epsilon_end=0.05,
+        gamma=0.99,
+        learning_rate=0.001,
+        dqn_batch_size=32,
+        dqn_replay_capacity=5000,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator_v4.py:66 =====
+        run_number=int(row["run_number"]),
+        max_steps=0,
+        epsilon_start=1.0,
+        epsilon_end=0.05,
+        gamma=0.99,
+        learning_rate=0.001,
+        dqn_batch_size=32,
+        dqn_replay_capacity=5000,
+        target_update_frequency=100,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator_v4.py:290 =====
+        "--run-role", "confirmatory",
+        "--run-number", str(int(row["run_number"])),
+        "--max-steps", "0",
+        "--epsilon-start", "1.0",
+        "--epsilon-end", "0.05",
+        "--gamma", "0.99",
+        "--learning-rate", "0.001",
+        "--dqn-batch-size", "32",
+        "--dqn-replay-capacity", "5000",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\e5a_v2_master_orchestrator_v4.py:291 =====
+        "--run-number", str(int(row["run_number"])),
+        "--max-steps", "0",
+        "--epsilon-start", "1.0",
+        "--epsilon-end", "0.05",
+        "--gamma", "0.99",
+        "--learning-rate", "0.001",
+        "--dqn-batch-size", "32",
+        "--dqn-replay-capacity", "5000",
+        "--target-update-frequency", "100",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:312 =====
+    agent: DQNNetworks,
+    state,
+    feasible_mask,
+    epsilon: float,
+    rng: random.Random,
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:316 =====
+    rng: random.Random,
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:317 =====
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:319 =====
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+    mask_tensor = torch.as_tensor(feasible_mask)
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:320 =====
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+    mask_tensor = torch.as_tensor(feasible_mask)
+
+    expected_dim = agent.online_network.network[0].in_features
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:344 =====
+    # Exactly one exploration draw per step.
+    exploration_draw = rng.random()
+
+    if exploration_draw < epsilon:
+        # Exactly one additional draw when exploring, independent
+        # of the number of feasible actions.
+        choice_draw = rng.random()
+        slot = min(
+            int(choice_draw * len(feasible_indices)),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:360 =====
+            q_values,
+            mask_tensor,
+        )
+        return int(torch.argmax(masked_q_values).item())
+
+
+
+def build_comparison_action_mask(
+    environment: Environment,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_budget_calibration_e5b.py:584 =====
+            x = part["x_scaled"][idx].astype(np.float32)
+            y = part["y_raw"][idx].astype(np.int64)
+            logits = model(torch.as_tensor(x, dtype=torch.float32))
+            pred = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+            per_batch[str(part["batch"])] = {
+                "samples": int(len(y)),
+                "accuracy": float(np.mean(pred == y)),
+                "macro_f1_fixed_six": v2.macro_f1_fixed_six(y, pred),
+            }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:168 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:380 =====
+        validation_seconds = time.perf_counter() - validation_started
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:381 =====
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+            current_state,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:382 =====
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+            current_state,
+            current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:388 =====
+        selected = loop.select_action(
+            current_state,
+            current_mask,
+            epsilon=epsilon_now,
+        )
+        policy_selection_seconds = time.perf_counter() - policy_started
+        timing_totals["policy_selection_seconds"] += policy_selection_seconds
+        # Optional integration-only override: action 18 = acquire label,
+        # STORE the labelled item, and spend compute tier 1 (one task update).
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:507 =====
+        history.append(float(utility_delta))
+        rows.append({
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:554 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:555 =====
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:556 =====
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+        "task_optimizer_updates": learner_update_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:622 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot.py:623 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:168 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:380 =====
+        validation_seconds = time.perf_counter() - validation_started
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:381 =====
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+            current_state,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:382 =====
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = (
+            args.epsilon_start
+            + (args.epsilon_end - args.epsilon_start) * progress
+        )
+        policy_started = time.perf_counter()
+        selected = loop.select_action(
+            current_state,
+            current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:388 =====
+        selected = loop.select_action(
+            current_state,
+            current_mask,
+            epsilon=epsilon_now,
+        )
+        policy_selection_seconds = time.perf_counter() - policy_started
+        timing_totals["policy_selection_seconds"] += policy_selection_seconds
+        # Optional integration-only override: action 18 = acquire label,
+        # STORE the labelled item, and spend compute tier 1 (one task update).
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:507 =====
+        history.append(float(utility_delta))
+        rows.append({
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:554 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:555 =====
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:556 =====
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+        "task_optimizer_updates": learner_update_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:622 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v2.py:623 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:226 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:473 =====
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:474 =====
+        if args.policy == "dqn":
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:475 =====
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:480 =====
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+            )
+
+            if args.force_first_learning_action and step_number == 0:
+                forced_action = action_manager.get_action(18)
+                forced_index = action_manager.get_network_index(18)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:495 =====
+                    "action": forced_action,
+                }
+        else:
+            epsilon_now = None
+            selected = build_fixed_reference_action(
+                action_manager=action_manager,
+                memory=memory,
+                step_index=step_number,
+                label_positions=fixed_label_positions,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:633 =====
+            "policy": args.policy,
+            "compute_credits": args.compute_credits,
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:747 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:748 =====
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:749 =====
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+        "task_optimizer_updates": learner_update_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:836 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3.py:837 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:242 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:494 =====
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:495 =====
+        if args.policy == "dqn":
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:496 =====
+            progress = step_number / max(1, len(stream) - 1)
+            epsilon_now = (
+                args.epsilon_start
+                + (args.epsilon_end - args.epsilon_start) * progress
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:501 =====
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+            )
+
+            if args.force_first_learning_action and step_number == 0:
+                forced_action = action_manager.get_action(18)
+                forced_index = action_manager.get_network_index(18)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:516 =====
+                    "action": forced_action,
+                }
+        else:
+            epsilon_now = None
+            selected = build_fixed_reference_action(
+                action_manager=action_manager,
+                memory=memory,
+                step_index=step_number,
+                label_positions=fixed_label_positions,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:672 =====
+            "policy": args.policy,
+            "compute_credits": args.compute_credits,
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:830 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:831 =====
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:832 =====
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over processed stream",
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+        "task_optimizer_updates": learner_update_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:919 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3b.py:920 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:145 =====
+    )
+
+
+def linear_epsilon(
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:148 =====
+def linear_epsilon(
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:149 =====
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:151 =====
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+    if type(total_steps) is not int or total_steps <= 0:
+        raise ValueError("total_steps must be a positive integer")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:162 =====
+        raise ValueError("step_index must be within the stream")
+
+    for name, value in (
+        ("epsilon_start", epsilon_start),
+        ("epsilon_end", epsilon_end),
+    ):
+        if (
+            isinstance(value, bool)
+            or not isinstance(value, (int, float))
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:163 =====
+
+    for name, value in (
+        ("epsilon_start", epsilon_start),
+        ("epsilon_end", epsilon_end),
+    ):
+        if (
+            isinstance(value, bool)
+            or not isinstance(value, (int, float))
+            or not np.isfinite(value)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:176 =====
+    progress = step_index / max(1, total_steps - 1)
+
+    return float(
+        epsilon_start + (epsilon_end - epsilon_start) * progress
+    )
+
+
+def build_pilot_action_mask(
+    environment: Environment, action_manager: ActionManager, memory: MemoryManager
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:277 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:528 =====
+
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            epsilon_now = linear_epsilon(
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:531 =====
+            epsilon_now = linear_epsilon(
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:532 =====
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:537 =====
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+            )
+
+            if args.force_first_learning_action and step_number == 0:
+                forced_action = action_manager.get_action(18)
+                forced_index = action_manager.get_network_index(18)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:552 =====
+                    "action": forced_action,
+                }
+        else:
+            epsilon_now = None
+            selected = build_fixed_reference_action(
+                action_manager=action_manager,
+                memory=memory,
+                step_index=step_number,
+                label_positions=fixed_label_positions,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:708 =====
+            "policy": args.policy,
+            "compute_credits": args.compute_credits,
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:866 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over full untruncated stream",
+            "schedule_total_steps": full_stream_length,
+        },
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:867 =====
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over full untruncated stream",
+            "schedule_total_steps": full_stream_length,
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:868 =====
+        "steps": len(rows),
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear over full untruncated stream",
+            "schedule_total_steps": full_stream_length,
+        },
+        "force_first_learning_action": bool(args.force_first_learning_action),
+        "labels_acquired": acquired_label_count,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:956 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3c.py:957 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:145 =====
+    )
+
+
+def linear_epsilon(
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:148 =====
+def linear_epsilon(
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:149 =====
+    step_index: int,
+    total_steps: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:151 =====
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule based on the complete, untruncated stream."""
+    if type(step_index) is not int:
+        raise ValueError("step_index must be an integer")
+
+    if type(total_steps) is not int or total_steps <= 0:
+        raise ValueError("total_steps must be a positive integer")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:162 =====
+        raise ValueError("step_index must be within the stream")
+
+    for name, value in (
+        ("epsilon_start", epsilon_start),
+        ("epsilon_end", epsilon_end),
+    ):
+        if (
+            isinstance(value, bool)
+            or not isinstance(value, (int, float))
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:163 =====
+
+    for name, value in (
+        ("epsilon_start", epsilon_start),
+        ("epsilon_end", epsilon_end),
+    ):
+        if (
+            isinstance(value, bool)
+            or not isinstance(value, (int, float))
+            or not np.isfinite(value)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:176 =====
+    progress = step_index / max(1, total_steps - 1)
+
+    return float(
+        epsilon_start + (epsilon_end - epsilon_start) * progress
+    )
+
+
+def build_pilot_action_mask(
+    environment: Environment, action_manager: ActionManager, memory: MemoryManager
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:277 =====
+    model.eval()
+    with torch.no_grad():
+        logits = model(torch.as_tensor(x, dtype=torch.float32))
+        predictions = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+    accuracy = float(np.mean(predictions == y))
+    return {
+        "accuracy": accuracy,
+        "macro_f1_fixed_six": macro_f1_fixed_six(y, predictions),
+    }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:534 =====
+
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            epsilon_now = linear_epsilon(
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:537 =====
+            epsilon_now = linear_epsilon(
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:538 =====
+                step_index=step_number,
+                total_steps=full_stream_length,
+                epsilon_start=args.epsilon_start,
+                epsilon_end=args.epsilon_end,
+            )
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:543 =====
+            selected = loop.select_action(
+                current_state,
+                current_mask,
+                epsilon=epsilon_now,
+            )
+
+            if args.force_first_learning_action and step_number == 0:
+                forced_action = action_manager.get_action(18)
+                forced_index = action_manager.get_network_index(18)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:558 =====
+                    "action": forced_action,
+                }
+        elif args.policy == "random_feasible":
+            epsilon_now = None
+            feasible_action_indices = [
+                index
+                for index, feasible in enumerate(current_mask)
+                if feasible
+            ]
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:572 =====
+                "action": action_manager.get_action(selected_index + 1),
+            }
+        else:
+            epsilon_now = None
+            selected = build_fixed_reference_action(
+                action_manager=action_manager,
+                memory=memory,
+                step_index=step_number,
+                label_positions=fixed_label_positions,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:728 =====
+            "policy": args.policy,
+            "compute_credits": args.compute_credits,
+            "step": step_number + 1,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": action["id"],
+            "label_action": action["label"],
+            "memory_operation": action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:886 =====
+        "status": "completed_smoke_run" if args.max_steps > 0 else "completed_single_seed_exploratory_run",
+        "seed": args.seed,
+        "steps": len(rows),
+        "epsilon_schedule": None,
+        "action_selection_rng": {
+            "algorithm": "Python random.Random (Mersenne Twister)",
+            "seed": args.seed + 104729,
+            "sampling": "uniform over feasible joint-action indices",
+            "independent_of_global_random_state": True,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:977 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_causal_dqn_pilot_v3d_random.py:978 =====
+    parser.add_argument("--max-steps", type=int, default=25,
+                        help="Positive value runs a smoke subset; 0 runs the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument(
+        "--force-first-learning-action",
+        action="store_true",
+        help="Integration smoke only: force one label+STORE+tier-1 action on step 1.",
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:345 =====
+            x = part["x_scaled"][idx].astype(np.float32)
+            y = part["y_raw"][idx].astype(np.int64)
+            logits = model(torch.as_tensor(x, dtype=torch.float32))
+            pred = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+            per_batch[str(part["batch"])] = {
+                "samples": int(len(y)),
+                "accuracy": float(np.mean(pred == y)),
+                "macro_f1_fixed_six": v2.macro_f1_fixed_six(y, pred),
+            }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:514 =====
+        validation_seconds = time.perf_counter() - val_started
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = args.epsilon_start + (
+            args.epsilon_end - args.epsilon_start
+        ) * progress
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            assert dqn_agent is not None
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:515 =====
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = args.epsilon_start + (
+            args.epsilon_end - args.epsilon_start
+        ) * progress
+        policy_started = time.perf_counter()
+        if args.policy == "dqn":
+            assert dqn_agent is not None
+            selected_index = dqn_agent.select_action(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:521 =====
+        if args.policy == "dqn":
+            assert dqn_agent is not None
+            selected_index = dqn_agent.select_action(
+                current_state, current_mask, epsilon=epsilon_now
+            )
+        elif args.policy == "random_feasible":
+            feasible_indices = [i for i, valid in enumerate(current_mask) if valid]
+            selected_index = policy_rng.choice(feasible_indices)
+        else:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:651 =====
+        rows.append({
+            "step": step_number + 1,
+            "policy": args.policy,
+            "epsilon": epsilon_now if args.policy == "dqn" else "",
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": selected_action["id"],
+            "label_action": selected_action["label"],
+            "memory_operation": selected_action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:762 =====
+        "memory_operations": memory_operation_counts,
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": heuristic_schedule if args.policy == "fixed_heuristic" else None,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:763 =====
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": heuristic_schedule if args.policy == "fixed_heuristic" else None,
+        "task_learner_configuration": {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:764 =====
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": heuristic_schedule if args.policy == "fixed_heuristic" else None,
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:836 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=40,
+                        help="Positive value runs a smoke prefix; 0 processes the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001,
+                        help="Task-learner optimizer learning rate")
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_policy_comparison_v1.py:837 =====
+    parser.add_argument("--max-steps", type=int, default=40,
+                        help="Positive value runs a smoke prefix; 0 processes the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001,
+                        help="Task-learner optimizer learning rate")
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:312 =====
+    agent: DQNNetworks,
+    state,
+    feasible_mask,
+    epsilon: float,
+    rng: random.Random,
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:316 =====
+    rng: random.Random,
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:317 =====
+) -> int:
+    """Masked DQN action selection using an independent, fixed-draw RNG."""
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:319 =====
+    if not isinstance(epsilon, (int, float)) or isinstance(epsilon, bool):
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+    mask_tensor = torch.as_tensor(feasible_mask)
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:320 =====
+        raise ValueError("epsilon must be numeric")
+
+    if not np.isfinite(epsilon) or not 0 <= epsilon <= 1:
+        raise ValueError("epsilon must be between zero and one")
+
+    state_tensor = torch.as_tensor(state, dtype=torch.float32)
+    mask_tensor = torch.as_tensor(feasible_mask)
+
+    expected_dim = agent.online_network.network[0].in_features
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:344 =====
+    # Exactly one exploration draw per step.
+    exploration_draw = rng.random()
+
+    if exploration_draw < epsilon:
+        # Exactly one additional draw when exploring, independent
+        # of the number of feasible actions.
+        choice_draw = rng.random()
+        slot = min(
+            int(choice_draw * len(feasible_indices)),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:360 =====
+            q_values,
+            mask_tensor,
+        )
+        return int(torch.argmax(masked_q_values).item())
+
+
+
+def build_comparison_action_mask(
+    environment: Environment,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:584 =====
+            x = part["x_scaled"][idx].astype(np.float32)
+            y = part["y_raw"][idx].astype(np.int64)
+            logits = model(torch.as_tensor(x, dtype=torch.float32))
+            pred = logits.argmax(dim=1).cpu().numpy().astype(np.int64) + 1
+            per_batch[str(part["batch"])] = {
+                "samples": int(len(y)),
+                "accuracy": float(np.mean(pred == y)),
+                "macro_f1_fixed_six": v2.macro_f1_fixed_six(y, pred),
+            }
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:773 =====
+        validation_seconds = time.perf_counter() - val_started
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = args.epsilon_start + (
+            args.epsilon_end - args.epsilon_start
+        ) * progress
+        policy_started = time.perf_counter()
+
+        selected_index = select_masked_dqn_action(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:774 =====
+
+        progress = step_number / max(1, len(stream) - 1)
+        epsilon_now = args.epsilon_start + (
+            args.epsilon_end - args.epsilon_start
+        ) * progress
+        policy_started = time.perf_counter()
+
+        selected_index = select_masked_dqn_action(
+            dqn_agent,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:782 =====
+            dqn_agent,
+            current_state,
+            current_mask,
+            epsilon_now,
+            action_rng,
+        )
+
+        policy_seconds = time.perf_counter() - policy_started
+        timing["policy_selection_seconds"] += policy_seconds
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:912 =====
+            "state_mode": args.state_mode,
+            "state_dimension": len(current_state),
+            "stream_progress": current_progress,
+            "epsilon": epsilon_now if args.policy == "dqn" else "",
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": selected_action["id"],
+            "label_action": selected_action["label"],
+            "memory_operation": selected_action["memory"],
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:1038 =====
+        "memory_operations": memory_operation_counts,
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": None,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:1039 =====
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": None,
+        "task_learner_configuration": {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:1040 =====
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across processed stream; DQN only",
+        },
+        "fixed_heuristic_schedule": None,
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:1117 =====
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--max-steps", type=int, default=40,
+                        help="Positive value runs a smoke prefix; 0 processes the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001,
+                        help="Task-learner optimizer learning rate")
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a.py:1118 =====
+    parser.add_argument("--max-steps", type=int, default=40,
+                        help="Positive value runs a smoke prefix; 0 processes the full stream.")
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001,
+                        help="Task-learner optimizer learning rate")
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:50 =====
+    TRACE_SCHEMA_VERSION,
+    integer_sequence_sha256,
+    mask_sha256,
+    peek_action_selection_type,
+    peek_replay_sample_indices,
+    rng_state_sha256,
+    vector_sha256,
+)
+from config import (
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:122 =====
+    return step_index == full_stream_length - 1
+
+
+def _epsilon_for_step(
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:125 =====
+def _epsilon_for_step(
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:126 =====
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:128 =====
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:132 =====
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:133 =====
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:134 =====
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:135 =====
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+    data_dir: Path, seed: int
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:136 =====
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+    data_dir: Path, seed: int
+) -> tuple[
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:468 =====
+        current_progress = e5a_helpers.normalized_stream_progress(
+            step_number, full_stream_length
+        )
+        epsilon_now = _epsilon_for_step(
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:471 =====
+        epsilon_now = _epsilon_for_step(
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+        validation_x, validation_y = batch_validation[batch_number]
+        val_started = time.perf_counter()
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:472 =====
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+        validation_x, validation_y = batch_validation[batch_number]
+        val_started = time.perf_counter()
+        utility_before = pilot_v2.evaluate_model(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:490 =====
+        current_policy_input_sha256_f32le = vector_sha256(current_state, "float32_le")
+        current_mask_sha256 = mask_sha256(current_mask)
+        action_rng_before_sha256 = rng_state_sha256(action_rng)
+        action_selection_type = peek_action_selection_type(action_rng, epsilon_now)
+        selected_index = e5a_helpers.select_masked_dqn_action(
+            dqn_agent,
+            current_state,
+            current_mask,
+            epsilon_now,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:495 =====
+            dqn_agent,
+            current_state,
+            current_mask,
+            epsilon_now,
+            action_rng,
+        )
+        action_rng_after_sha256 = rng_state_sha256(action_rng)
+        validate_selected_action_index(selected_index, current_mask)
+        # Environment's decoder validates the exact V2 mask, not just the
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:654 =====
+            "current_state_sha256_f64le": current_state_sha256_f64le,
+            "current_policy_input_sha256_f32le": current_policy_input_sha256_f32le,
+            "current_mask_sha256": current_mask_sha256,
+            "action_selection_type": action_selection_type,
+            "action_rng_before_sha256": action_rng_before_sha256,
+            "action_rng_after_sha256": action_rng_after_sha256,
+            "next_state_sha256_f64le": next_state_sha256_f64le,
+            "next_policy_input_sha256_f32le": next_policy_input_sha256_f32le,
+            "next_mask_sha256": next_mask_sha256,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:670 =====
+            "state_mode": args.state_mode,
+            "state_dimension": len(current_state),
+            "stream_progress": current_progress,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": selected_action["id"],
+            "network_action_index": selected_index,
+            "current_mask_feasible_action_count": sum(current_mask),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:864 =====
+        "memory_operations": memory_operation_counts,
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:865 =====
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:866 =====
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+            "optimizer": "Adam",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:1017 =====
+        "--max-steps", type=int, default=40,
+        help="Positive value runs a smoke prefix; 0 processes the complete stream.",
+    )
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001)
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_confirmatory_v1.py:1018 =====
+        help="Positive value runs a smoke prefix; 0 processes the complete stream.",
+    )
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001)
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+    parser.add_argument("--target-update-frequency", type=int, default=100)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:112 =====
+    return step_index == full_stream_length - 1
+
+
+def _epsilon_for_step(
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:115 =====
+def _epsilon_for_step(
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:116 =====
+    step_index: int,
+    full_stream_length: int,
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:118 =====
+    epsilon_start: float,
+    epsilon_end: float,
+) -> float:
+    """Linear epsilon schedule over the full stream, not the smoke prefix."""
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:122 =====
+    progress = e5a_helpers.normalized_stream_progress(
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:123 =====
+        step_index, full_stream_length
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:124 =====
+    )
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:125 =====
+    if not all(np.isfinite(x) for x in (epsilon_start, epsilon_end)):
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+    data_dir: Path, seed: int
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:126 =====
+        raise ValueError("epsilon endpoints must be finite")
+    if not (0.0 <= epsilon_start <= 1.0 and 0.0 <= epsilon_end <= 1.0):
+        raise ValueError("epsilon endpoints must lie in [0, 1]")
+    return float(epsilon_start + (epsilon_end - epsilon_start) * progress)
+
+
+def _prepare_full_stream(
+    data_dir: Path, seed: int
+) -> tuple[
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:428 =====
+        current_progress = e5a_helpers.normalized_stream_progress(
+            step_number, full_stream_length
+        )
+        epsilon_now = _epsilon_for_step(
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:431 =====
+        epsilon_now = _epsilon_for_step(
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+        validation_x, validation_y = batch_validation[batch_number]
+        val_started = time.perf_counter()
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:432 =====
+            step_number,
+            full_stream_length,
+            args.epsilon_start,
+            args.epsilon_end,
+        )
+
+        validation_x, validation_y = batch_validation[batch_number]
+        val_started = time.perf_counter()
+        utility_before = pilot_v2.evaluate_model(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:447 =====
+            dqn_agent,
+            current_state,
+            current_mask,
+            epsilon_now,
+            action_rng,
+        )
+        validate_selected_action_index(selected_index, current_mask)
+        # Environment's decoder validates the exact V2 mask, not just the
+        # base resource mask. It also applies the project index -> ID mapping.
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:586 =====
+            "state_mode": args.state_mode,
+            "state_dimension": len(current_state),
+            "stream_progress": current_progress,
+            "epsilon": epsilon_now,
+            "batch": batch_number,
+            "sample_id": sample_id,
+            "action_id": selected_action["id"],
+            "network_action_index": selected_index,
+            "current_mask_feasible_action_count": sum(current_mask),
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:766 =====
+        "memory_operations": memory_operation_counts,
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:767 =====
+        "dqn_training_steps": dqn_training_steps,
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:768 =====
+        "dqn_mean_training_loss": float(np.mean(dqn_losses)) if dqn_losses else None,
+        "epsilon_schedule": {
+            "start": args.epsilon_start,
+            "end": args.epsilon_end,
+            "shape": "linear across full stream horizon; independent of smoke-prefix length",
+        },
+        "task_learner_configuration": {
+            "architecture": "SmallMLP 128-64-6",
+            "optimizer": "Adam",
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:857 =====
+        "--max-steps", type=int, default=40,
+        help="Positive value runs a smoke prefix; 0 processes the complete stream.",
+    )
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001)
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_progress_state_e5a_v2.py:858 =====
+        help="Positive value runs a smoke prefix; 0 processes the complete stream.",
+    )
+    parser.add_argument("--epsilon-start", type=float, default=1.0)
+    parser.add_argument("--epsilon-end", type=float, default=0.05)
+    parser.add_argument("--gamma", type=float, default=0.99)
+    parser.add_argument("--learning-rate", type=float, default=0.001)
+    parser.add_argument("--dqn-batch-size", type=int, default=32)
+    parser.add_argument("--dqn-replay-capacity", type=int, default=5000)
+    parser.add_argument("--target-update-frequency", type=int, default=100)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_static_100_baseline_v2.py:293 =====
+    model.eval()
+    with torch.no_grad():
+        tensor = torch.as_tensor(x, dtype=torch.float32, device="cpu")
+        return (model(tensor).argmax(dim=1).cpu().numpy() + 1).astype(np.int64)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Run the 100-label static gas-sensor baseline")
+    project_root = Path(__file__).resolve().parents[1]
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\open_world_static_baseline_v2.py:273 =====
+    with torch.no_grad():
+        tensor = torch.as_tensor(x, dtype=torch.float32, device="cpu")
+        logits = model(tensor)
+        predictions = logits.argmax(dim=1).cpu().numpy() + 1
+    return predictions.astype(np.int64)
+
+
+def train_model(
+    x_train: np.ndarray,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\static_baseline.py:204 =====
+    with torch.no_grad():
+        tensor = torch.as_tensor(x, dtype=torch.float32, device="cpu")
+        logits = model(tensor)
+        predictions = logits.argmax(dim=1).cpu().numpy() + 1
+    return predictions.astype(np.int64)
+
+
+def train_model(
+    x_train: np.ndarray,
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:17 =====
+BUDGETS = [4, 40, 100]
+N_RUNS = 500
+
+EPSILON_START = 1.0
+EPSILON_END = 0.05
+
+TIER1_UNITS = COMPUTE_COSTS[1]
+
+TIER_COSTS = {
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:18 =====
+N_RUNS = 500
+
+EPSILON_START = 1.0
+EPSILON_END = 0.05
+
+TIER1_UNITS = COMPUTE_COSTS[1]
+
+TIER_COSTS = {
+    tier: units / TIER1_UNITS
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:28 =====
+    if units > 0
+}
+
+EPSILONS = [
+    EPSILON_START
+    + (EPSILON_END - EPSILON_START) * step / (HORIZON - 1)
+    for step in range(HORIZON)
+]
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:29 =====
+}
+
+EPSILONS = [
+    EPSILON_START
+    + (EPSILON_END - EPSILON_START) * step / (HORIZON - 1)
+    for step in range(HORIZON)
+]
+
+# Expected number of future exploration decisions, including current step.
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:30 =====
+
+EPSILONS = [
+    EPSILON_START
+    + (EPSILON_END - EPSILON_START) * step / (HORIZON - 1)
+    for step in range(HORIZON)
+]
+
+# Expected number of future exploration decisions, including current step.
+EXPLORATION_SUFFIX = [0.0] * (HORIZON + 1)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:39 =====
+
+for step in range(HORIZON - 1, -1, -1):
+    EXPLORATION_SUFFIX[step] = (
+        EXPLORATION_SUFFIX[step + 1] + EPSILONS[step]
+    )
+
+
+def simulate(budget, seed):
+    rng = random.Random(seed)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:54 =====
+    exploration_steps = 0
+    tier_counts = {tier: 0 for tier in TIER_COSTS}
+
+    for step, epsilon in enumerate(EPSILONS):
+
+        # DQN epsilon gate: only exploration enters the sampler.
+        if rng.random() >= epsilon:
+            continue
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:56 =====
+
+    for step, epsilon in enumerate(EPSILONS):
+
+        # DQN epsilon gate: only exploration enters the sampler.
+        if rng.random() >= epsilon:
+            continue
+
+        exploration_steps += 1
+
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:57 =====
+    for step, epsilon in enumerate(EPSILONS):
+
+        # DQN epsilon gate: only exploration enters the sampler.
+        if rng.random() >= epsilon:
+            continue
+
+        exploration_steps += 1
+
+        # Pace labels over expected remaining exploration opportunities.
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:123 =====
+    output_dir = PROJECT_ROOT / "experiments" / "diagnostics"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    csv_path = output_dir / "epsilon_adjusted_pacing_mc_summary.csv"
+    rows = []
+
+    print("=" * 70)
+    print("V3D EPSILON-ADJUSTED PACING MONTE CARLO AUDIT")
+    print("=" * 70)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:127 =====
+    rows = []
+
+    print("=" * 70)
+    print("V3D EPSILON-ADJUSTED PACING MONTE CARLO AUDIT")
+    print("=" * 70)
+
+    print("Horizon:", HORIZON)
+    print("Initial labels:", INITIAL_LABELS)
+    print("Epsilon start/end:", EPSILON_START, EPSILON_END)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:132 =====
+
+    print("Horizon:", HORIZON)
+    print("Initial labels:", INITIAL_LABELS)
+    print("Epsilon start/end:", EPSILON_START, EPSILON_END)
+    print("Expected exploration opportunities:",
+          f"{EXPLORATION_SUFFIX[0]:.6f}")
+    print("Initial conditional label probability:",
+          f"{INITIAL_LABELS / EXPLORATION_SUFFIX[0]:.8f}")
+    print("Compute tiers:", TIER_COSTS)
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\audit_epsilon_adjusted_pacing_mc.py:227 =====
+        writer.writerows(rows)
+
+    print("\n" + "=" * 70)
+    print("EPSILON-ADJUSTED MONTE CARLO AUDIT COMPLETE")
+    print("CSV:", csv_path)
+    print("=" * 70)
+
+
+if __name__ == "__main__":
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\benchmark_v3c_aggregate.py:82 =====
+        with torch.no_grad():
+            x = torch.tensor(state, dtype=torch.float32)
+            q = agent.online_network(x)
+            torch.argmax(q).item()
+
+    def train():
+        trainer.train()
+
+    # Warm-up before measurements.
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\benchmark_v3c_runtime.py:149 =====
+    results.append(measure(
+        "Action selection exploration",
+        lambda: loop.select_action(
+            state, feasible_mask, epsilon=1.0
+        ),
+        200,
+    ))
+
+    results.append(measure(
+
+===== C:\Users\ANKIT KUMAR\Downloads\open_world_ai_step9_future_relevance\Open-World-AI\experiments\diagnostics\benchmark_v3c_runtime.py:157 =====
+    results.append(measure(
+        "Action selection exploitation",
+        lambda: loop.select_action(
+            state, feasible_mask, epsilon=0.0
+        ),
+        200,
+    ))
+
+    results.append(measure(

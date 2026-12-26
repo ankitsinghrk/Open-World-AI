@@ -47,3 +47,6 @@ tests/test_progressive_resource_manager_v2.py -text
 tests/test_state_builder_compute_budget.py -text
 # Preserve execution-lock SHA-256 across Git checkouts
 research/protocols/E5A_V2_CONFIRMATORY_EXECUTION_LOCK_v1.json -text
+# Preserve exact bytes for E5A V2 audit artifacts
+research/audits/e5a_v2_*/** -text
+research/audits/e5a_protocol_freeze_20261222_v1/** -text

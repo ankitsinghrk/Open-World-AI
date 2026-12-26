@@ -1,0 +1,29 @@
+﻿OPEN-WORLD AI — E5A EXPERIMENT PROTOCOL
+
+Date: 2026-12-22
+
+Experiment: CDQN-PROGRESS-STATE-01-E5A
+Policy: DQN
+State modes: baseline, progress
+Paired seeds: 42 through 51
+Total runs: 20
+Stream execution: Full stream (--max-steps 0)
+
+Both arms use the same configured hyperparameters,
+dataset, prediction checkpoint, V2 dependency and seed.
+
+No hyperparameter changes based on held-out test metrics.
+No source changes during the paired experiment.
+
+The source_manifest.csv records dependency fingerprints
+before execution.
+
+Seed 42 is the first full-stream paired execution.
+Its structural integrity will be checked before proceeding
+to seeds 43 through 51.
+
+Known limitations:
+- Validation feedback is used in immediate reward.
+- Forgetting reward weight is zero.
+- Compute credits are provisional task-update proxies.
+- Memory cost is a fixed operation-cost proxy.

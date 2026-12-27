@@ -1,0 +1,255 @@
+{
+    "auditor":  "e5a_v2_independent_artifact_auditor_v3.py",
+    "auditor_sha256":  "7d562575312ae7cf766449769d1b1cd03787576dadeaf7003d2cc1a1df305fd4",
+    "original_v2_sha256":  "0e1df6ce463908ac133e1d735e12292c5ee47b0cd4f4745752f45583710fbc38",
+    "initial_completed_prefix":  21,
+    "individual_runs_checked":  21,
+    "individual_runs_passed":  21,
+    "individual_results":  [
+                               {
+                                   "Run":  1,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  2,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  3,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  4,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  5,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  6,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  7,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  8,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  9,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  10,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  11,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  12,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  13,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  14,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  15,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  16,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  17,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  18,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  19,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  20,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               },
+                               {
+                                   "Run":  21,
+                                   "Status":  "PASS",
+                                   "ExitCode":  0,
+                                   "FrozenPass":  402,
+                                   "FrozenFail":  0,
+                                   "TargetPass":  208,
+                                   "TargetFail":  0
+                               }
+                           ],
+    "complete_pairs_checked":  10,
+    "pairs_passed":  4,
+    "pair_results":  [
+                         {
+                             "Pair":  1,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  2,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  3,
+                             "Status":  "PASS",
+                             "ExitCode":  0
+                         },
+                         {
+                             "Pair":  4,
+                             "Status":  "PASS",
+                             "ExitCode":  0
+                         },
+                         {
+                             "Pair":  5,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  6,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  7,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  8,
+                             "Status":  "FAIL",
+                             "ExitCode":  2
+                         },
+                         {
+                             "Pair":  9,
+                             "Status":  "PASS",
+                             "ExitCode":  0
+                         },
+                         {
+                             "Pair":  10,
+                             "Status":  "PASS",
+                             "ExitCode":  0
+                         }
+                     ],
+    "run_21_pairing_note":  "Run 21 is the first arm of Pair 11; paired audit deferred.",
+    "overall_status":  "FAIL"
+}

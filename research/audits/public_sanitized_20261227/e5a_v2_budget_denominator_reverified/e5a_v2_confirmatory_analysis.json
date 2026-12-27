@@ -1,0 +1,522 @@
+{
+  "protocol_id": "E5A-V2-CONFIRMATORY-01",
+  "analysis_name": "E5A V2 confirmatory paired analysis",
+  "metric": "heldout_test.pooled.macro_f1_fixed_six",
+  "effect_direction": "progress minus baseline; positive values favor progress",
+  "schedule": {
+    "path": "[LOCAL_PATH]\\research\\protocols\\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.csv",
+    "sha256": "35d9d2acb32107c33bf31297ef32b69ce3a454ada2fe6adafa28c01c4cd56295",
+    "manifest_verified": true,
+    "manifest_path": "[LOCAL_PATH]\\research\\protocols\\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.json",
+    "protocol_sha256": "7dae8af1db851f1267d4c1138f42e2e2fefaf228fd48bd43c57efe95bdcec87b",
+    "scheduled_runs": 60,
+    "paired_comparisons": 30,
+    "seeds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "budgets": [
+      1000,
+      10000,
+      25000
+    ],
+    "rows_validated": true
+  },
+  "validation": {
+    "all_run_summaries_validated": true,
+    "all_runs_confirmatory": true,
+    "all_runs_full_stream": true,
+    "full_stream_steps_required": 10015,
+    "paired_heldout_sample_counts_match": true
+  },
+  "primary_endpoint": {
+    "unit_of_analysis": "seed",
+    "n_independent_seed_level_values": 10,
+    "aggregation": "unweighted arithmetic mean of the three within-seed budget deltas",
+    "budget_weights": {
+      "1000": 0.3333333333333333,
+      "10000": 0.3333333333333333,
+      "25000": 0.3333333333333333
+    },
+    "seed_level_values": [
+      {
+        "seed": 53,
+        "delta_budget_1000": -0.047478227561487674,
+        "delta_budget_10000": 0.005953548592006114,
+        "delta_budget_25000": 0.005974797254111042,
+        "primary_seed_delta_equal_weight_mean": -0.011849960571790172
+      },
+      {
+        "seed": 54,
+        "delta_budget_1000": 0.005937893031742636,
+        "delta_budget_10000": 0.021687561359554575,
+        "delta_budget_25000": -0.15404001678635787,
+        "primary_seed_delta_equal_weight_mean": -0.04213818746502022
+      },
+      {
+        "seed": 55,
+        "delta_budget_1000": 0.010513203111584657,
+        "delta_budget_10000": -0.03455236199473266,
+        "delta_budget_25000": 0.01576614130648213,
+        "primary_seed_delta_equal_weight_mean": -0.0027576725255552916
+      },
+      {
+        "seed": 56,
+        "delta_budget_1000": 0.0,
+        "delta_budget_10000": -0.0052557994068459235,
+        "delta_budget_25000": -0.08040302315317782,
+        "primary_seed_delta_equal_weight_mean": -0.028552940853341247
+      },
+      {
+        "seed": 57,
+        "delta_budget_1000": -0.009020223000065775,
+        "delta_budget_10000": 0.011218106148601303,
+        "delta_budget_25000": 0.02671559556882261,
+        "primary_seed_delta_equal_weight_mean": 0.00963782623911938
+      },
+      {
+        "seed": 58,
+        "delta_budget_1000": 0.0,
+        "delta_budget_10000": -0.009455309696300387,
+        "delta_budget_25000": -0.03326160838089104,
+        "primary_seed_delta_equal_weight_mean": -0.014238972692397142
+      },
+      {
+        "seed": 59,
+        "delta_budget_1000": 0.0,
+        "delta_budget_10000": -0.013739482172021866,
+        "delta_budget_25000": -0.0375570458645714,
+        "primary_seed_delta_equal_weight_mean": -0.017098842678864423
+      },
+      {
+        "seed": 60,
+        "delta_budget_1000": -0.00808526419801172,
+        "delta_budget_10000": 0.09511421383445004,
+        "delta_budget_25000": 0.034394452703599976,
+        "primary_seed_delta_equal_weight_mean": 0.04047446744667943
+      },
+      {
+        "seed": 61,
+        "delta_budget_1000": -0.0005581794761700329,
+        "delta_budget_10000": 0.03849070332776873,
+        "delta_budget_25000": -0.028364348612287316,
+        "primary_seed_delta_equal_weight_mean": 0.003189391746437127
+      },
+      {
+        "seed": 62,
+        "delta_budget_1000": 0.0031771078856594123,
+        "delta_budget_10000": 0.01644580611949381,
+        "delta_budget_25000": -0.0076293921732250025,
+        "primary_seed_delta_equal_weight_mean": 0.00399784061064274
+      }
+    ],
+    "paired_t_test": {
+      "n": 10,
+      "mean": -0.005933705074408982,
+      "sample_sd": 0.02270383952277091,
+      "median": -0.007303816548672732,
+      "minimum": -0.04213818746502022,
+      "maximum": 0.04047446744667943,
+      "df": 9,
+      "t_statistic": -0.8264691520573787,
+      "p_value_two_sided": 0.4299030694220868,
+      "confidence_level": 0.95,
+      "confidence_interval": [
+        -0.022175053469072822,
+        0.01030764332025486
+      ],
+      "cohens_dz": -0.2613524936369352,
+      "cohens_dz_note": null
+    },
+    "sensitivity_exact_wilcoxon_signed_rank": {
+      "n_nonzero": 10,
+      "positive_rank_sum": 18.0,
+      "p_value_two_sided": 0.375,
+      "enumerated_sign_assignments": 1024,
+      "zero_differences_omitted": 0
+    },
+    "sensitivity_exact_paired_sign_flip": {
+      "statistic_absolute_sum": 0.05933705074408982,
+      "equivalent_absolute_mean": 0.005933705074408982,
+      "p_value_two_sided": 0.416015625,
+      "enumerated_sign_assignments": 1024,
+      "assumption": "Seed-level differences are sign-symmetric under the null."
+    }
+  },
+  "secondary_budget_specific_paired_t_tests": {
+    "1000": {
+      "n": 10,
+      "mean": -0.004551369020674849,
+      "sample_sd": 0.01615879535198495,
+      "median": 0.0,
+      "minimum": -0.047478227561487674,
+      "maximum": 0.010513203111584657,
+      "df": 9,
+      "t_statistic": -0.8907033144333069,
+      "p_value_two_sided": 0.39627448818316036,
+      "confidence_level": 0.95,
+      "confidence_interval": [
+        -0.01611067486788393,
+        0.00700793682653423
+      ],
+      "cohens_dz": -0.2816651193070378,
+      "cohens_dz_note": null,
+      "p_value_holm_adjusted": 0.5822641791367285
+    },
+    "10000": {
+      "n": 10,
+      "mean": 0.012590698611197373,
+      "sample_sd": 0.035503930772213435,
+      "median": 0.008585827370303709,
+      "minimum": -0.03455236199473266,
+      "maximum": 0.09511421383445004,
+      "df": 9,
+      "t_statistic": 1.1214331505868997,
+      "p_value_two_sided": 0.2911320895683642,
+      "confidence_level": 0.95,
+      "confidence_interval": [
+        -0.012807283455809825,
+        0.03798868067820457
+      ],
+      "cohens_dz": 0.3546282999473195,
+      "cohens_dz_note": null,
+      "p_value_holm_adjusted": 0.5822641791367285
+    },
+    "25000": {
+      "n": 10,
+      "mean": -0.025840444813749468,
+      "sample_sd": 0.0568392157684755,
+      "median": -0.01799687039275616,
+      "minimum": -0.15404001678635787,
+      "maximum": 0.034394452703599976,
+      "df": 9,
+      "t_statistic": -1.4376458270674255,
+      "p_value_two_sided": 0.18437937338435229,
+      "confidence_level": 0.95,
+      "confidence_interval": [
+        -0.06650077034368498,
+        0.014819880716186055
+      ],
+      "cohens_dz": -0.4546235282169612,
+      "cohens_dz_note": null,
+      "p_value_holm_adjusted": 0.5531381201530569
+    }
+  },
+  "budget_level_paired_differences": [
+    {
+      "budget": 1000,
+      "seed": 53,
+      "baseline_macro_f1": 0.1523320448233212,
+      "progress_macro_f1": 0.10485381726183352,
+      "delta_progress_minus_baseline": -0.047478227561487674,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "0593450fdd1f5ded9537f4da4f7553539fdf053deb4bc19fc187ce0e896bed8e",
+      "progress_summary_sha256": "419304bd2547eddf47b22e817c209232d239737bd3cf8a573f7f0117647fccd5"
+    },
+    {
+      "budget": 1000,
+      "seed": 54,
+      "baseline_macro_f1": 0.11135752724469487,
+      "progress_macro_f1": 0.11729542027643751,
+      "delta_progress_minus_baseline": 0.005937893031742636,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "64d8a0fd6c4c6c76be24a368fe8cc29de521acbe8a0a3aa5292e4bb455fed29a",
+      "progress_summary_sha256": "c98c45ee7ff24717c6aae5aeab75204f0382941da41b2c65a930e1a3e073e7b8"
+    },
+    {
+      "budget": 1000,
+      "seed": 55,
+      "baseline_macro_f1": 0.15613093674207978,
+      "progress_macro_f1": 0.16664413985366444,
+      "delta_progress_minus_baseline": 0.010513203111584657,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "b421efb745f16d43accdcf8378d840562d81bec66d81af7c05b1fe8945563418",
+      "progress_summary_sha256": "3a15f8b161e751cb5eacd819342b490b94e9e1e6e8cf196edc4f86fffb598515"
+    },
+    {
+      "budget": 1000,
+      "seed": 56,
+      "baseline_macro_f1": 0.14875274955594783,
+      "progress_macro_f1": 0.14875274955594783,
+      "delta_progress_minus_baseline": 0.0,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "b86725e783cb63613097bbd2888fafd19188e605090b2cca9323d74701a1bdb7",
+      "progress_summary_sha256": "0864d5eb819262bd653e1629c10cd56a51846f305e4904b9c1a6b0d4c9fff85e"
+    },
+    {
+      "budget": 1000,
+      "seed": 57,
+      "baseline_macro_f1": 0.248710883709475,
+      "progress_macro_f1": 0.23969066070940923,
+      "delta_progress_minus_baseline": -0.009020223000065775,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "b491ca438c8e16040f3b419bdc84cb43f093d7c1a08cc47b94972888d3c79e3a",
+      "progress_summary_sha256": "8c1096e569eb57f58a09b34c708830d46289af74182ce36d147b5eaab20ffa4a"
+    },
+    {
+      "budget": 1000,
+      "seed": 58,
+      "baseline_macro_f1": 0.06849965307621776,
+      "progress_macro_f1": 0.06849965307621776,
+      "delta_progress_minus_baseline": 0.0,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "28e0a0272a784420091c76cf36e1953afa2485b74fe77d7f1c704dfbdc883c6d",
+      "progress_summary_sha256": "8f03d8f36ed3fd5c47af1ffc34df288c5d65c700ccf6ebbe15f865dc916aabca"
+    },
+    {
+      "budget": 1000,
+      "seed": 59,
+      "baseline_macro_f1": 0.10581363743504531,
+      "progress_macro_f1": 0.10581363743504531,
+      "delta_progress_minus_baseline": 0.0,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "70fe3f843728a99d41aa28da15da1f676ea939eeda68a4817fc1a819d8d706f7",
+      "progress_summary_sha256": "3bbd6ab7af82a16355c5f05fc938463460c7611d806d53a590f4cf1b941707f0"
+    },
+    {
+      "budget": 1000,
+      "seed": 60,
+      "baseline_macro_f1": 0.06456214426477715,
+      "progress_macro_f1": 0.05647688006676543,
+      "delta_progress_minus_baseline": -0.00808526419801172,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "59a685615eeb080079f18e5d242219dd44f0207af46197fe85be423a28c9fc89",
+      "progress_summary_sha256": "d0eb955eb2acbdc220dcbf74c1cfe3413fc06a31391acfd5e602fd011635840a"
+    },
+    {
+      "budget": 1000,
+      "seed": 61,
+      "baseline_macro_f1": 0.04427104175003335,
+      "progress_macro_f1": 0.04371286227386332,
+      "delta_progress_minus_baseline": -0.0005581794761700329,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "34a28e91cbad21801765534609c711a53fbdf9ec051d6e2f370d34f5fe51782b",
+      "progress_summary_sha256": "d27975598ab2d87a0896e37e07c32afe95170c25161f7d1ae57b37ca5944eff9"
+    },
+    {
+      "budget": 1000,
+      "seed": 62,
+      "baseline_macro_f1": 0.03924291281847881,
+      "progress_macro_f1": 0.04242002070413822,
+      "delta_progress_minus_baseline": 0.0031771078856594123,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "8a118e887a876ce128ec26aa76eeb8ce2aefadec02703285115a4c9315439a02",
+      "progress_summary_sha256": "7223dd1be3768c06eb01eaa6ee830b44408534d65d20048e3f51380eba076838"
+    },
+    {
+      "budget": 10000,
+      "seed": 53,
+      "baseline_macro_f1": 0.16392527926293102,
+      "progress_macro_f1": 0.16987882785493713,
+      "delta_progress_minus_baseline": 0.005953548592006114,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "2f6c79258db7d3f5aa55cedd066427d855dda844d5793ae10bfeb5d0af0b9e96",
+      "progress_summary_sha256": "bdf3ab33b7db4c518f4e8d5d8e03a0e452cc12f3a7cc60c9021817a6cd1b735e"
+    },
+    {
+      "budget": 10000,
+      "seed": 54,
+      "baseline_macro_f1": 0.2737706559233952,
+      "progress_macro_f1": 0.2954582172829498,
+      "delta_progress_minus_baseline": 0.021687561359554575,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "7c52ff7e9cfc6bc5da58ec4b683c37433346679f0798488929f86f641b13f43a",
+      "progress_summary_sha256": "d24392651fd09e4f2b93768613068675d58b7a0d90db17eecd6c092f9bb193d9"
+    },
+    {
+      "budget": 10000,
+      "seed": 55,
+      "baseline_macro_f1": 0.16269372875090019,
+      "progress_macro_f1": 0.12814136675616752,
+      "delta_progress_minus_baseline": -0.03455236199473266,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "2df68a57686a426b5a48b287aa0b112c68f5ce32cacf17f1a5eb38ce6fcbf906",
+      "progress_summary_sha256": "b3adec17351dcbd1df8102fc74567c4a8d23ee9ad526b2f34aecbf22b9a68671"
+    },
+    {
+      "budget": 10000,
+      "seed": 56,
+      "baseline_macro_f1": 0.21341837038404962,
+      "progress_macro_f1": 0.2081625709772037,
+      "delta_progress_minus_baseline": -0.0052557994068459235,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "60edd7fc2c1ce432c0b531ad27fb8a7873c40b45d78a62dcaf769b8b4f4e8423",
+      "progress_summary_sha256": "76895019379b478e69b1b1f41dd100b19fb1f51345b6f4e44899a18145111843"
+    },
+    {
+      "budget": 10000,
+      "seed": 57,
+      "baseline_macro_f1": 0.18911101985604437,
+      "progress_macro_f1": 0.20032912600464567,
+      "delta_progress_minus_baseline": 0.011218106148601303,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "41a95db1427b04b3a94b8ca38d8080f4fedfc37bb986abca07c7fd00e6c96186",
+      "progress_summary_sha256": "440907d7f1d392dd60ff9936ddc68317cff627ef234a727d3ef5922a57d46ff4"
+    },
+    {
+      "budget": 10000,
+      "seed": 58,
+      "baseline_macro_f1": 0.12766969341027512,
+      "progress_macro_f1": 0.11821438371397473,
+      "delta_progress_minus_baseline": -0.009455309696300387,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "48aa6a67f6dfe2f1311bf3f5e42ac2ef811fa51da6a688953bdf667d8073622e",
+      "progress_summary_sha256": "b27def0526b9cfed8573b49c58745c5a17948cf73116f5e5a96ae55c12114148"
+    },
+    {
+      "budget": 10000,
+      "seed": 59,
+      "baseline_macro_f1": 0.2414791346561382,
+      "progress_macro_f1": 0.22773965248411634,
+      "delta_progress_minus_baseline": -0.013739482172021866,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "1c7d65ef6c602cef137c5fbd6296c8f4bbea42e67fdecae3cf39ee9173452b6e",
+      "progress_summary_sha256": "d252065c64fe91a2969010160dc025446a3295d20f0d1df95a7f28bcd4b2ea54"
+    },
+    {
+      "budget": 10000,
+      "seed": 60,
+      "baseline_macro_f1": 0.18385252553096673,
+      "progress_macro_f1": 0.27896673936541677,
+      "delta_progress_minus_baseline": 0.09511421383445004,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "564f4354101cf369b453a35244978b5c2e493c4b469216706461f7393b01696b",
+      "progress_summary_sha256": "9544d8ca2427c94a6bb4fe5c8ddab0af8ad43b7da2f37ccedc910a5f86b89b9c"
+    },
+    {
+      "budget": 10000,
+      "seed": 61,
+      "baseline_macro_f1": 0.10506230831524173,
+      "progress_macro_f1": 0.14355301164301046,
+      "delta_progress_minus_baseline": 0.03849070332776873,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "93f92c6a6a336eb83e6101db3a2309125575ba0826f0ee9e24693a2bab9dff4a",
+      "progress_summary_sha256": "8e3f5a6a046a75b9e20a11667cd86933071a8577e15a4c982dcd24270078c8f1"
+    },
+    {
+      "budget": 10000,
+      "seed": 62,
+      "baseline_macro_f1": 0.22290511901612456,
+      "progress_macro_f1": 0.23935092513561837,
+      "delta_progress_minus_baseline": 0.01644580611949381,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "c2a41b69b3ea0753fa90d7cd2961d6f3a5b30c11daaec218bb8761b950859a70",
+      "progress_summary_sha256": "265b68ab1c47f94b8f465efedcba24ccaeb3c0f77215eb9987c69f99f7140e2e"
+    },
+    {
+      "budget": 25000,
+      "seed": 53,
+      "baseline_macro_f1": 0.27610618826600547,
+      "progress_macro_f1": 0.2820809855201165,
+      "delta_progress_minus_baseline": 0.005974797254111042,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "62a1e38e69d7387a5980aeb9111da58162e39664fc2f0d096d9ebad67b3f5888",
+      "progress_summary_sha256": "f8295f9b0a9a4e2c008af9feb3a75eaab15b542787700d249f6a73d08a78363e"
+    },
+    {
+      "budget": 25000,
+      "seed": 54,
+      "baseline_macro_f1": 0.49597528483073505,
+      "progress_macro_f1": 0.3419352680443772,
+      "delta_progress_minus_baseline": -0.15404001678635787,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "779bb477fa992b52536c8040f8672f7412d91545ca1c714741fa38e19073537f",
+      "progress_summary_sha256": "10c593564dd715442ab7e09d0dc9fe393710ea6ff2c522e16b74dd8e9a294745"
+    },
+    {
+      "budget": 25000,
+      "seed": 55,
+      "baseline_macro_f1": 0.297959258932801,
+      "progress_macro_f1": 0.31372540023928314,
+      "delta_progress_minus_baseline": 0.01576614130648213,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "7a0e3231ec090f68296c68e08d676397afb71d2b57db4c22a1b3f05685f18144",
+      "progress_summary_sha256": "feb3493573204febaa641acecda14fb9d16ea7c110c6aa6277bd97cb5f3039d6"
+    },
+    {
+      "budget": 25000,
+      "seed": 56,
+      "baseline_macro_f1": 0.32335988443107133,
+      "progress_macro_f1": 0.2429568612778935,
+      "delta_progress_minus_baseline": -0.08040302315317782,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "89a3a929d32fa63cef446c411ae7d5f59e002e0ee44949df45c8e72ed9af08b6",
+      "progress_summary_sha256": "b4721c7f7f8115ba3f0ec6c6d70d86607f452bf6b125c1eede222d8cedb53bdb"
+    },
+    {
+      "budget": 25000,
+      "seed": 57,
+      "baseline_macro_f1": 0.2229663788398728,
+      "progress_macro_f1": 0.2496819744086954,
+      "delta_progress_minus_baseline": 0.02671559556882261,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "185785b322ba9bcd1f6f5fc2c92ff14c4ebe890119bc14986e66c8952ad60704",
+      "progress_summary_sha256": "447982cd6e9bb608d723af43c6c3b2048e76a0e50d788f9a1762d8e555181e95"
+    },
+    {
+      "budget": 25000,
+      "seed": 58,
+      "baseline_macro_f1": 0.24314493303174986,
+      "progress_macro_f1": 0.20988332465085882,
+      "delta_progress_minus_baseline": -0.03326160838089104,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "a76a61b9d2df87271027f2ff77f2b3cfd0c4e10f8d0192bb8519bd4ca175e30f",
+      "progress_summary_sha256": "3f13a3ee1d84b2df544a93cc18a0eb0c2d7cee998a3951fcfa07b88db7c20c87"
+    },
+    {
+      "budget": 25000,
+      "seed": 59,
+      "baseline_macro_f1": 0.28328352020931,
+      "progress_macro_f1": 0.24572647434473863,
+      "delta_progress_minus_baseline": -0.0375570458645714,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "6f7b12bdebf04f1ceeb4a7d36ad9884db88e2fb7c5764ab065615a151b605e3d",
+      "progress_summary_sha256": "5ace44458c92f6cbeecc45cd3146daa74595e62cc4412d443168cae161b99bfb"
+    },
+    {
+      "budget": 25000,
+      "seed": 60,
+      "baseline_macro_f1": 0.37916186037546346,
+      "progress_macro_f1": 0.41355631307906343,
+      "delta_progress_minus_baseline": 0.034394452703599976,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "17a5e742f043eed74c64c9659951dc608d34200707078a0606957b730bf02a1b",
+      "progress_summary_sha256": "902b2a2616d55a5e3b314ce56b7a738c7e9710c42750a3f4ba6c1c0938679900"
+    },
+    {
+      "budget": 25000,
+      "seed": 61,
+      "baseline_macro_f1": 0.2990677909584816,
+      "progress_macro_f1": 0.2707034423461943,
+      "delta_progress_minus_baseline": -0.028364348612287316,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "4e6c55ba78037e386c4e5e0c5d61adf344a72698d7a314b9503eb450d60ee67f",
+      "progress_summary_sha256": "70ae23da680950796fa9f93346d54362a9273458e53d71b29205d826c9b33ec7"
+    },
+    {
+      "budget": 25000,
+      "seed": 62,
+      "baseline_macro_f1": 0.3388390228846612,
+      "progress_macro_f1": 0.3312096307114362,
+      "delta_progress_minus_baseline": -0.0076293921732250025,
+      "heldout_samples": 2785,
+      "baseline_summary_sha256": "d27157285e3b7b48cbcc0a01acb5c70b5e19e495f490f413e5591fda552b926c",
+      "progress_summary_sha256": "6682974b5852de39ce74bbafb13959f36edf1b8b459ec4580c3b4b06aed08671"
+    }
+  ],
+  "interpretation_constraints": [
+    "The primary inferential sample size is 10 independent seed-level values, not 30 budget pairs.",
+    "Budget-specific tests are secondary and their three p-values are Holm-adjusted.",
+    "The exact sign-flip test relies on sign-symmetry of seed-level differences under the null.",
+    "A non-significant result does not establish equivalence or absence of an effect.",
+    "The tested intervention is the addition of the normalized stream-progress state input under this protocol; broader open-world or universal-optimality claims are not supported by this experiment alone."
+  ]
+}

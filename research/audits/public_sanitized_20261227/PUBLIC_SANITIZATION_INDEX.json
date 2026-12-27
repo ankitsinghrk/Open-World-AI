@@ -1,0 +1,1156 @@
+{
+  "document_type": "public_sanitization_index",
+  "created_from_workspace_relative_paths": true,
+  "file_count": 164,
+  "entries": [
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/individual_audit_summary.csv",
+      "original_sha256": "00436ad3a81655a193b6bbc6b1b0ec902ae25cbbc8651fe71d93da54a679cfdc",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/individual_audit_summary.csv",
+      "public_sha256": "00436ad3a81655a193b6bbc6b1b0ec902ae25cbbc8651fe71d93da54a679cfdc",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_01_paired.json",
+      "original_sha256": "4fd0bef4a9cb6635e586222e6987ff66fe83dd3fda4ac6f6605a3d9351589efb",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_01_paired.json",
+      "public_sha256": "f9882d692ddd7b1f4834f12c093fb5d128d68233fb3399e52767a2c91e37c94b",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_01_paired.log",
+      "original_sha256": "88160853dd7f00c32b1e382b4f6d655e5215c4a892f1704f43ed99825647c618",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_01_paired.txt",
+      "public_sha256": "2805eda08888d35c0c8f4deff1df75e3801542c9471fa7f115984829c8ee266c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_02_paired.json",
+      "original_sha256": "9e0854e243f0a0e534ad5437a5088c1e379e2face7ffbc47d6ddcf992687dbdc",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_02_paired.json",
+      "public_sha256": "5420e07ca5f583ea4e45b595e7f51d0de99988cab57b6daa02d6139799c6f479",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_02_paired.log",
+      "original_sha256": "848f5ebeaeb32b966b0274023f90c93ef07ff324a47699608fcb668e28bf5ec3",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_02_paired.txt",
+      "public_sha256": "86601a4cd65cf9ace6dc83c69df7f1b9b6693083d83b00eef8f1e1ed50c04b53",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_03_paired.json",
+      "original_sha256": "b482615415339f6035cb5c4377d2a96667f820210dfd1f83766ffe9dcd315bdf",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_03_paired.json",
+      "public_sha256": "e729ae2e09e3986e2572b0f8d607e6ae5097b222fedd7253934e0407364fe1b1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_03_paired.log",
+      "original_sha256": "90412fc06f849874df2e1c7de1929f6bd1f45077494632b87346b87c1d208fa1",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_03_paired.txt",
+      "public_sha256": "78ade3a4928656396edb01e26a6a88f04151c0e7b7b9d91d16b9e35dfea5ad41",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_04_paired.json",
+      "original_sha256": "fb8b139fef9ccb82b2100cb6e5de5a59673e780cde2925a468aaea02306c45be",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_04_paired.json",
+      "public_sha256": "0f2134ca0436f8574857082dcae929cc1a440fda8c4a908ff1438c1fa22b9bfa",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_04_paired.log",
+      "original_sha256": "07f0aab2bd9a913f5a565f7136a985ef344d27900eaf9a3e6945e2dcf2dd67ee",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_04_paired.txt",
+      "public_sha256": "768610b96148add0159a4edf02d994d4111e47a1eb0b2a507c57dfc9359192f5",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_05_paired.json",
+      "original_sha256": "14edca0a26b3ccb190180a506f182bcb0cd253eb5be2b7a9c32a04b3b1f74ff7",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_05_paired.json",
+      "public_sha256": "9e69d8ca61e09b16d6b49f2ec3124ffe3b055277a205dd34a591ab3a81542309",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_05_paired.log",
+      "original_sha256": "0ca276624617299a37ae06e41ed97a2b3b10694f087ba59a134472afb2a6d13b",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_05_paired.txt",
+      "public_sha256": "831dc4e15fcda13154fede504d8840cf4e3fdd36609e4203972e4b6aedd8986d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_06_paired.json",
+      "original_sha256": "4c940dec8530a0c4ec802b941af5be91fa80fa27d8552dc10f5ff4ff5ddb7c37",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_06_paired.json",
+      "public_sha256": "9be12886847ffd6e95a644d133302bdd4fe8c37d6b5b4acee7393d533ab31809",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_06_paired.log",
+      "original_sha256": "984c4445dc2c55c2926e8cbfbc409908cc3223645d8788d7ab71996322bccdb8",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_06_paired.txt",
+      "public_sha256": "32b4270fa467b80ba08a6f4414b2a470e2fabaa44d290fc84eb527ec9b9928c0",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_07_paired.json",
+      "original_sha256": "9ebad479a51b5b4aa12db0e71dd9658ffd4bceb9d518eb689aa72b8b37c37066",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_07_paired.json",
+      "public_sha256": "bd94227cfc4fa11775d5ca05987145a66437bc07ebfe025b0d67d1831ee5285d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_07_paired.log",
+      "original_sha256": "38c7e4990eddba57d38a267cc5294ca4f6d89ace2edee2ff86cad9dcc6447cd7",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_07_paired.txt",
+      "public_sha256": "35dcdbb3b3d19a44d079fc6303ffce855793dc40d397501d7e7d70338b855eb1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_08_paired.json",
+      "original_sha256": "1ae860b0e7147d95c7f78ebc419631f51d551097ceb432435c82ed4d655d6694",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_08_paired.json",
+      "public_sha256": "ce56f53effab1d78fdca9f652eb54e7e889cae1906bd6a81884201a21bb4ba99",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_08_paired.log",
+      "original_sha256": "9fd07844fdc6670ad36a25ba56330fdfa5eeafb8971b2f471111461cdedd760d",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_08_paired.txt",
+      "public_sha256": "b80e2f81ed7147b18029934507ceb3b1b7b73bf576e925067e8957963a8ed223",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_09_paired.json",
+      "original_sha256": "31982ad3ba88768d4b4d0070b401b15ab92a714eec840c9c0bf6cef1580fb3c7",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_09_paired.json",
+      "public_sha256": "d958be31f0af0f00cacb6c6d837eba5ea72fe274b7829bc62e44f563b18303cd",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_09_paired.log",
+      "original_sha256": "aea490cb51bfd57ac13b9004d8e2c939cb5a82562804e69ec564cb06d6c84682",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_09_paired.txt",
+      "public_sha256": "d23ad1efbfb407f6b0e0199252dd22918adda0cfe6d1347353d7bea9507faf7a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_10_paired.json",
+      "original_sha256": "9ecbb3f928563f82913e6f14140c5d7f649dc90d953457f57265b00476c92332",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_10_paired.json",
+      "public_sha256": "71a0f3c8d0d283072ca453314f1f36207cba79ca9c30d00594527a536bc2f4b3",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/pair_10_paired.log",
+      "original_sha256": "7d45cbd0986f0c314392196d0a46060a0394ec5c2010c321576af0fb27343527",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/pair_10_paired.txt",
+      "public_sha256": "1a7b85a4f11560334ca0131c78e2fd4d9ff724c6732c09e1fb230d4c6c52fd68",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/paired_audit_summary.csv",
+      "original_sha256": "987e2e7df7e3cbb735718e40d56584b80bbd1bff058912c4784a2d4f50894667",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/paired_audit_summary.csv",
+      "public_sha256": "987e2e7df7e3cbb735718e40d56584b80bbd1bff058912c4784a2d4f50894667",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/prefix_validation_summary.json",
+      "original_sha256": "7f7c1bebbc8d8aa061d59bf70bb5015189c83107dbfc98104dcf28f74f0feaed",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/prefix_validation_summary.json",
+      "public_sha256": "b09b7f5c8d34ac1ef613d1ad66933549b5a84aafdfc60fc96cd5181e98f079e2",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_01_individual.json",
+      "original_sha256": "26e8b968017701e479d222d1656eadd759bd1fb82795dbd34792bf51f7b640e8",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_01_individual.json",
+      "public_sha256": "0d76d5e98c614998c4bac3fa6ed62e3140057481a163826989835776360f3af9",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_01_individual.log",
+      "original_sha256": "e4b613ede8f65f586ac939c6881bd039ccdf06a0f182e9ffc79b54d8d05f91b8",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_01_individual.txt",
+      "public_sha256": "06ba04846d9681ad6f598c1aabddcc90018a1f0e032f18bb8de2ee13b320dbf1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_02_individual.json",
+      "original_sha256": "71c12596fd275c0ad0f57515193ef21f0382aec67688377799821ae3af771ceb",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_02_individual.json",
+      "public_sha256": "657aa35aa34f1ac63138be599e99b913c4ded063d8beb9a27f662628d359bd3a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_02_individual.log",
+      "original_sha256": "856537cf486b844ece82135af0085d84c99e0660a9299ae8e51a9af735656930",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_02_individual.txt",
+      "public_sha256": "d72ef2b24a87ef07b91abb96e77019abd0bb96c1b6298c05e54ca7c14f1bc83d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_03_individual.json",
+      "original_sha256": "6f1b0548e1b0fc112cb521a310f1d42af4cdd216848b23e73a6d568096c159b2",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_03_individual.json",
+      "public_sha256": "97646e0ca2b8a60ed9fddc10e8118a568e7b72113cbf181793642e7d89d3091a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_03_individual.log",
+      "original_sha256": "0de26af81c165a25e675b1d3340cd66e726a5807eb88b75b30b1eda8bddb2701",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_03_individual.txt",
+      "public_sha256": "7681cc5b5ea7fa391b1ca7c4589149c39b878f28cd817a75cdfd11c47a10fb12",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_04_individual.json",
+      "original_sha256": "035a9ea3382a73529a50b0945ba94e88f2267713e050570aa557930fc9f3fc92",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_04_individual.json",
+      "public_sha256": "272bc74d1da61deb480f8c2eb62d2105c8cc4daea8fc9a10a743e02e1dfaed04",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_04_individual.log",
+      "original_sha256": "c275e6ca9dd8dd5899327200ffba01986e9e01bc9a8fdeabcc76815b1ec573c6",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_04_individual.txt",
+      "public_sha256": "3a20c591add337aed260cff637a7de83f62fd1418c5fcbd5c0675eb77f6fbaf6",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_05_individual.json",
+      "original_sha256": "76db7b8f385c026e8ae07353258f77d9cfe7b3d92b19fc13ff1dc7bfd73a6891",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_05_individual.json",
+      "public_sha256": "0a8b9a96158ea06aa13ba83994edfd0acad52dcff8067a25baaec9ffd1693771",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_05_individual.log",
+      "original_sha256": "6e8c0151bd88715258e080ffcc7a5697fbe2385a2b877a0c939eae7bb1c32c3b",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_05_individual.txt",
+      "public_sha256": "6f35100ffb3b51d24c2038c6c54dc7f7774040aae8410cb9f0f54918f42a096d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_06_individual.json",
+      "original_sha256": "a423c085e130352659efef778dececc5ea80b361373b2f5d3cc38ebac8bb14f0",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_06_individual.json",
+      "public_sha256": "3c4f06a4b4f9e4fea6d1f092efa41febe006e97b577ad5fa7cbe872c29fd0ff1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_06_individual.log",
+      "original_sha256": "d24a58cd049940dec1b4335348d088700d1a8493b6d43b10c7acf85a7eea852a",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_06_individual.txt",
+      "public_sha256": "044377ecfc517aac42b6766f97b3112f4d2fcf4e59068eac28029a3ba66fa7c7",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_07_individual.json",
+      "original_sha256": "42658e03189f3ee2eb439af1d0f8e545e11d826dbd894b2f2177ba0278335ec7",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_07_individual.json",
+      "public_sha256": "dd52c659eed1eee095577c2eef84194fef60aff1c517ec5aa80e8ec5a455a2a1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_07_individual.log",
+      "original_sha256": "e50efffa31786f1ea68e04cc4edc0cc05a0131d41146a48ccd4c9d2f90c7867f",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_07_individual.txt",
+      "public_sha256": "a4f185da205ce70e290ecc404e16c925adfdb24e3e44ea3773c4fb2fa8306806",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_08_individual.json",
+      "original_sha256": "14a947674962b1285a63022165dfb1bec205f4e021869e779e469d7e599cf296",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_08_individual.json",
+      "public_sha256": "9cf64fb0f76ced52eedf708df072543f3da9b3142ee66a2d4cd9ed8948b00836",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_08_individual.log",
+      "original_sha256": "344288c2ac993ecdb98c6eee92286d019410c165194d3893ec3c1589f70fb26e",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_08_individual.txt",
+      "public_sha256": "f52ce3b0c6e3dfc1fcbdea24716a1deae385c154df7b7621cd8a230ce7432678",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_09_individual.json",
+      "original_sha256": "8971e64fca80a0cda4221430945aae885d6e0b15965c9d225f103c395399eaee",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_09_individual.json",
+      "public_sha256": "09a6c94db07f31bc3454c4575c031cd7d7519e24743058f4c59a6df971f8322c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_09_individual.log",
+      "original_sha256": "57c03113a25302a11a403dedf9b95eb15f5c4eb5d973a8714ed276e565086748",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_09_individual.txt",
+      "public_sha256": "2909c1bda9b99bc58259839ffe2521537513bcb1b30ee675cfab5cd2e33e2ccc",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_10_individual.json",
+      "original_sha256": "75c715a4d6926caf3ca2a6587fe3eb768845d73e74d327f41da8103aabd826e5",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_10_individual.json",
+      "public_sha256": "7a30ff818acdf936a6704a966a0ee16565c01082acf9a2eff5c6d83d2261715c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_10_individual.log",
+      "original_sha256": "3cbc0eacb5dbe29757c889637cc24f7b92d3f67c586b0035e47ae17ba9f5b239",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_10_individual.txt",
+      "public_sha256": "048cb574fab743d69d9f720b771fb2272e4306a2640dc810f08959e0fff51de1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_11_individual.json",
+      "original_sha256": "cf6c88bc7fae3d1a3cb3bc2ce60cb4fcb5d4b3d78e0b0367a7c0de64883287da",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_11_individual.json",
+      "public_sha256": "33508ec8799d2a856ee3ed112e1737e911b78e5dc305ad4032098197b6a5bb8b",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_11_individual.log",
+      "original_sha256": "4082f4ffed4aa30633b8d7d7525fdcc38b7c99f15eecee2bd93a41712b5d9edf",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_11_individual.txt",
+      "public_sha256": "092456c3e96111dcb236162330a42b92171c7b7a1a82fc63be634885a21c17c5",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_12_individual.json",
+      "original_sha256": "388a3d46622528bfff0df1f3ff692ad2333b5bb828c685933e3141cbf555c96f",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_12_individual.json",
+      "public_sha256": "87f4492f0467302a53249e699b0dd560d325cd0f5762138c8ed537590ef48138",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_12_individual.log",
+      "original_sha256": "3f439069c7f776ebc83013fecc48caaf05c521e136f8ccfe536ebfe941bc2e31",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_12_individual.txt",
+      "public_sha256": "6c11a5f15821564ee23a24848e2496ae514a409ca67ba080852914d0e5df3ff2",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_13_individual.json",
+      "original_sha256": "21fe1beed79acf656b7a9b2923278c75be10aab12d9827b9e7835e02d37d4737",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_13_individual.json",
+      "public_sha256": "9678177b5bcbb2cce7fe0c13449aafedeb0a2196c22d07fe7904b2279fe43005",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_13_individual.log",
+      "original_sha256": "af026cf10902684d4c565e117e1d8b4a16a371546098e083df1ea93880c99f25",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_13_individual.txt",
+      "public_sha256": "5d34673a42978c050631afdd969319df20741b79cae844278ec77c16bc5cb922",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_14_individual.json",
+      "original_sha256": "7d4be8e4c3db03e51ca46942aa995c1737356dd6edb41da022bc4dfe2f7d7e22",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_14_individual.json",
+      "public_sha256": "a968d2ec762998ff409d71b6f2600c20bc413e9627cf7bf1979ab71cb275345c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_14_individual.log",
+      "original_sha256": "d74dbf04db249329accf976716a01adca8d50cdc0ea24c84a1159af8a8405ff9",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_14_individual.txt",
+      "public_sha256": "cfea6e4f9514671a7e2bf4ed36fc6a5c943d0658c8896642353858400d6635a6",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_15_individual.json",
+      "original_sha256": "fbede4169e9934fb4c71b8cd9e7d9df0c8009507eec3ad4fca586a0bc4f99ea0",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_15_individual.json",
+      "public_sha256": "c36f7e241e9e850edca5d2cc4cacc68364339306de4206dc49a0d2a3ef08f54a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_15_individual.log",
+      "original_sha256": "1e266a912a1159c84194ae903569a8069276a4f75c69fb199ff77f331fc1a935",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_15_individual.txt",
+      "public_sha256": "bf723675c71c1cf2bfebc4866aaf5121415aa5760da58ec0530f3129eb5b4ae9",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_16_individual.json",
+      "original_sha256": "63c032669a1d031abfb81d4332d7be4c22adb7643c2845bc6d32aab23c03e2db",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_16_individual.json",
+      "public_sha256": "089607f2b4f074eea9b7ab7d52ff59d990b611336284a625ef0ac6b719e58f9a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_16_individual.log",
+      "original_sha256": "792ea14c5e1c3a2db365fc3846171a6058f2f835f601d9737fba66a406b4a11d",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_16_individual.txt",
+      "public_sha256": "9d2018d555415fe946bf62f7ea23df4218932cbc1ede955e14cad39225136437",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_17_individual.json",
+      "original_sha256": "89dc97cdef78fe8b595474ba8fae3b24905ff74059851d7780545f37345f1e9d",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_17_individual.json",
+      "public_sha256": "ae8000a0dd59ff311bfc76d27513d0c7d53ddcef4ba78ee9b5bc444a857db67d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_17_individual.log",
+      "original_sha256": "feef0d1dc63811ae2c5166e1517999e744190669aa4ee93e46660fdc279aaf88",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_17_individual.txt",
+      "public_sha256": "aaa2fead2835c9adecf1732c337c2c9297d9ec737bf4f5abd271aeb5d4bd70cb",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_18_individual.json",
+      "original_sha256": "197cd57564e5606fc9bf76511fadf3c4ed2a7ffe8ad26a7204b677b0dbf2bdaf",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_18_individual.json",
+      "public_sha256": "8315f500e121ce8ee09ec9dcd0b0f5dc0bc1ed5927a19f7a69ad69795907c7ab",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_18_individual.log",
+      "original_sha256": "7cf6bcfc3da91bb07fa017247c5b6859091f54656e6c6ef6331d0b3574f0b38c",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_18_individual.txt",
+      "public_sha256": "e2dbc5211c61e09c5bc091ec36ba3062cc9d48dda4834fbe08357c1c1176561d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_19_individual.json",
+      "original_sha256": "20ae9c63eefd7f81704dd54e29399a437cd3c458e8fbb6f6f03bb726c88c035d",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_19_individual.json",
+      "public_sha256": "899bc372af8cbc6436ee7e210d6f993284dadb37e9f8fea9deaf7f4ad1c5835c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_19_individual.log",
+      "original_sha256": "2008c2e892612b6db0833d2563fd227a48028b7c919a24ca72da7f1443fbe931",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_19_individual.txt",
+      "public_sha256": "080bc39ac4e99966e8f4c891a14d60113377835ca8431f5c21d1e91220350126",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_20_individual.json",
+      "original_sha256": "e0775bd934e952531a17cde04d53b0649b1603c9726307bb09888cb868fa9a01",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_20_individual.json",
+      "public_sha256": "48d208c0c727d2ab5de2e932100ca84a4bfd4024f6305bcb902ab69aee5e173a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_20_individual.log",
+      "original_sha256": "6dff40c4e80889e0fd7ee70b87f7df4110a119dbcbdf88604ce5d7207145d674",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_20_individual.txt",
+      "public_sha256": "f432b9a592a6e5c619f02b59e46e8daf4f1ffa2995170428004b5da2f61a25de",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_21_individual.json",
+      "original_sha256": "bd7778295b70a616e7e7312ec22306c084087c1bb40e4ca0ce49886c0a60f3d9",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_21_individual.json",
+      "public_sha256": "3d443e29e64c7d1811f6fcaf40696ff2016d946bce8e42a4a9b3dfee2865308a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v3_prefix_validation_20261225_212939/run_21_individual.log",
+      "original_sha256": "ac0b9f22d96dae0487626a5ba5de5b0626015a4d570b573f4ed3febdf7ebc8d5",
+      "public_path": "e5a_v3_prefix_validation_20261225_212939/run_21_individual.txt",
+      "public_sha256": "369521a904edf2bdfc723484be00d177cf1c997e94196e6876a53f89ec0bef65",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/individual_summary.csv",
+      "original_sha256": "a90680f38794cb6225c91614a7cb4305581401242d6d17186c3b8916321738e4",
+      "public_path": "e5a_v4_validation_20261225_215915/individual_summary.csv",
+      "public_sha256": "a90680f38794cb6225c91614a7cb4305581401242d6d17186c3b8916321738e4",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_01_paired.json",
+      "original_sha256": "72896241acde8da3c60b6a6151e2d39b712ab13e30ee8720275fada410db9627",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_01_paired.json",
+      "public_sha256": "1897d258f65c0774ab00874ab53361d393986f36d44b086ee7bcb291a9d0b028",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_01_paired.log",
+      "original_sha256": "ad951454e2b601149f866ee4671983f0f1c71c700aa5b01fdcf4014feb58ea8d",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_01_paired.txt",
+      "public_sha256": "7b60b01f0d959c716b1dcec992d6482bd67be26b613abc6f6f2d4c30bb0b0b4a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_02_paired.json",
+      "original_sha256": "e6b649329d0268781590718c36923146ac930f103e93d573aa70bf5d67b3d06d",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_02_paired.json",
+      "public_sha256": "f9ec82e6b57186740ed0882e9e3ca300febad36ca32ccd009222d3a3d165abfd",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_02_paired.log",
+      "original_sha256": "e90f779cf4aac88b3867da7c5cced97a823b2e4cb51cf94ca70a6971876645e7",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_02_paired.txt",
+      "public_sha256": "c1578b4d257f73c157234ed9f24ad0df4bae0e372df87c0b9e60a9c4a67b2467",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_03_paired.json",
+      "original_sha256": "b482615415339f6035cb5c4377d2a96667f820210dfd1f83766ffe9dcd315bdf",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_03_paired.json",
+      "public_sha256": "e729ae2e09e3986e2572b0f8d607e6ae5097b222fedd7253934e0407364fe1b1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_03_paired.log",
+      "original_sha256": "90412fc06f849874df2e1c7de1929f6bd1f45077494632b87346b87c1d208fa1",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_03_paired.txt",
+      "public_sha256": "78ade3a4928656396edb01e26a6a88f04151c0e7b7b9d91d16b9e35dfea5ad41",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_04_paired.json",
+      "original_sha256": "fb8b139fef9ccb82b2100cb6e5de5a59673e780cde2925a468aaea02306c45be",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_04_paired.json",
+      "public_sha256": "0f2134ca0436f8574857082dcae929cc1a440fda8c4a908ff1438c1fa22b9bfa",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_04_paired.log",
+      "original_sha256": "07f0aab2bd9a913f5a565f7136a985ef344d27900eaf9a3e6945e2dcf2dd67ee",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_04_paired.txt",
+      "public_sha256": "768610b96148add0159a4edf02d994d4111e47a1eb0b2a507c57dfc9359192f5",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_05_paired.json",
+      "original_sha256": "0bc5b784746f999402c30a2135577136f9a26db9d002dafc5cfadc1f6b1eb8d4",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_05_paired.json",
+      "public_sha256": "ca99be93e0e0cfa5053044a759736180680da7e050ed61eb90bf3c27cbed847a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_05_paired.log",
+      "original_sha256": "478d494b398d84451ecc868f302b5fb72a501a7bac02830d2f5249213f07973c",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_05_paired.txt",
+      "public_sha256": "0282f58bead93dc06479d50e98b2cce569b20e59908e206333b04d79d4a37bb7",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_06_paired.json",
+      "original_sha256": "50631b0e8b69777a653203caa62078e8439620033319b3be83cc39eccd59c74f",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_06_paired.json",
+      "public_sha256": "2ed0378fc70825999b4fba410e7857ec86867d39abcaae6e00cd3e5cb7d48d60",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_06_paired.log",
+      "original_sha256": "417852f78e5b3a71d3ea1c7c9cf5a34915f2e75d747de5d0c3946d6e67e4bdb3",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_06_paired.txt",
+      "public_sha256": "8278d78f39b318dddc359a1715776cd9d646c007ea13d5fbe2865dfeacf2fab0",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_07_paired.json",
+      "original_sha256": "d2fb77ded7ee22f5e275a5d23b71c4291beebadf2d1ae9bf77dfb98ed4d8e0f1",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_07_paired.json",
+      "public_sha256": "db9359b270eb1469fc9f554a04f2272328339b4c4f225284f864fe0338c9e688",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_07_paired.log",
+      "original_sha256": "6bca42046deb84bbaeae1978c64a5685908659d7e6b4faae6c70a9633d6d583a",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_07_paired.txt",
+      "public_sha256": "5d2faa9c43772cac73de0f3d08245b833a0c286ad9c8036b620bb7b6fdc16714",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_08_paired.json",
+      "original_sha256": "626f9025c5f0829e67e1e00762c3346e656e3743c2fcc3e9794cdd33eb53dde5",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_08_paired.json",
+      "public_sha256": "a3a9d941149f50f9d110c8f7253baa751c9344cc98e1f3ed98950dbfeaf0f11f",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_08_paired.log",
+      "original_sha256": "4942f1f05d9e3f1ea9ba748256d0b81ce93bcce9b4127669e4cd883f02dc1d30",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_08_paired.txt",
+      "public_sha256": "f3f7ec5d984db2e2befdfab48998670855d49d17adabba346e7e6fb41214b364",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_09_paired.json",
+      "original_sha256": "31982ad3ba88768d4b4d0070b401b15ab92a714eec840c9c0bf6cef1580fb3c7",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_09_paired.json",
+      "public_sha256": "d958be31f0af0f00cacb6c6d837eba5ea72fe274b7829bc62e44f563b18303cd",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_09_paired.log",
+      "original_sha256": "aea490cb51bfd57ac13b9004d8e2c939cb5a82562804e69ec564cb06d6c84682",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_09_paired.txt",
+      "public_sha256": "d23ad1efbfb407f6b0e0199252dd22918adda0cfe6d1347353d7bea9507faf7a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_10_paired.json",
+      "original_sha256": "9ecbb3f928563f82913e6f14140c5d7f649dc90d953457f57265b00476c92332",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_10_paired.json",
+      "public_sha256": "71a0f3c8d0d283072ca453314f1f36207cba79ca9c30d00594527a536bc2f4b3",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/pair_10_paired.log",
+      "original_sha256": "7d45cbd0986f0c314392196d0a46060a0394ec5c2010c321576af0fb27343527",
+      "public_path": "e5a_v4_validation_20261225_215915/pair_10_paired.txt",
+      "public_sha256": "1a7b85a4f11560334ca0131c78e2fd4d9ff724c6732c09e1fb230d4c6c52fd68",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/paired_summary.csv",
+      "original_sha256": "0d3136ef60e538d875592a22061e834529abb5a8fbb00eaa05f8328b324053e7",
+      "public_path": "e5a_v4_validation_20261225_215915/paired_summary.csv",
+      "public_sha256": "0d3136ef60e538d875592a22061e834529abb5a8fbb00eaa05f8328b324053e7",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_01_individual.json",
+      "original_sha256": "26e8b968017701e479d222d1656eadd759bd1fb82795dbd34792bf51f7b640e8",
+      "public_path": "e5a_v4_validation_20261225_215915/run_01_individual.json",
+      "public_sha256": "0d76d5e98c614998c4bac3fa6ed62e3140057481a163826989835776360f3af9",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_01_individual.log",
+      "original_sha256": "e4b613ede8f65f586ac939c6881bd039ccdf06a0f182e9ffc79b54d8d05f91b8",
+      "public_path": "e5a_v4_validation_20261225_215915/run_01_individual.txt",
+      "public_sha256": "06ba04846d9681ad6f598c1aabddcc90018a1f0e032f18bb8de2ee13b320dbf1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_02_individual.json",
+      "original_sha256": "71c12596fd275c0ad0f57515193ef21f0382aec67688377799821ae3af771ceb",
+      "public_path": "e5a_v4_validation_20261225_215915/run_02_individual.json",
+      "public_sha256": "657aa35aa34f1ac63138be599e99b913c4ded063d8beb9a27f662628d359bd3a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_02_individual.log",
+      "original_sha256": "856537cf486b844ece82135af0085d84c99e0660a9299ae8e51a9af735656930",
+      "public_path": "e5a_v4_validation_20261225_215915/run_02_individual.txt",
+      "public_sha256": "d72ef2b24a87ef07b91abb96e77019abd0bb96c1b6298c05e54ca7c14f1bc83d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_03_individual.json",
+      "original_sha256": "6f1b0548e1b0fc112cb521a310f1d42af4cdd216848b23e73a6d568096c159b2",
+      "public_path": "e5a_v4_validation_20261225_215915/run_03_individual.json",
+      "public_sha256": "97646e0ca2b8a60ed9fddc10e8118a568e7b72113cbf181793642e7d89d3091a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_03_individual.log",
+      "original_sha256": "0de26af81c165a25e675b1d3340cd66e726a5807eb88b75b30b1eda8bddb2701",
+      "public_path": "e5a_v4_validation_20261225_215915/run_03_individual.txt",
+      "public_sha256": "7681cc5b5ea7fa391b1ca7c4589149c39b878f28cd817a75cdfd11c47a10fb12",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_04_individual.json",
+      "original_sha256": "035a9ea3382a73529a50b0945ba94e88f2267713e050570aa557930fc9f3fc92",
+      "public_path": "e5a_v4_validation_20261225_215915/run_04_individual.json",
+      "public_sha256": "272bc74d1da61deb480f8c2eb62d2105c8cc4daea8fc9a10a743e02e1dfaed04",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_04_individual.log",
+      "original_sha256": "c275e6ca9dd8dd5899327200ffba01986e9e01bc9a8fdeabcc76815b1ec573c6",
+      "public_path": "e5a_v4_validation_20261225_215915/run_04_individual.txt",
+      "public_sha256": "3a20c591add337aed260cff637a7de83f62fd1418c5fcbd5c0675eb77f6fbaf6",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_05_individual.json",
+      "original_sha256": "76db7b8f385c026e8ae07353258f77d9cfe7b3d92b19fc13ff1dc7bfd73a6891",
+      "public_path": "e5a_v4_validation_20261225_215915/run_05_individual.json",
+      "public_sha256": "0a8b9a96158ea06aa13ba83994edfd0acad52dcff8067a25baaec9ffd1693771",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_05_individual.log",
+      "original_sha256": "6e8c0151bd88715258e080ffcc7a5697fbe2385a2b877a0c939eae7bb1c32c3b",
+      "public_path": "e5a_v4_validation_20261225_215915/run_05_individual.txt",
+      "public_sha256": "6f35100ffb3b51d24c2038c6c54dc7f7774040aae8410cb9f0f54918f42a096d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_06_individual.json",
+      "original_sha256": "a423c085e130352659efef778dececc5ea80b361373b2f5d3cc38ebac8bb14f0",
+      "public_path": "e5a_v4_validation_20261225_215915/run_06_individual.json",
+      "public_sha256": "3c4f06a4b4f9e4fea6d1f092efa41febe006e97b577ad5fa7cbe872c29fd0ff1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_06_individual.log",
+      "original_sha256": "d24a58cd049940dec1b4335348d088700d1a8493b6d43b10c7acf85a7eea852a",
+      "public_path": "e5a_v4_validation_20261225_215915/run_06_individual.txt",
+      "public_sha256": "044377ecfc517aac42b6766f97b3112f4d2fcf4e59068eac28029a3ba66fa7c7",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_07_individual.json",
+      "original_sha256": "42658e03189f3ee2eb439af1d0f8e545e11d826dbd894b2f2177ba0278335ec7",
+      "public_path": "e5a_v4_validation_20261225_215915/run_07_individual.json",
+      "public_sha256": "dd52c659eed1eee095577c2eef84194fef60aff1c517ec5aa80e8ec5a455a2a1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_07_individual.log",
+      "original_sha256": "e50efffa31786f1ea68e04cc4edc0cc05a0131d41146a48ccd4c9d2f90c7867f",
+      "public_path": "e5a_v4_validation_20261225_215915/run_07_individual.txt",
+      "public_sha256": "a4f185da205ce70e290ecc404e16c925adfdb24e3e44ea3773c4fb2fa8306806",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_08_individual.json",
+      "original_sha256": "14a947674962b1285a63022165dfb1bec205f4e021869e779e469d7e599cf296",
+      "public_path": "e5a_v4_validation_20261225_215915/run_08_individual.json",
+      "public_sha256": "9cf64fb0f76ced52eedf708df072543f3da9b3142ee66a2d4cd9ed8948b00836",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_08_individual.log",
+      "original_sha256": "344288c2ac993ecdb98c6eee92286d019410c165194d3893ec3c1589f70fb26e",
+      "public_path": "e5a_v4_validation_20261225_215915/run_08_individual.txt",
+      "public_sha256": "f52ce3b0c6e3dfc1fcbdea24716a1deae385c154df7b7621cd8a230ce7432678",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_09_individual.json",
+      "original_sha256": "8971e64fca80a0cda4221430945aae885d6e0b15965c9d225f103c395399eaee",
+      "public_path": "e5a_v4_validation_20261225_215915/run_09_individual.json",
+      "public_sha256": "09a6c94db07f31bc3454c4575c031cd7d7519e24743058f4c59a6df971f8322c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_09_individual.log",
+      "original_sha256": "57c03113a25302a11a403dedf9b95eb15f5c4eb5d973a8714ed276e565086748",
+      "public_path": "e5a_v4_validation_20261225_215915/run_09_individual.txt",
+      "public_sha256": "2909c1bda9b99bc58259839ffe2521537513bcb1b30ee675cfab5cd2e33e2ccc",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_10_individual.json",
+      "original_sha256": "75c715a4d6926caf3ca2a6587fe3eb768845d73e74d327f41da8103aabd826e5",
+      "public_path": "e5a_v4_validation_20261225_215915/run_10_individual.json",
+      "public_sha256": "7a30ff818acdf936a6704a966a0ee16565c01082acf9a2eff5c6d83d2261715c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_10_individual.log",
+      "original_sha256": "3cbc0eacb5dbe29757c889637cc24f7b92d3f67c586b0035e47ae17ba9f5b239",
+      "public_path": "e5a_v4_validation_20261225_215915/run_10_individual.txt",
+      "public_sha256": "048cb574fab743d69d9f720b771fb2272e4306a2640dc810f08959e0fff51de1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_11_individual.json",
+      "original_sha256": "cf6c88bc7fae3d1a3cb3bc2ce60cb4fcb5d4b3d78e0b0367a7c0de64883287da",
+      "public_path": "e5a_v4_validation_20261225_215915/run_11_individual.json",
+      "public_sha256": "33508ec8799d2a856ee3ed112e1737e911b78e5dc305ad4032098197b6a5bb8b",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_11_individual.log",
+      "original_sha256": "4082f4ffed4aa30633b8d7d7525fdcc38b7c99f15eecee2bd93a41712b5d9edf",
+      "public_path": "e5a_v4_validation_20261225_215915/run_11_individual.txt",
+      "public_sha256": "092456c3e96111dcb236162330a42b92171c7b7a1a82fc63be634885a21c17c5",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_12_individual.json",
+      "original_sha256": "388a3d46622528bfff0df1f3ff692ad2333b5bb828c685933e3141cbf555c96f",
+      "public_path": "e5a_v4_validation_20261225_215915/run_12_individual.json",
+      "public_sha256": "87f4492f0467302a53249e699b0dd560d325cd0f5762138c8ed537590ef48138",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_12_individual.log",
+      "original_sha256": "3f439069c7f776ebc83013fecc48caaf05c521e136f8ccfe536ebfe941bc2e31",
+      "public_path": "e5a_v4_validation_20261225_215915/run_12_individual.txt",
+      "public_sha256": "6c11a5f15821564ee23a24848e2496ae514a409ca67ba080852914d0e5df3ff2",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_13_individual.json",
+      "original_sha256": "21fe1beed79acf656b7a9b2923278c75be10aab12d9827b9e7835e02d37d4737",
+      "public_path": "e5a_v4_validation_20261225_215915/run_13_individual.json",
+      "public_sha256": "9678177b5bcbb2cce7fe0c13449aafedeb0a2196c22d07fe7904b2279fe43005",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_13_individual.log",
+      "original_sha256": "af026cf10902684d4c565e117e1d8b4a16a371546098e083df1ea93880c99f25",
+      "public_path": "e5a_v4_validation_20261225_215915/run_13_individual.txt",
+      "public_sha256": "5d34673a42978c050631afdd969319df20741b79cae844278ec77c16bc5cb922",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_14_individual.json",
+      "original_sha256": "7d4be8e4c3db03e51ca46942aa995c1737356dd6edb41da022bc4dfe2f7d7e22",
+      "public_path": "e5a_v4_validation_20261225_215915/run_14_individual.json",
+      "public_sha256": "a968d2ec762998ff409d71b6f2600c20bc413e9627cf7bf1979ab71cb275345c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_14_individual.log",
+      "original_sha256": "d74dbf04db249329accf976716a01adca8d50cdc0ea24c84a1159af8a8405ff9",
+      "public_path": "e5a_v4_validation_20261225_215915/run_14_individual.txt",
+      "public_sha256": "cfea6e4f9514671a7e2bf4ed36fc6a5c943d0658c8896642353858400d6635a6",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_15_individual.json",
+      "original_sha256": "fbede4169e9934fb4c71b8cd9e7d9df0c8009507eec3ad4fca586a0bc4f99ea0",
+      "public_path": "e5a_v4_validation_20261225_215915/run_15_individual.json",
+      "public_sha256": "c36f7e241e9e850edca5d2cc4cacc68364339306de4206dc49a0d2a3ef08f54a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_15_individual.log",
+      "original_sha256": "1e266a912a1159c84194ae903569a8069276a4f75c69fb199ff77f331fc1a935",
+      "public_path": "e5a_v4_validation_20261225_215915/run_15_individual.txt",
+      "public_sha256": "bf723675c71c1cf2bfebc4866aaf5121415aa5760da58ec0530f3129eb5b4ae9",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_16_individual.json",
+      "original_sha256": "63c032669a1d031abfb81d4332d7be4c22adb7643c2845bc6d32aab23c03e2db",
+      "public_path": "e5a_v4_validation_20261225_215915/run_16_individual.json",
+      "public_sha256": "089607f2b4f074eea9b7ab7d52ff59d990b611336284a625ef0ac6b719e58f9a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_16_individual.log",
+      "original_sha256": "792ea14c5e1c3a2db365fc3846171a6058f2f835f601d9737fba66a406b4a11d",
+      "public_path": "e5a_v4_validation_20261225_215915/run_16_individual.txt",
+      "public_sha256": "9d2018d555415fe946bf62f7ea23df4218932cbc1ede955e14cad39225136437",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_17_individual.json",
+      "original_sha256": "89dc97cdef78fe8b595474ba8fae3b24905ff74059851d7780545f37345f1e9d",
+      "public_path": "e5a_v4_validation_20261225_215915/run_17_individual.json",
+      "public_sha256": "ae8000a0dd59ff311bfc76d27513d0c7d53ddcef4ba78ee9b5bc444a857db67d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_17_individual.log",
+      "original_sha256": "feef0d1dc63811ae2c5166e1517999e744190669aa4ee93e46660fdc279aaf88",
+      "public_path": "e5a_v4_validation_20261225_215915/run_17_individual.txt",
+      "public_sha256": "aaa2fead2835c9adecf1732c337c2c9297d9ec737bf4f5abd271aeb5d4bd70cb",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_18_individual.json",
+      "original_sha256": "197cd57564e5606fc9bf76511fadf3c4ed2a7ffe8ad26a7204b677b0dbf2bdaf",
+      "public_path": "e5a_v4_validation_20261225_215915/run_18_individual.json",
+      "public_sha256": "8315f500e121ce8ee09ec9dcd0b0f5dc0bc1ed5927a19f7a69ad69795907c7ab",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_18_individual.log",
+      "original_sha256": "7cf6bcfc3da91bb07fa017247c5b6859091f54656e6c6ef6331d0b3574f0b38c",
+      "public_path": "e5a_v4_validation_20261225_215915/run_18_individual.txt",
+      "public_sha256": "e2dbc5211c61e09c5bc091ec36ba3062cc9d48dda4834fbe08357c1c1176561d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_19_individual.json",
+      "original_sha256": "20ae9c63eefd7f81704dd54e29399a437cd3c458e8fbb6f6f03bb726c88c035d",
+      "public_path": "e5a_v4_validation_20261225_215915/run_19_individual.json",
+      "public_sha256": "899bc372af8cbc6436ee7e210d6f993284dadb37e9f8fea9deaf7f4ad1c5835c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_19_individual.log",
+      "original_sha256": "2008c2e892612b6db0833d2563fd227a48028b7c919a24ca72da7f1443fbe931",
+      "public_path": "e5a_v4_validation_20261225_215915/run_19_individual.txt",
+      "public_sha256": "080bc39ac4e99966e8f4c891a14d60113377835ca8431f5c21d1e91220350126",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_20_individual.json",
+      "original_sha256": "e0775bd934e952531a17cde04d53b0649b1603c9726307bb09888cb868fa9a01",
+      "public_path": "e5a_v4_validation_20261225_215915/run_20_individual.json",
+      "public_sha256": "48d208c0c727d2ab5de2e932100ca84a4bfd4024f6305bcb902ab69aee5e173a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_20_individual.log",
+      "original_sha256": "6dff40c4e80889e0fd7ee70b87f7df4110a119dbcbdf88604ce5d7207145d674",
+      "public_path": "e5a_v4_validation_20261225_215915/run_20_individual.txt",
+      "public_sha256": "f432b9a592a6e5c619f02b59e46e8daf4f1ffa2995170428004b5da2f61a25de",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_21_individual.json",
+      "original_sha256": "bd7778295b70a616e7e7312ec22306c084087c1bb40e4ca0ce49886c0a60f3d9",
+      "public_path": "e5a_v4_validation_20261225_215915/run_21_individual.json",
+      "public_sha256": "3d443e29e64c7d1811f6fcaf40696ff2016d946bce8e42a4a9b3dfee2865308a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_validation_20261225_215915/run_21_individual.log",
+      "original_sha256": "ac0b9f22d96dae0487626a5ba5de5b0626015a4d570b573f4ed3febdf7ebc8d5",
+      "public_path": "e5a_v4_validation_20261225_215915/run_21_individual.txt",
+      "public_sha256": "369521a904edf2bdfc723484be00d177cf1c997e94196e6876a53f89ec0bef65",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_01.json",
+      "original_sha256": "72896241acde8da3c60b6a6151e2d39b712ab13e30ee8720275fada410db9627",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_01.json",
+      "public_sha256": "1897d258f65c0774ab00874ab53361d393986f36d44b086ee7bcb291a9d0b028",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_01.log",
+      "original_sha256": "9bcfb871f38b2734ddc7e63a1f42e4319b23fb827bbd568902c72eeadd4a136e",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_01.txt",
+      "public_sha256": "5178f178c568b5bd7d32abbfbbedf0f834f7a629e92743ec95e32be6b24c4b3a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_02.json",
+      "original_sha256": "e6b649329d0268781590718c36923146ac930f103e93d573aa70bf5d67b3d06d",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_02.json",
+      "public_sha256": "f9ec82e6b57186740ed0882e9e3ca300febad36ca32ccd009222d3a3d165abfd",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_02.log",
+      "original_sha256": "6285eafe5314986e0dc2209cb283e56edc0131c3eb4075b67afe7d700fbaaffa",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_02.txt",
+      "public_sha256": "75b2ab13c4e7fc57a97b935462ff21cc73feeee2ce6d3c53abd33800ce914d4f",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_03.json",
+      "original_sha256": "b482615415339f6035cb5c4377d2a96667f820210dfd1f83766ffe9dcd315bdf",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_03.json",
+      "public_sha256": "e729ae2e09e3986e2572b0f8d607e6ae5097b222fedd7253934e0407364fe1b1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_03.log",
+      "original_sha256": "18746710ec206ca771d7f0485b2e172158a361142289d3042f83db7e242c0a93",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_03.txt",
+      "public_sha256": "41fece3056a0a4072cf037e79ff6f30a9153bf2bb6226ec21ebba47db978d947",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_04.json",
+      "original_sha256": "fb8b139fef9ccb82b2100cb6e5de5a59673e780cde2925a468aaea02306c45be",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_04.json",
+      "public_sha256": "0f2134ca0436f8574857082dcae929cc1a440fda8c4a908ff1438c1fa22b9bfa",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_04.log",
+      "original_sha256": "579a55a78ebf320cff40cb651fd05a009547d7267c6faf3a67626dfbfdb0ccf8",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_04.txt",
+      "public_sha256": "4626f29e835d46c7086cb9eb9982571e7f960d3c4e65d82f47a37424a2f47a3b",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_05.json",
+      "original_sha256": "0bc5b784746f999402c30a2135577136f9a26db9d002dafc5cfadc1f6b1eb8d4",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_05.json",
+      "public_sha256": "ca99be93e0e0cfa5053044a759736180680da7e050ed61eb90bf3c27cbed847a",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_05.log",
+      "original_sha256": "556da1e5dfe8654e0eabed810c41a0eda88ba6dbd87527a578fde88922c147a7",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_05.txt",
+      "public_sha256": "7a5cd0d133c92c16aa3b87f911dbc1e23d908eeb9140482427f6a453a02fba28",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_06.json",
+      "original_sha256": "50631b0e8b69777a653203caa62078e8439620033319b3be83cc39eccd59c74f",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_06.json",
+      "public_sha256": "2ed0378fc70825999b4fba410e7857ec86867d39abcaae6e00cd3e5cb7d48d60",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_06.log",
+      "original_sha256": "7f8d92ec74bedbc5a75cc080b36062213e69bf378e467a7f37085eb9b7a83c9a",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_06.txt",
+      "public_sha256": "c3fc9d158771f3e3755ef00a41bc47e5336c7bab6be165611258efec43d83705",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_07.json",
+      "original_sha256": "d2fb77ded7ee22f5e275a5d23b71c4291beebadf2d1ae9bf77dfb98ed4d8e0f1",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_07.json",
+      "public_sha256": "db9359b270eb1469fc9f554a04f2272328339b4c4f225284f864fe0338c9e688",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_07.log",
+      "original_sha256": "21f125c5ce644586612dc60cd353d37a04ff7b351bf402dd1d5372acf2a6b87e",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_07.txt",
+      "public_sha256": "2105e1bfa6f4e1979c911cae12d6c4766d1cc2b7e756a3dbac2a4769404f77cb",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_08.json",
+      "original_sha256": "626f9025c5f0829e67e1e00762c3346e656e3743c2fcc3e9794cdd33eb53dde5",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_08.json",
+      "public_sha256": "a3a9d941149f50f9d110c8f7253baa751c9344cc98e1f3ed98950dbfeaf0f11f",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_08.log",
+      "original_sha256": "b811845796dedd212ef86fafe6d40fb0dd6f033dd1a15721c298ac6848e14922",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_08.txt",
+      "public_sha256": "f4a34ac40c7cc52bfe7b6fa876bb03a8fd3318bf312841652e19a1b9b1795635",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_09.json",
+      "original_sha256": "31982ad3ba88768d4b4d0070b401b15ab92a714eec840c9c0bf6cef1580fb3c7",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_09.json",
+      "public_sha256": "d958be31f0af0f00cacb6c6d837eba5ea72fe274b7829bc62e44f563b18303cd",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_09.log",
+      "original_sha256": "1c1b2e93ce8fb2d67331a058fdc0424745edd8156e228e5a45ebb5c775b9a522",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_09.txt",
+      "public_sha256": "a74f1c199aef49c1dd44d9dc838ec36191c91c87ff45b14190b0459004d7e79f",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_10.json",
+      "original_sha256": "9ecbb3f928563f82913e6f14140c5d7f649dc90d953457f57265b00476c92332",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_10.json",
+      "public_sha256": "71a0f3c8d0d283072ca453314f1f36207cba79ca9c30d00594527a536bc2f4b3",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/pair_10.log",
+      "original_sha256": "0449073c79491d4b4f60dee570f30cb6755ed29521a2f4161e528ce4d22ac44f",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/pair_10.txt",
+      "public_sha256": "e150a6fd2667c0c26f589815a9f5d990309b12e98988a3c1c1ed83f9ca9bc618",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8; .log renamed to .txt"
+    },
+    {
+      "original_path": "research/audits/e5b_checkpoint_audit_20261222_v1/e5b_checkpoint_audit.csv",
+      "original_sha256": "63191752d0ed2c8699b0239fe9a7468c65f51da04fa4aa80f3683d64eeda29c7",
+      "public_path": "e5b_checkpoint_audit_20261222_v1/e5b_checkpoint_audit.csv",
+      "public_sha256": "63191752d0ed2c8699b0239fe9a7468c65f51da04fa4aa80f3683d64eeda29c7",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5b_checkpoint_audit_20261222_v1/e5b_checkpoint_audit_summary.json",
+      "original_sha256": "6ff694efa26bdf4607a1ff207ef10eae48b3f5118293a94df06ed226be989563",
+      "public_path": "e5b_checkpoint_audit_20261222_v1/e5b_checkpoint_audit_summary.json",
+      "public_sha256": "a890413528895b9eb3815e32ff917b6993009e28115daf1f55266888d53edc74",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5b_per_step_audit_20261222/e5b_per_step_audit_summary.json",
+      "original_sha256": "bac31666f5e64b6820a9e7994e07fca1b176a376c77ef995ff6f8f95da72ca7c",
+      "public_path": "e5b_per_step_audit_20261222/e5b_per_step_audit_summary.json",
+      "public_sha256": "bac31666f5e64b6820a9e7994e07fca1b176a376c77ef995ff6f8f95da72ca7c",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5b_per_step_audit_20261222/e5b_per_step_run_audit.csv",
+      "original_sha256": "606d94610b1ae6c6a72a39151c401624f373082003081903564b35f572b86d31",
+      "public_path": "e5b_per_step_audit_20261222/e5b_per_step_run_audit.csv",
+      "public_sha256": "606d94610b1ae6c6a72a39151c401624f373082003081903564b35f572b86d31",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5b_per_step_audit_v2_20261222/e5b_per_step_audit_summary.json",
+      "original_sha256": "58bb3f70d1b428c3a1caf683b9b006ed9d4449fc6662a794227f489bf398b080",
+      "public_path": "e5b_per_step_audit_v2_20261222/e5b_per_step_audit_summary.json",
+      "public_sha256": "58bb3f70d1b428c3a1caf683b9b006ed9d4449fc6662a794227f489bf398b080",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5b_per_step_audit_v2_20261222/e5b_per_step_run_audit.csv",
+      "original_sha256": "b459ebd3791d84b976651f8f5ef57916c00e3ff6e1d228390d65623ad7bf1e44",
+      "public_path": "e5b_per_step_audit_v2_20261222/e5b_per_step_run_audit.csv",
+      "public_sha256": "b459ebd3791d84b976651f8f5ef57916c00e3ff6e1d228390d65623ad7bf1e44",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/final_analysis_v2_budget_denominator_reverified/e5a_v2_budget_level_paired_differences.csv",
+      "original_sha256": "47e9bedc4cd390b44672902e77b88d630d4637a23b9163d1131f0ebd4cb0bfd6",
+      "public_path": "e5a_v2_budget_denominator_reverified/e5a_v2_budget_level_paired_differences.csv",
+      "public_sha256": "2cc8e45597dc2ec93812c7756f1e7eab879159c422f36e14ed8faa148ac82819",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/final_analysis_v2_budget_denominator_reverified/e5a_v2_confirmatory_analysis.json",
+      "original_sha256": "6ac3d54b3d41ee0f8c27c1b4464bd4b1e4284d4ab3b6beba412865755624bded",
+      "public_path": "e5a_v2_budget_denominator_reverified/e5a_v2_confirmatory_analysis.json",
+      "public_sha256": "252317015861d7d4fd394efbf8143c8802e1850f2687389f684ec1c5f9e9e5af",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/final_analysis_v2_budget_denominator_reverified/e5a_v2_confirmatory_analysis.md",
+      "original_sha256": "2d3a972044de115cd74a0685cf4a6fc9fded200bbf45053cdddf472b12333259",
+      "public_path": "e5a_v2_budget_denominator_reverified/e5a_v2_confirmatory_analysis.md",
+      "public_sha256": "2d3a972044de115cd74a0685cf4a6fc9fded200bbf45053cdddf472b12333259",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v2_master_orchestrator_runs/session_20261226T062335Z_14716/final_analysis_v2_budget_denominator_reverified/e5a_v2_seed_level_primary.csv",
+      "original_sha256": "1c816f241da94ee417c496e280708f3536e0704a2e17dae23bf2b7f7e086660a",
+      "public_path": "e5a_v2_budget_denominator_reverified/e5a_v2_seed_level_primary.csv",
+      "public_sha256": "5ccd270f4f909e828b819b621e597e53228fddd8a97c81243448f2ca916b5852",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "experiments/analysis/v3c_v3d_three_policy_90run/memory_lifecycle_reconstruction_v1/final_memory_membership.csv",
+      "original_sha256": "29c8073f9f2ddc3b3a637c28bb391b31a3b428ee6b319551b8db36623927ffb8",
+      "public_path": "memory_lifecycle_reconstruction_v1/final_memory_membership.csv",
+      "public_sha256": "341d5ba0e5c07dc2b1c06ae400b59edbb35a42b53d76246a603ddf4fe89bfb8d",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "experiments/analysis/v3c_v3d_three_policy_90run/memory_lifecycle_reconstruction_v1/label_memory_events.csv",
+      "original_sha256": "e4a472d0c561c0d0294bac7b2a4cd4a8ee4faff76c33338ebf56618bce33bba4",
+      "public_path": "memory_lifecycle_reconstruction_v1/label_memory_events.csv",
+      "public_sha256": "5ef6b9a143335bffa94dee9a50f8d8bc2e7b1c778edc79a1795a4aa8cb175a68",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "experiments/analysis/v3c_v3d_three_policy_90run/memory_lifecycle_reconstruction_v1/memory_eviction_events.csv",
+      "original_sha256": "51e028be87dc71c1f3ba373812ec7742c6155c26a5fd03686bd631afcfa0e186",
+      "public_path": "memory_lifecycle_reconstruction_v1/memory_eviction_events.csv",
+      "public_sha256": "e711d14306c4a253f21226d9aa9dd661bf536d122f2cda1f0df95e5d99c92aab",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "experiments/analysis/v3c_v3d_three_policy_90run/memory_lifecycle_reconstruction_v1/run_reconstruction_summary.csv",
+      "original_sha256": "8a6e3350b89d2cb45a6b75e38aae6e97a679d1caa0b122241287c6d18584cd30",
+      "public_path": "memory_lifecycle_reconstruction_v1/run_reconstruction_summary.csv",
+      "public_sha256": "d45f557dc15673e033d6e9f5ce248a14e17450d69c5d27e761103eddc3739bd1",
+      "transformation": "Decoded and sanitized; output encoded as UTF-8"
+    },
+    {
+      "original_path": "research/audits/e5a_v4_source_bound_reaudit_20261227_v1/SOURCE_BOUND_REAUDIT_MANIFEST.json",
+      "original_sha256": "a8ef1d3f0a5ea7ed717da1f547e564eb24e0d2115b0cf52a75f7a7f5e2658968",
+      "public_path": "e5a_v4_source_bound_reaudit_20261227_v1/SOURCE_BOUND_REAUDIT_PUBLIC_DERIVATIVE.json",
+      "public_sha256": "324c27987412334d55225f6f25212cfa880a0d70a1e86aceb472033de87de862",
+      "transformation": "Wrapped as a public derivative; nested values sanitized"
+    }
+  ],
+  "notice": "Original SHA-256 values identify the original local artifacts. Public SHA-256 values identify sanitized derivatives."
+}

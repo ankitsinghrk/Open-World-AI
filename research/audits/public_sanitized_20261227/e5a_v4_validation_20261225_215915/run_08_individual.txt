@@ -1,0 +1,616 @@
+[PASS] Frozen schedule file exists ù [LOCAL_PATH]\research\protocols\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.csv
+[PASS] Frozen schedule SHA-256 ù 35d9d2acb32107c33bf31297ef32b69ce3a454ada2fe6adafa28c01c4cd56295
+[PASS] Schedule required columns ù missing=[]
+[PASS] Frozen schedule has exactly 60 rows ù rows=60
+[PASS] Schedule row 1 run number
+[PASS] Schedule row 1 valid state mode
+[PASS] Schedule row 1 valid budget
+[PASS] Schedule row 1 pair ID
+[PASS] Schedule row 2 run number
+[PASS] Schedule row 2 valid state mode
+[PASS] Schedule row 2 valid budget
+[PASS] Schedule row 2 pair ID
+[PASS] Schedule row 3 run number
+[PASS] Schedule row 3 valid state mode
+[PASS] Schedule row 3 valid budget
+[PASS] Schedule row 3 pair ID
+[PASS] Schedule row 4 run number
+[PASS] Schedule row 4 valid state mode
+[PASS] Schedule row 4 valid budget
+[PASS] Schedule row 4 pair ID
+[PASS] Schedule row 5 run number
+[PASS] Schedule row 5 valid state mode
+[PASS] Schedule row 5 valid budget
+[PASS] Schedule row 5 pair ID
+[PASS] Schedule row 6 run number
+[PASS] Schedule row 6 valid state mode
+[PASS] Schedule row 6 valid budget
+[PASS] Schedule row 6 pair ID
+[PASS] Schedule row 7 run number
+[PASS] Schedule row 7 valid state mode
+[PASS] Schedule row 7 valid budget
+[PASS] Schedule row 7 pair ID
+[PASS] Schedule row 8 run number
+[PASS] Schedule row 8 valid state mode
+[PASS] Schedule row 8 valid budget
+[PASS] Schedule row 8 pair ID
+[PASS] Schedule row 9 run number
+[PASS] Schedule row 9 valid state mode
+[PASS] Schedule row 9 valid budget
+[PASS] Schedule row 9 pair ID
+[PASS] Schedule row 10 run number
+[PASS] Schedule row 10 valid state mode
+[PASS] Schedule row 10 valid budget
+[PASS] Schedule row 10 pair ID
+[PASS] Schedule row 11 run number
+[PASS] Schedule row 11 valid state mode
+[PASS] Schedule row 11 valid budget
+[PASS] Schedule row 11 pair ID
+[PASS] Schedule row 12 run number
+[PASS] Schedule row 12 valid state mode
+[PASS] Schedule row 12 valid budget
+[PASS] Schedule row 12 pair ID
+[PASS] Schedule row 13 run number
+[PASS] Schedule row 13 valid state mode
+[PASS] Schedule row 13 valid budget
+[PASS] Schedule row 13 pair ID
+[PASS] Schedule row 14 run number
+[PASS] Schedule row 14 valid state mode
+[PASS] Schedule row 14 valid budget
+[PASS] Schedule row 14 pair ID
+[PASS] Schedule row 15 run number
+[PASS] Schedule row 15 valid state mode
+[PASS] Schedule row 15 valid budget
+[PASS] Schedule row 15 pair ID
+[PASS] Schedule row 16 run number
+[PASS] Schedule row 16 valid state mode
+[PASS] Schedule row 16 valid budget
+[PASS] Schedule row 16 pair ID
+[PASS] Schedule row 17 run number
+[PASS] Schedule row 17 valid state mode
+[PASS] Schedule row 17 valid budget
+[PASS] Schedule row 17 pair ID
+[PASS] Schedule row 18 run number
+[PASS] Schedule row 18 valid state mode
+[PASS] Schedule row 18 valid budget
+[PASS] Schedule row 18 pair ID
+[PASS] Schedule row 19 run number
+[PASS] Schedule row 19 valid state mode
+[PASS] Schedule row 19 valid budget
+[PASS] Schedule row 19 pair ID
+[PASS] Schedule row 20 run number
+[PASS] Schedule row 20 valid state mode
+[PASS] Schedule row 20 valid budget
+[PASS] Schedule row 20 pair ID
+[PASS] Schedule row 21 run number
+[PASS] Schedule row 21 valid state mode
+[PASS] Schedule row 21 valid budget
+[PASS] Schedule row 21 pair ID
+[PASS] Schedule row 22 run number
+[PASS] Schedule row 22 valid state mode
+[PASS] Schedule row 22 valid budget
+[PASS] Schedule row 22 pair ID
+[PASS] Schedule row 23 run number
+[PASS] Schedule row 23 valid state mode
+[PASS] Schedule row 23 valid budget
+[PASS] Schedule row 23 pair ID
+[PASS] Schedule row 24 run number
+[PASS] Schedule row 24 valid state mode
+[PASS] Schedule row 24 valid budget
+[PASS] Schedule row 24 pair ID
+[PASS] Schedule row 25 run number
+[PASS] Schedule row 25 valid state mode
+[PASS] Schedule row 25 valid budget
+[PASS] Schedule row 25 pair ID
+[PASS] Schedule row 26 run number
+[PASS] Schedule row 26 valid state mode
+[PASS] Schedule row 26 valid budget
+[PASS] Schedule row 26 pair ID
+[PASS] Schedule row 27 run number
+[PASS] Schedule row 27 valid state mode
+[PASS] Schedule row 27 valid budget
+[PASS] Schedule row 27 pair ID
+[PASS] Schedule row 28 run number
+[PASS] Schedule row 28 valid state mode
+[PASS] Schedule row 28 valid budget
+[PASS] Schedule row 28 pair ID
+[PASS] Schedule row 29 run number
+[PASS] Schedule row 29 valid state mode
+[PASS] Schedule row 29 valid budget
+[PASS] Schedule row 29 pair ID
+[PASS] Schedule row 30 run number
+[PASS] Schedule row 30 valid state mode
+[PASS] Schedule row 30 valid budget
+[PASS] Schedule row 30 pair ID
+[PASS] Schedule row 31 run number
+[PASS] Schedule row 31 valid state mode
+[PASS] Schedule row 31 valid budget
+[PASS] Schedule row 31 pair ID
+[PASS] Schedule row 32 run number
+[PASS] Schedule row 32 valid state mode
+[PASS] Schedule row 32 valid budget
+[PASS] Schedule row 32 pair ID
+[PASS] Schedule row 33 run number
+[PASS] Schedule row 33 valid state mode
+[PASS] Schedule row 33 valid budget
+[PASS] Schedule row 33 pair ID
+[PASS] Schedule row 34 run number
+[PASS] Schedule row 34 valid state mode
+[PASS] Schedule row 34 valid budget
+[PASS] Schedule row 34 pair ID
+[PASS] Schedule row 35 run number
+[PASS] Schedule row 35 valid state mode
+[PASS] Schedule row 35 valid budget
+[PASS] Schedule row 35 pair ID
+[PASS] Schedule row 36 run number
+[PASS] Schedule row 36 valid state mode
+[PASS] Schedule row 36 valid budget
+[PASS] Schedule row 36 pair ID
+[PASS] Schedule row 37 run number
+[PASS] Schedule row 37 valid state mode
+[PASS] Schedule row 37 valid budget
+[PASS] Schedule row 37 pair ID
+[PASS] Schedule row 38 run number
+[PASS] Schedule row 38 valid state mode
+[PASS] Schedule row 38 valid budget
+[PASS] Schedule row 38 pair ID
+[PASS] Schedule row 39 run number
+[PASS] Schedule row 39 valid state mode
+[PASS] Schedule row 39 valid budget
+[PASS] Schedule row 39 pair ID
+[PASS] Schedule row 40 run number
+[PASS] Schedule row 40 valid state mode
+[PASS] Schedule row 40 valid budget
+[PASS] Schedule row 40 pair ID
+[PASS] Schedule row 41 run number
+[PASS] Schedule row 41 valid state mode
+[PASS] Schedule row 41 valid budget
+[PASS] Schedule row 41 pair ID
+[PASS] Schedule row 42 run number
+[PASS] Schedule row 42 valid state mode
+[PASS] Schedule row 42 valid budget
+[PASS] Schedule row 42 pair ID
+[PASS] Schedule row 43 run number
+[PASS] Schedule row 43 valid state mode
+[PASS] Schedule row 43 valid budget
+[PASS] Schedule row 43 pair ID
+[PASS] Schedule row 44 run number
+[PASS] Schedule row 44 valid state mode
+[PASS] Schedule row 44 valid budget
+[PASS] Schedule row 44 pair ID
+[PASS] Schedule row 45 run number
+[PASS] Schedule row 45 valid state mode
+[PASS] Schedule row 45 valid budget
+[PASS] Schedule row 45 pair ID
+[PASS] Schedule row 46 run number
+[PASS] Schedule row 46 valid state mode
+[PASS] Schedule row 46 valid budget
+[PASS] Schedule row 46 pair ID
+[PASS] Schedule row 47 run number
+[PASS] Schedule row 47 valid state mode
+[PASS] Schedule row 47 valid budget
+[PASS] Schedule row 47 pair ID
+[PASS] Schedule row 48 run number
+[PASS] Schedule row 48 valid state mode
+[PASS] Schedule row 48 valid budget
+[PASS] Schedule row 48 pair ID
+[PASS] Schedule row 49 run number
+[PASS] Schedule row 49 valid state mode
+[PASS] Schedule row 49 valid budget
+[PASS] Schedule row 49 pair ID
+[PASS] Schedule row 50 run number
+[PASS] Schedule row 50 valid state mode
+[PASS] Schedule row 50 valid budget
+[PASS] Schedule row 50 pair ID
+[PASS] Schedule row 51 run number
+[PASS] Schedule row 51 valid state mode
+[PASS] Schedule row 51 valid budget
+[PASS] Schedule row 51 pair ID
+[PASS] Schedule row 52 run number
+[PASS] Schedule row 52 valid state mode
+[PASS] Schedule row 52 valid budget
+[PASS] Schedule row 52 pair ID
+[PASS] Schedule row 53 run number
+[PASS] Schedule row 53 valid state mode
+[PASS] Schedule row 53 valid budget
+[PASS] Schedule row 53 pair ID
+[PASS] Schedule row 54 run number
+[PASS] Schedule row 54 valid state mode
+[PASS] Schedule row 54 valid budget
+[PASS] Schedule row 54 pair ID
+[PASS] Schedule row 55 run number
+[PASS] Schedule row 55 valid state mode
+[PASS] Schedule row 55 valid budget
+[PASS] Schedule row 55 pair ID
+[PASS] Schedule row 56 run number
+[PASS] Schedule row 56 valid state mode
+[PASS] Schedule row 56 valid budget
+[PASS] Schedule row 56 pair ID
+[PASS] Schedule row 57 run number
+[PASS] Schedule row 57 valid state mode
+[PASS] Schedule row 57 valid budget
+[PASS] Schedule row 57 pair ID
+[PASS] Schedule row 58 run number
+[PASS] Schedule row 58 valid state mode
+[PASS] Schedule row 58 valid budget
+[PASS] Schedule row 58 pair ID
+[PASS] Schedule row 59 run number
+[PASS] Schedule row 59 valid state mode
+[PASS] Schedule row 59 valid budget
+[PASS] Schedule row 59 pair ID
+[PASS] Schedule row 60 run number
+[PASS] Schedule row 60 valid state mode
+[PASS] Schedule row 60 valid budget
+[PASS] Schedule row 60 pair ID
+[PASS] Run numbers exactly 1..60
+[PASS] 30 distinct pair IDs
+[PASS] Pair indices exactly 1..30
+[PASS] Scheduled seeds exactly 53..62
+[PASS] All 30 budget-seed combinations unique
+[PASS] All budget-seed combinations covered
+[PASS] Schedule pair 1 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 1 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_54
+[PASS] Schedule output directory matches frozen layout: run 2 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_54
+[PASS] Schedule pair 2 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 3 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_58
+[PASS] Schedule output directory matches frozen layout: run 4 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_58
+[PASS] Schedule pair 3 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 5 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_56
+[PASS] Schedule output directory matches frozen layout: run 6 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_56
+[PASS] Schedule pair 4 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 7 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_60
+[PASS] Schedule output directory matches frozen layout: run 8 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60
+[PASS] Schedule pair 5 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 9 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_61
+[PASS] Schedule output directory matches frozen layout: run 10 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_61
+[PASS] Schedule pair 6 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 11 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_57
+[PASS] Schedule output directory matches frozen layout: run 12 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_57
+[PASS] Schedule pair 7 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 13 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_55
+[PASS] Schedule output directory matches frozen layout: run 14 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_55
+[PASS] Schedule pair 8 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 15 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_60
+[PASS] Schedule output directory matches frozen layout: run 16 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_60
+[PASS] Schedule pair 9 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 17 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_57
+[PASS] Schedule output directory matches frozen layout: run 18 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_57
+[PASS] Schedule pair 10 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 19 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_62
+[PASS] Schedule output directory matches frozen layout: run 20 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_62
+[PASS] Schedule pair 11 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 21 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_53
+[PASS] Schedule output directory matches frozen layout: run 22 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_53
+[PASS] Schedule pair 12 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 23 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_62
+[PASS] Schedule output directory matches frozen layout: run 24 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_62
+[PASS] Schedule pair 13 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 25 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_54
+[PASS] Schedule output directory matches frozen layout: run 26 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_54
+[PASS] Schedule pair 14 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 27 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_59
+[PASS] Schedule output directory matches frozen layout: run 28 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_59
+[PASS] Schedule pair 15 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 29 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_55
+[PASS] Schedule output directory matches frozen layout: run 30 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_55
+[PASS] Schedule pair 16 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 31 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_57
+[PASS] Schedule output directory matches frozen layout: run 32 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_57, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_57
+[PASS] Schedule pair 17 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 33 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_53
+[PASS] Schedule output directory matches frozen layout: run 34 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_53
+[PASS] Schedule pair 18 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 35 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_56
+[PASS] Schedule output directory matches frozen layout: run 36 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_56
+[PASS] Schedule pair 19 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 37 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_58
+[PASS] Schedule output directory matches frozen layout: run 38 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_58
+[PASS] Schedule pair 20 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 39 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_61
+[PASS] Schedule output directory matches frozen layout: run 40 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_61
+[PASS] Schedule pair 21 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 41 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_54
+[PASS] Schedule output directory matches frozen layout: run 42 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_54, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_54
+[PASS] Schedule pair 22 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 43 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_60
+[PASS] Schedule output directory matches frozen layout: run 44 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_60, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_60
+[PASS] Schedule pair 23 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 45 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_62
+[PASS] Schedule output directory matches frozen layout: run 46 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_62, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_62
+[PASS] Schedule pair 24 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 47 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_58
+[PASS] Schedule output directory matches frozen layout: run 48 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_58, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_58
+[PASS] Schedule pair 25 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 49 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_61
+[PASS] Schedule output directory matches frozen layout: run 50 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_61, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_61
+[PASS] Schedule pair 26 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 51 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_55
+[PASS] Schedule output directory matches frozen layout: run 52 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_55, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_55
+[PASS] Schedule pair 27 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 53 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_59
+[PASS] Schedule output directory matches frozen layout: run 54 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_59
+[PASS] Schedule pair 28 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 55 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\progress\seed_53
+[PASS] Schedule output directory matches frozen layout: run 56 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_53, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_25000\baseline\seed_53
+[PASS] Schedule pair 29 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 57 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\baseline\seed_56
+[PASS] Schedule output directory matches frozen layout: run 58 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_56, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_56
+[PASS] Schedule pair 30 has two consecutive balanced arms
+[PASS] Schedule output directory matches frozen layout: run 59 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\baseline\seed_59
+[PASS] Schedule output directory matches frozen layout: run 60 ù actual=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_59, expected=[LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_1000\progress\seed_59
+[PASS] Budget 1000 has 5 pairs in each order ù {'baseline': 5, 'progress': 5}
+[PASS] Budget 10000 has 5 pairs in each order ù {'baseline': 5, 'progress': 5}
+[PASS] Budget 25000 has 5 pairs in each order ù {'baseline': 5, 'progress': 5}
+[PASS] Frozen protocol exists ù [LOCAL_PATH]\research\protocols\E5A_V2_CONFIRMATORY_PROTOCOL.md
+[PASS] Frozen execution lock exists ù [LOCAL_PATH]\research\protocols\E5A_V2_CONFIRMATORY_EXECUTION_LOCK_v1.json
+[PASS] Protocol SHA-256 matches frozen value ù 7dae8af1db851f1267d4c1138f42e2e2fefaf228fd48bd43c57efe95bdcec87b
+[PASS] Schedule SHA-256 matches frozen value
+[PASS] Execution-lock SHA-256 matches frozen value ù c1fe1f6c16fb95806c5d0b6847122013f65c10cb5d7ece6a1c4b2f72c287a783
+[PASS] Frozen schedule JSON manifest exists ù [LOCAL_PATH]\research\protocols\E5A_V2_CONFIRMATORY_RUN_SCHEDULE_v1.json
+[PASS] Schedule manifest protocol hash
+[PASS] Schedule manifest CSV hash
+[PASS] Schedule manifest run count
+[PASS] Schedule manifest pair count
+[PASS] Schedule manifest budget set
+[PASS] Schedule manifest seed set
+[PASS] Execution lock protocol hash
+[PASS] Execution lock schedule hash
+[PASS] Exactly 28 source hashes declared ù count=28
+[PASS] Source fingerprint: config.py
+[PASS] Source fingerprint: experiments/e5a_v2_confirmatory_lock.py
+[PASS] Source fingerprint: experiments/open_world_causal_dqn_pilot_v2.py
+[PASS] Source fingerprint: experiments/open_world_e2_temporal_baseline.py
+[PASS] Source fingerprint: experiments/open_world_progress_state_e5a.py
+[PASS] Source fingerprint: experiments/open_world_progress_state_e5a_confirmatory_v1.py
+[PASS] Source fingerprint: experiments/open_world_static_100_baseline_v2.py
+[PASS] Source fingerprint: src/action_manager.py
+[PASS] Source fingerprint: src/decision_functions.py
+[PASS] Source fingerprint: src/dqn_agent.py
+[PASS] Source fingerprint: src/dqn_trainer.py
+[PASS] Source fingerprint: src/dqn_training_loop.py
+[PASS] Source fingerprint: src/e5a_v2_action_mask.py
+[PASS] Source fingerprint: src/e5a_v2_runtime.py
+[PASS] Source fingerprint: src/e5a_v2_trace.py
+[PASS] Source fingerprint: src/environment/__init__.py
+[PASS] Source fingerprint: src/environment/environment.py
+[PASS] Source fingerprint: src/feature_extractor.py
+[PASS] Source fingerprint: src/hybrid_batch_trainer.py
+[PASS] Source fingerprint: src/memory_manager.py
+[PASS] Source fingerprint: src/prediction_provider.py
+[PASS] Source fingerprint: src/progressive_resource_manager.py
+[PASS] Source fingerprint: src/replay_buffer.py
+[PASS] Source fingerprint: src/resource_manager.py
+[PASS] Source fingerprint: src/reward_calculator.py
+[PASS] Source fingerprint: src/state_builder.py
+[PASS] Source fingerprint: src/state_encoder.py
+[PASS] Source fingerprint: src/uncertainty.py
+[PASS] Runner frozen hash
+[PASS] Lock module frozen hash
+[PASS] Ten dataset batch hashes in lock
+[PASS] Dataset batch file set matches lock ù actual=['batch1.dat', 'batch10.dat', 'batch2.dat', 'batch3.dat', 'batch4.dat', 'batch5.dat', 'batch6.dat', 'batch7.dat', 'batch8.dat', 'batch9.dat']
+[PASS] Dataset hash batch1.dat
+[PASS] Dataset hash batch10.dat
+[PASS] Dataset hash batch2.dat
+[PASS] Dataset hash batch3.dat
+[PASS] Dataset hash batch4.dat
+[PASS] Dataset hash batch5.dat
+[PASS] Dataset hash batch6.dat
+[PASS] Dataset hash batch7.dat
+[PASS] Dataset hash batch8.dat
+[PASS] Dataset hash batch9.dat
+[PASS] Prediction checkpoint exists
+[PASS] Prediction checkpoint SHA-256
+[PASS] Run directory exists ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60
+[PASS] Artifact present: summary.json
+[PASS] Artifact present: steps.csv
+[PASS] Artifact present: stage_validation_trajectory.csv
+[PASS] Artifact present: resource_accounting.json
+[PASS] Artifact present: task_model_final.pt
+[PASS] Artifact present: dqn_controller_final.pt
+[PASS] Artifact present: attempt.json
+[PASS] Summary root is object
+[PASS] Schedule metadata: run_number
+[PASS] Schedule metadata: pair_index
+[PASS] Schedule metadata: pair_id
+[PASS] Schedule metadata: budget
+[PASS] Schedule metadata: seed
+[PASS] Schedule metadata: state_mode
+[PASS] Schedule metadata: within_pair_order
+[PASS] Schedule metadata: first_mode
+[PASS] Schedule metadata: protocol_sha256
+[PASS] Schedule metadata: schedule_sha256
+[PASS] Schedule metadata: execution_lock_manifest_sha256
+[PASS] Schedule output directory provenance ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60
+[PASS] Schedule source fingerprints match lock
+[PASS] Attempt number positive integer
+[PASS] Experiment ID is present
+[PASS] Confirmatory role
+[PASS] Completed full-stream status
+[PASS] Policy is DQN
+[PASS] Seed matches schedule
+[PASS] Full stream evaluated
+[PASS] Steps processed equals full stream
+[PASS] Run configuration object present
+[PASS] Run configuration: policy
+[PASS] Run configuration: state_mode
+[PASS] Run configuration: compute_budget
+[PASS] Run configuration: seed
+[PASS] Run configuration: run_role
+[PASS] Run configuration: run_number
+[PASS] Run configuration: max_steps
+[PASS] Run configuration: epsilon_start
+[PASS] Run configuration: epsilon_end
+[PASS] Run configuration: gamma
+[PASS] Run configuration: learning_rate
+[PASS] Run configuration: dqn_batch_size
+[PASS] Run configuration: dqn_replay_capacity
+[PASS] Run configuration: target_update_frequency
+[PASS] Run configuration: label_cost_weight
+[PASS] Run configuration: compute_cost_weight
+[PASS] Run configuration: memory_cost_weight
+[PASS] Run configuration: data_dir
+[PASS] Run configuration: prediction_checkpoint
+[PASS] Run configuration: output_dir
+[PASS] State representation: mode
+[PASS] State representation: base_dimension
+[PASS] State representation: actual_dimension
+[PASS] State representation: progress_feature_appended
+[PASS] State representation: progress_definition
+[PASS] State representation: progress_horizon
+[PASS] State representation: compute_normalization_denominator
+[PASS] Controller init seed is valid
+[PASS] Base controller initialization hash valid
+[PASS] Projected controller initialization hash valid
+[PASS] Shared controller weight equivalence
+[PASS] Progress input weights initially zero
+[PASS] Random protocol controller_seed is integer
+[PASS] Random protocol action_rng_seed is integer
+[PASS] Random protocol replay_rng_seed is integer
+[PASS] Action/replay RNG streams independent
+[PASS] Pairing provenance: dataset_batch_sha256
+[PASS] Pairing provenance: prediction_checkpoint_sha256
+[PASS] Pairing provenance: confirmatory_runner_source_sha256
+[PASS] Pairing provenance: confirmatory_lock_source_sha256
+[PASS] Pairing provenance: trace_module_source_sha256
+[PASS] Pairing provenance hash: initial_task_model_sha256
+[PASS] Pairing provenance hash: split_manifest_sha256
+[PASS] Pairing provenance hash: full_stream_sample_ids_sha256
+[PASS] Pairing provenance hash: processed_prefix_sample_ids_sha256
+[PASS] Pairing provenance hash: frozen_pilot_source_sha256
+[PASS] Pairing provenance hash: historical_v2_runner_source_sha256
+[PASS] Pairing provenance hash: parent_runner_helper_source_sha256
+[PASS] Pairing provenance hash: runtime_adapter_source_sha256
+[PASS] Pairing provenance hash: action_mask_source_sha256
+[PASS] Pairing provenance hash: progressive_resource_manager_source_sha256
+[PASS] Core source hash map has seven entries
+[PASS] Core source fingerprint matches frozen lock: environment
+[PASS] Core source fingerprint matches frozen lock: action_manager
+[PASS] Core source fingerprint matches frozen lock: decision_functions
+[PASS] Core source fingerprint matches frozen lock: dqn_agent
+[PASS] Core source fingerprint matches frozen lock: dqn_trainer
+[PASS] Core source fingerprint matches frozen lock: state_builder
+[PASS] Core source fingerprint matches frozen lock: state_encoder
+[PASS] Resource release formula
+[PASS] Resource horizon equals full stream
+[PASS] One-based resource decisions
+[PASS] Released resources carry forward
+[PASS] Progressive compute total matches scheduled budget
+[PASS] Progressive label total matches summary
+[PASS] Memory capacity equals 10
+[PASS] Final memory use within capacity
+[PASS] Compute update mapping is frozen pilot mapping
+[PASS] Compute mapping limitation retained
+[PASS] Accounting final_after_bootstrap_context.total_steps matches summary
+[PASS] Accounting final_after_bootstrap_context.last_released_step matches summary
+[PASS] Accounting final_after_bootstrap_context.labels_total matches summary
+[PASS] Accounting final_after_bootstrap_context.labels_released matches summary
+[PASS] Accounting final_after_bootstrap_context.labels_available matches summary
+[PASS] Accounting final_after_bootstrap_context.labels_spent matches summary
+[PASS] Accounting final_after_bootstrap_context.labels_unreleased matches summary
+[PASS] Accounting final_after_bootstrap_context.compute_total matches summary
+[PASS] Accounting final_after_bootstrap_context.compute_released matches summary
+[PASS] Accounting final_after_bootstrap_context.compute_available matches summary
+[PASS] Accounting final_after_bootstrap_context.compute_spent matches summary
+[PASS] Accounting final_after_bootstrap_context.compute_unreleased matches summary
+[PASS] Accounting final_after_bootstrap_context total steps
+[PASS] Accounting final_after_bootstrap_context labels conserved
+[PASS] Accounting final_after_bootstrap_context compute conserved
+[PASS] Accounting after_last_processed_action.total_steps matches summary
+[PASS] Accounting after_last_processed_action.last_released_step matches summary
+[PASS] Accounting after_last_processed_action.labels_total matches summary
+[PASS] Accounting after_last_processed_action.labels_released matches summary
+[PASS] Accounting after_last_processed_action.labels_available matches summary
+[PASS] Accounting after_last_processed_action.labels_spent matches summary
+[PASS] Accounting after_last_processed_action.labels_unreleased matches summary
+[PASS] Accounting after_last_processed_action.compute_total matches summary
+[PASS] Accounting after_last_processed_action.compute_released matches summary
+[PASS] Accounting after_last_processed_action.compute_available matches summary
+[PASS] Accounting after_last_processed_action.compute_spent matches summary
+[PASS] Accounting after_last_processed_action.compute_unreleased matches summary
+[PASS] Accounting after_last_processed_action total steps
+[PASS] Accounting after_last_processed_action labels conserved
+[PASS] Accounting after_last_processed_action compute conserved
+[PASS] Both accounting snapshots agree
+[PASS] Artifact path and file: steps_csv ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\steps.csv
+[PASS] Artifact path and file: stage_validation_csv ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\stage_validation_trajectory.csv
+[PASS] Artifact path and file: task_model ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\task_model_final.pt
+[PASS] Artifact path and file: dqn_controller ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\dqn_controller_final.pt
+[PASS] Artifact path and file: resource_accounting ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\resource_accounting.json
+[PASS] Run 8 steps.csv exists ù [LOCAL_PATH]\experiments\results\progress_state_e5a_v2_confirmatory_v1\budget_10000\progress\seed_60\steps.csv
+[PASS] Run 8 required trace columns ù missing=[]
+[PASS] Run 8 trace rows exactly 10015 ù rows=10015
+[PASS] Final resource accounting snapshot agrees with final trace row
+[PASS] Trace schema version matches
+[PASS] Step sequence exactly 1..10015
+[PASS] All trace rows use DQN
+[PASS] All trace rows use scheduled state mode
+[PASS] All trace rows use scheduled state dimension
+[PASS] All trace sample IDs nonempty
+[PASS] All trace sample IDs unique
+[PASS] All batches in 1..10
+[PASS] Trace fingerprints valid SHA-256: current_state_sha256_f64le
+[PASS] Trace fingerprints valid SHA-256: current_policy_input_sha256_f32le
+[PASS] Trace fingerprints valid SHA-256: current_mask_sha256
+[PASS] Trace fingerprints valid SHA-256: action_rng_before_sha256
+[PASS] Trace fingerprints valid SHA-256: action_rng_after_sha256
+[PASS] Trace fingerprints valid SHA-256: next_state_sha256_f64le
+[PASS] Trace fingerprints valid SHA-256: next_policy_input_sha256_f32le
+[PASS] Trace fingerprints valid SHA-256: next_mask_sha256
+[PASS] Trace fingerprints valid SHA-256: replay_rng_before_sha256
+[PASS] Trace fingerprints valid SHA-256: replay_rng_after_sha256
+[PASS] Stream progress follows zero-based normalization
+[PASS] First stream progress equals zero
+[PASS] Last stream progress equals one
+[PASS] Final row is terminal
+[PASS] No earlier row terminal
+[PASS] No truncated-prefix boundary
+[PASS] State fingerprints continuous between consecutive steps
+[PASS] Policy-input fingerprints continuous between consecutive steps
+[PASS] Action-mask fingerprints continuous between consecutive steps
+[PASS] Action IDs 1..24 and network indices 0..23 are consistent
+[PASS] Current and next masks are 24-bit binary masks with matching feasible counts
+[PASS] Memory operation values limited to DISCARD/STORE/REPLACE
+[PASS] Memory operation counts match summary ù trace={'DISCARD': 9922, 'STORE': 10, 'REPLACE': 83} summary={'DISCARD': 9922, 'STORE': 10, 'REPLACE': 83}
+[PASS] Memory operations sum to all steps
+[PASS] Memory never exceeds capacity
+[PASS] Final memory use matches summary
+[PASS] Trace optimizer updates sum to summary
+[PASS] DQN training steps match replay-sampling events
+[PASS] DQN training-step count is a valid nonnegative integer
+[PASS] Replay sample indices and fingerprints have valid structure
+[PASS] Per-step optimizer updates match compute-tier mapping
+[PASS] Compute tiers are in 0..3
+[PASS] Label actions are binary
+[PASS] Acquired-label events match summary labels acquired
+[PASS] Per-step resource release matches frozen floor formula
+[PASS] Label accounting conserved every step
+[PASS] Compute accounting conserved every step
+[PASS] Label spend monotonic
+[PASS] Compute spend monotonic
+[PASS] Final label release equals budget
+[PASS] Final compute release equals budget
+[PASS] Final label spending plus available balance equals budget
+[PASS] Final compute spending plus available balance equals budget
+[PASS] Final label unreleased balance is zero
+[PASS] Final compute unreleased balance is zero
+[PASS] Held-out pooled sample count positive
+[PASS] Held-out Macro-F1 in [0,1]
+[PASS] Held-out accuracy in [0,1]
+[PASS] Ten held-out batch metric records
+[PASS] Per-batch held-out samples sum to pooled count
+[PASS] Stage validation required columns
+[PASS] Stage validation trajectory has 55 rows
+[PASS] Summary stage trajectory has 55 rows
+[PASS] Stage validation metrics lie within [0,1]
+[PASS] Final stage trajectory agrees between CSV and summary
+[PASS] All 55 stage-validation CSV rows match summary trajectory
+[PASS] Attempt status completed
+[PASS] Attempt number matches summary provenance
+[PASS] Attempt schedule run number
+[PASS] Attempt final output directory
+
+============================================================================
+FROZEN PROVENANCE: 402 PASS / 0 FAIL
+TARGET AUDIT: 208 PASS / 0 FAIL
+OVERALL AUDIT: PASS
+READ-ONLY AUDIT ù NO EXPERIMENT OUTPUTS MODIFIED

@@ -1,0 +1,32 @@
+{
+  "document_type": "memory_lifecycle_output_integrity_manifest",
+  "files": [
+    {
+      "filename": "final_memory_membership.csv",
+      "original_sha256": "29c8073f9f2ddc3b3a637c28bb391b31a3b428ee6b319551b8db36623927ffb8",
+      "public_sha256": "341d5ba0e5c07dc2b1c06ae400b59edbb35a42b53d76246a603ddf4fe89bfb8d",
+      "public_path": "memory_lifecycle_reconstruction_v1/final_memory_membership.csv"
+    },
+    {
+      "filename": "label_memory_events.csv",
+      "original_sha256": "e4a472d0c561c0d0294bac7b2a4cd4a8ee4faff76c33338ebf56618bce33bba4",
+      "public_sha256": "5ef6b9a143335bffa94dee9a50f8d8bc2e7b1c778edc79a1795a4aa8cb175a68",
+      "public_path": "memory_lifecycle_reconstruction_v1/label_memory_events.csv"
+    },
+    {
+      "filename": "memory_eviction_events.csv",
+      "original_sha256": "51e028be87dc71c1f3ba373812ec7742c6155c26a5fd03686bd631afcfa0e186",
+      "public_sha256": "e711d14306c4a253f21226d9aa9dd661bf536d122f2cda1f0df95e5d99c92aab",
+      "public_path": "memory_lifecycle_reconstruction_v1/memory_eviction_events.csv"
+    },
+    {
+      "filename": "run_reconstruction_summary.csv",
+      "original_sha256": "8a6e3350b89d2cb45a6b75e38aae6e97a679d1caa0b122241287c6d18584cd30",
+      "public_sha256": "d45f557dc15673e033d6e9f5ce248a14e17450d69c5d27e761103eddc3739bd1",
+      "public_path": "memory_lifecycle_reconstruction_v1/run_reconstruction_summary.csv"
+    }
+  ],
+  "file_count": 4,
+  "generator_source_available_in_repository": false,
+  "scope": "This manifest verifies file integrity only. It does not establish that the reconstruction procedure can be independently reproduced."
+}

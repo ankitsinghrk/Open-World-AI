@@ -1,0 +1,16 @@
+{
+  "audit": "E5B independent per-step resource and memory audit",
+  "runs_expected": 30,
+  "runs_found": 30,
+  "runs_passed": 30,
+  "runs_failed": 0,
+  "step_rows_expected": 300450,
+  "step_rows_checked": 300450,
+  "label_events_checked": 3000,
+  "compute_events_checked": 1440,
+  "optimizer_updates_checked": 1440,
+  "replay_presentations_checked": 14400,
+  "row_errors": 0,
+  "first_global_errors": [],
+  "status": "PASS"
+}

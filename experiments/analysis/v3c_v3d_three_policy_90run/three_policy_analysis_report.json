@@ -1,0 +1,58 @@
+{
+  "analysis_name": "V3C DQN vs Fixed Reference vs V3D-RANDOM; paired 10-seed analysis",
+  "run_count": 90,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "compute_credits": [
+    4,
+    40,
+    100
+  ],
+  "policies": [
+    "dqn",
+    "fixed_reference",
+    "random_feasible"
+  ],
+  "paired_design": "Each policy is paired by the same seed and compute-credit budget; initial task-model SHA-256 equality was verified across all policies and budgets within each of the 10 seeds.",
+  "metadata_audit": "Verified one source SHA-256 per policy, identical selected-dependency SHA-256 manifests, and identical test, held-out-test, scaler, and data-directory protocol metadata across all 90 runs.",
+  "csv_audit_performed": true,
+  "optimizer_update_csv_semantics": "task_optimizer_updates is a per-step increment, not a cumulative counter; run total is the sum over all 10,015 rows.",
+  "csv_audit_scope": "10,015 sequential rows per run; policy/credit columns; acquired_label is audited as a class ID in 1..6 (blank/null means no label event); task_optimizer_updates is treated as a per-step increment and summed across all rows against the summary total; final remaining-resource counters are checked on the last row.",
+  "metrics": "held_out_test_pooled_metrics.accuracy and macro_f1_fixed_six",
+  "confidence_interval": "Unadjusted paired-t 95% CI, n=10, df=9.",
+  "paired_tests": "Two-sided paired t-test and exact two-sided Wilcoxon signed-rank sign-enumeration test.",
+  "holm_correction": "Separate family for each metric; 9 tests per family (3 budgets × 3 policy pairs), applied separately to paired-t p-values and Wilcoxon p-values.",
+  "source_sha256_by_policy": {
+    "dqn": [
+      "1f8f0edc61dd89a7a85d152958bd78537d6b7bbec42a5d2bccbc632f39c50c27"
+    ],
+    "fixed_reference": [
+      "1f8f0edc61dd89a7a85d152958bd78537d6b7bbec42a5d2bccbc632f39c50c27"
+    ],
+    "random_feasible": [
+      "071d0dc26090b909bf8b687d840c3d55579e3cc7288164719c23b6740645cf95"
+    ]
+  },
+  "limitations": [
+    "The 10 seeds are the paired units; conclusions are limited to this dataset, stream, pilot configuration, and evaluation protocol.",
+    "V3C DQN reward uses repeated within-batch validation feedback, which the run metadata identifies as an adaptive overfitting/model-selection risk; the held-out test partition was not used for reward or policy selection.",
+    "The compute-credit mapping is explicitly provisional and is not a measured hardware-compute equivalence.",
+    "The random policy is uniform over feasible joint actions, not a component-wise balanced random policy.",
+    "Novelty and open-set discovery are not evaluated because the corresponding state slots are fixed at zero in these pilots."
+  ],
+  "artifacts": {
+    "run_audit_csv": "experiments\\analysis\\v3c_v3d_three_policy_90run\\three_policy_90_run_audit.csv",
+    "descriptive_summary_csv": "experiments\\analysis\\v3c_v3d_three_policy_90run\\three_policy_descriptive_summary.csv",
+    "paired_comparisons_csv": "experiments\\analysis\\v3c_v3d_three_policy_90run\\three_policy_paired_comparisons.csv"
+  }
+}

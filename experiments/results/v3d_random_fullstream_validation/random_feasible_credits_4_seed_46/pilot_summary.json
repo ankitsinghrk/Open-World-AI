@@ -1,0 +1,163 @@
+{
+  "pilot_id": "CDQN-PILOT-01-V3D-RANDOM",
+  "policy": "random_feasible",
+  "policy_definition": "Uniform random selection from the currently feasible joint-action set; no value function or policy learning.",
+  "compute_credits_requested": 4,
+  "compute_credit_definition": "One credit is 250 provisional task-learner compute-budget units (tier-1-equivalent); optimizer updates follow the declared provisional compute-tier mapping.",
+  "compute_budget_initial": 1000,
+  "compute_budget_spent": 1000,
+  "compute_credits_spent": 4,
+  "task_model_initial_state_sha256": "d21b555149004898867324a4863e4722725c043e301589e0b8cc4330eae698c8",
+  "fixed_reference_schedule": null,
+  "held_out_test_protocol": "Per-batch 20% held-out partitions evaluated after stream training; excluded from reward, policy selection, and model selection.",
+  "held_out_test_pooled_metrics": {
+    "accuracy": 0.12244165170556554,
+    "macro_f1_fixed_six": 0.06733412170313362
+  },
+  "held_out_test_per_batch_metrics": {
+    "1": {
+      "accuracy": 0.23333333333333334,
+      "macro_f1_fixed_six": 0.12962962962962962
+    },
+    "2": {
+      "accuracy": 0.12048192771084337,
+      "macro_f1_fixed_six": 0.08629953746232816
+    },
+    "3": {
+      "accuracy": 0.167192429022082,
+      "macro_f1_fixed_six": 0.09514929514929515
+    },
+    "4": {
+      "accuracy": 0.09375,
+      "macro_f1_fixed_six": 0.13333333333333333
+    },
+    "5": {
+      "accuracy": 0.3,
+      "macro_f1_fixed_six": 0.21010101010101012
+    },
+    "6": {
+      "accuracy": 0.05,
+      "macro_f1_fixed_six": 0.027063806949954958
+    },
+    "7": {
+      "accuracy": 0.10096818810511757,
+      "macro_f1_fixed_six": 0.04318423176585532
+    },
+    "8": {
+      "accuracy": 0.15,
+      "macro_f1_fixed_six": 0.08207070707070707
+    },
+    "9": {
+      "accuracy": 0.2127659574468085,
+      "macro_f1_fixed_six": 0.05847953216374269
+    },
+    "10": {
+      "accuracy": 0.13472222222222222,
+      "macro_f1_fixed_six": 0.0758738994206095
+    }
+  },
+  "source_file": "open_world_causal_dqn_pilot_v3d_random.py",
+  "source_sha256": "071d0dc26090b909bf8b687d840c3d55579e3cc7288164719c23b6740645cf95",
+  "source_hash_algorithm": "SHA-256",
+  "selected_dependency_sha256": {
+    "config.py": "167dbd9e8dbf34f43db797daaa24fb58e65e61d9f9a47cd6b66a4a2f2d3af08c",
+    "src/action_manager.py": "5716d36a9f5ddc1eb7853012947375fba2a9b228fbfa2d8d47b975f9d156f150",
+    "src/decision_functions.py": "77f5527c1a70d9f09e4d98ef1dfc124216a5661df14b0244740551b91c71fd8c",
+    "src/dqn_agent.py": "e42fad89dd8a38ad1ce185def53031b2bfca1e7a0f80cae890beb91507791685",
+    "src/dqn_trainer.py": "1a53d0d4c163d0ad254780a94ab1dd30ca20301a313bd04547057c10994e6c8c",
+    "src/dqn_training_loop.py": "6fcbdfa68208af094bac380eef450da3dbdc46db0a0913bdbdc0c1aba253978d",
+    "src/environment/environment.py": "617f65571d96765cfb5a123f50f2035a9c98362b6f9e7a9537997d24134fcefd",
+    "src/feature_extractor.py": "8ba4fdb593f4def6ca58dca9be3d8db86f3e29be0ad686c9c928eb8f85bc3b20",
+    "src/hybrid_batch_trainer.py": "8b1c1b9837e0b1111e1ee01fcf78da70be2b2728cd9c23b3b05624d4c0c96cb4",
+    "src/memory_manager.py": "9ec0b753059cca70569f18a0c3676f3f226fcc13576692b0947f8e38cc304047",
+    "src/replay_buffer.py": "8b7de3080e52762f13e9976ef6c2904a5af87e4662fc05635f8f30973a897b59",
+    "src/resource_manager.py": "1e8eabd4401d583a04201b609b3fa36dff7b9852a3ce53390495a22c80409ea1",
+    "src/reward_calculator.py": "fdab1687637ad5cc7b193ebe34fbc940de420b789597961800597c209ffaecb5",
+    "src/state_builder.py": "31f2272f1dd676cafa4f4c8cca64bf9f5e448fe9d0ceb0b359ca788ba6bf7ae8",
+    "src/state_encoder.py": "4284f9814d3b5811094ae497a8e40e5d214990af63060fbf784e4890b0860142",
+    "experiments/open_world_static_100_baseline_v2.py": "cea3a7f2754f84d64893fb7b50766f7c09a7471a191a79bcfaf875c0b94a46e3",
+    "experiments/open_world_budget_calibration_e5b.py": "b59473c108c60364a0874156c6ebfee9132033f134d6eaad8bc2638a86f143f6",
+    "experiments/open_world_e2_temporal_baseline.py": "e9625e425847daa4f8ec164b7149e592a7a160222e32ddda087b0c14744b615b"
+  },
+  "compute_state_normalization": null,
+  "run_configuration": {
+    "policy": "random_feasible",
+    "compute_credits": 4,
+    "seed": 46,
+    "max_steps": 0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "force_first_learning_action": false,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "dqn_batch_size": 32,
+    "dqn_replay_capacity": 5000,
+    "target_update_frequency": 100,
+    "label_cost_weight": 0.01,
+    "compute_cost_weight": 0.0001,
+    "memory_cost_weight": 0.001,
+    "data_dir": "data/raw/gas_sensor_array_drift/Dataset",
+    "output_dir": "experiments/results/v3d_random_fullstream_validation"
+  },
+  "python_version": "3.14.10",
+  "numpy_version": "2.5.4",
+  "pytorch_version": "2.15.0+cpu",
+  "status": "completed_single_seed_exploratory_run",
+  "seed": 46,
+  "steps": 10015,
+  "epsilon_schedule": null,
+  "action_selection_rng": {
+    "algorithm": "Python random.Random (Mersenne Twister)",
+    "seed": 104775,
+    "sampling": "uniform over feasible joint-action indices",
+    "independent_of_global_random_state": true
+  },
+  "force_first_learning_action": false,
+  "labels_acquired": 100,
+  "task_optimizer_updates": 4,
+  "dqn_training_steps": 0,
+  "dqn_replay_size": 0,
+  "memory_final_used": 10,
+  "label_budget_remaining": 0,
+  "compute_budget_remaining": 0,
+  "compute_budget_scope": "task-learner compute action costs only; DQN controller optimization, state construction, and validation inference are not debited from this budget and are separately timed below",
+  "controller_and_evaluation_wall_time_seconds": {
+    "state_construction_total": 0.0,
+    "validation_total": 25.37777309966623,
+    "dqn_training_total": 0.0,
+    "policy_selection_total": 0.44425099983345717
+  },
+  "task_training_wall_time_seconds": 3.736467099923175,
+  "action_execution_wall_time_seconds": 1.0259065007412573,
+  "stream_loop_wall_time_seconds": 45.643610500133946,
+  "prediction_protocol": "No pretrained predictor; prediction, uncertainty, and novelty state slots fixed at 0.0.",
+  "data_directory": "C:\\Users\\ANKIT KUMAR\\Downloads\\open_world_ai_step9_future_relevance\\Open-World-AI\\data\\raw\\gas_sensor_array_drift\\Dataset",
+  "validation_protocol": "Per-batch 10% stratified subset of the 80% stream pool. Macro-F1 is evaluated before and after each action. The delta is recorded for analysis but is not used for random action selection. Validation labels are not exposed to the label provider or task-learner optimizer.",
+  "test_protocol": "20% per-batch held-out partition evaluated after stream training; metrics are reported but not used for reward, policy selection, or model selection.",
+  "scaler_protocol": "fit on Batch 1 learning partition only; frozen across batches",
+  "novelty_protocol": "fixed at 0.0; novelty detection and novel-class discovery not evaluated",
+  "compute_update_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4
+  },
+  "compute_update_mapping_status": "provisional pilot assumption; not a measured compute equivalence",
+  "reward_weights": {
+    "label_cost_weight": 0.01,
+    "compute_cost_weight": 0.0001,
+    "memory_cost_weight": 0.001
+  },
+  "label_requests_outside_learning_partition": 0,
+  "notes": [
+    "No pretrained predictor or prediction checkpoint is loaded.",
+    "The task learner starts from a fresh random SmallMLP initialization.",
+    "The 20% held-out test partition is evaluated after training and is not used for reward, policy selection, or model selection.",
+    "Validation macro-F1 changes are recorded for analysis and do not influence random action selection.",
+    "Results are exploratory and are not directly comparable to E2/E3/E4.",
+    "The pilot does not establish optimality or open-world novel-class discovery.",
+    "Task-learner inputs use the Batch-1 learning-partition scaler; the Random Feasible policy selects using only the current feasible-action mask.",
+    "Labels cannot be acquired with DISCARD and compute tier 0 in this pilot because that action would immediately waste the label.",
+    "The compute budget constrains task-learner compute tiers only; controller and evaluator wall time are reported separately and not yet budget-constrained."
+  ]
+}

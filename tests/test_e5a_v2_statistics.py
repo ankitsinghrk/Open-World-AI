@@ -234,7 +234,7 @@ class ScheduleValidationTests(unittest.TestCase):
                         "progress_feature_appended": mode == "progress",
                         "progress_definition": "zero-based step_index/(T-1) for T>1; 0 for T=1",
                         "progress_horizon": "full learning-stream length, including smoke-prefix runs",
-                        "compute_normalization_denominator": 10000,
+                        "compute_normalization_denominator": budget,
                     },
                     "heldout_test": {
                         "pooled": {
@@ -293,7 +293,7 @@ class FrozenIntegrityAndStateTests(unittest.TestCase):
             }
             validate_state_representation(
                 {"state_representation": state},
-                {"state_mode": mode},
+                {"state_mode": mode, "budget": 10000},
                 Path(f"{mode}/summary.json"),
             )
 
@@ -310,7 +310,7 @@ class FrozenIntegrityAndStateTests(unittest.TestCase):
         with self.assertRaisesRegex(AnalysisError, "actual_dimension"):
             validate_state_representation(
                 {"state_representation": state},
-                {"state_mode": "progress"},
+                {"state_mode": "progress", "budget": 10000},
                 Path("progress/summary.json"),
             )
 
@@ -363,7 +363,7 @@ class RunArtifactProvenanceTests(unittest.TestCase):
                 "progress_feature_appended": False,
                 "progress_definition": "zero-based step_index/(T-1) for T>1; 0 for T=1",
                 "progress_horizon": "full learning-stream length, including smoke-prefix runs",
-                "compute_normalization_denominator": 10000,
+                "compute_normalization_denominator": self.row["budget"],
             },
             "heldout_test": {"pooled": {"samples": 2785, "macro_f1_fixed_six": 0.25}},
             "confirmatory_schedule": {
